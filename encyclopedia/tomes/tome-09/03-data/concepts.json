@@ -1,0 +1,387 @@
+[
+  {
+    "id": "C09-001",
+    "label": "allèle",
+    "definition": "Variante d’une séquence génétique à un locus.",
+    "chapitre": "9.01",
+    "langue": "fr"
+  },
+  {
+    "id": "C09-002",
+    "label": "locus",
+    "definition": "Emplacement génétique.",
+    "chapitre": "9.01",
+    "langue": "fr"
+  },
+  {
+    "id": "C09-003",
+    "label": "génotype",
+    "definition": "Constitution génétique étudiée.",
+    "chapitre": "9.01",
+    "langue": "fr"
+  },
+  {
+    "id": "C09-004",
+    "label": "phénotype",
+    "definition": "Caractères observables issus du génotype et du milieu.",
+    "chapitre": "9.01",
+    "langue": "fr"
+  },
+  {
+    "id": "C09-005",
+    "label": "méiose",
+    "definition": "Division cellulaire réduisant la ploïdie.",
+    "chapitre": "9.01",
+    "langue": "fr"
+  },
+  {
+    "id": "C09-006",
+    "label": "recombinaison",
+    "definition": "Échange ou réassortiment de matériel génétique.",
+    "chapitre": "9.01",
+    "langue": "fr"
+  },
+  {
+    "id": "C09-007",
+    "label": "héritabilité",
+    "definition": "Part de variance phénotypique attribuable à une composante génétique spécifiée.",
+    "chapitre": "9.01",
+    "langue": "fr"
+  },
+  {
+    "id": "C09-008",
+    "label": "hétérozygotie",
+    "definition": "Présence d’allèles différents à un locus.",
+    "chapitre": "9.01",
+    "langue": "fr"
+  },
+  {
+    "id": "C09-009",
+    "label": "hybride F1",
+    "definition": "Première génération d’un croisement défini.",
+    "chapitre": "9.02",
+    "langue": "fr"
+  },
+  {
+    "id": "C09-010",
+    "label": "hétérosis",
+    "definition": "Performance hybride relative à une référence parentale.",
+    "chapitre": "9.02",
+    "langue": "fr"
+  },
+  {
+    "id": "C09-011",
+    "label": "clone",
+    "definition": "Descendance végétative d’un génotype, sous réserve de variation.",
+    "chapitre": "9.02",
+    "langue": "fr"
+  },
+  {
+    "id": "C09-012",
+    "label": "sélection conservatrice",
+    "definition": "Maintien des caractères d’un matériel.",
+    "chapitre": "9.02",
+    "langue": "fr"
+  },
+  {
+    "id": "C09-013",
+    "label": "autogamie",
+    "definition": "Fécondation par gamètes d’un même individu.",
+    "chapitre": "9.03",
+    "langue": "fr"
+  },
+  {
+    "id": "C09-014",
+    "label": "allogamie",
+    "definition": "Fécondation impliquant deux individus.",
+    "chapitre": "9.03",
+    "langue": "fr"
+  },
+  {
+    "id": "C09-015",
+    "label": "pollinisation",
+    "definition": "Transfert de pollen au stigmate.",
+    "chapitre": "9.03",
+    "langue": "fr"
+  },
+  {
+    "id": "C09-016",
+    "label": "auto-incompatibilité",
+    "definition": "Mécanisme empêchant certaines autofécondations.",
+    "chapitre": "9.03",
+    "langue": "fr"
+  },
+  {
+    "id": "C09-017",
+    "label": "taille effective",
+    "definition": "Taille d’une population idéale ayant une dérive équivalente.",
+    "chapitre": "9.03",
+    "langue": "fr"
+  },
+  {
+    "id": "C09-018",
+    "label": "dérive génétique",
+    "definition": "Fluctuation aléatoire des fréquences alléliques.",
+    "chapitre": "9.03",
+    "langue": "fr"
+  },
+  {
+    "id": "C09-019",
+    "label": "isolement",
+    "definition": "Réduction du flux de pollen entre populations.",
+    "chapitre": "9.03",
+    "langue": "fr"
+  },
+  {
+    "id": "C09-020",
+    "label": "porte-graines",
+    "definition": "Plante retenue pour produire les semences.",
+    "chapitre": "9.04",
+    "langue": "fr"
+  },
+  {
+    "id": "C09-021",
+    "label": "lot de semences",
+    "definition": "Ensemble de semences de provenance et production identifiées.",
+    "chapitre": "9.04",
+    "langue": "fr"
+  },
+  {
+    "id": "C09-022",
+    "label": "masse de mille grains",
+    "definition": "Masse moyenne de mille graines du lot.",
+    "chapitre": "9.04",
+    "langue": "fr"
+  },
+  {
+    "id": "C09-023",
+    "label": "graine orthodoxe",
+    "definition": "Graine tolérant dessiccation appropriée et froid.",
+    "chapitre": "9.05",
+    "langue": "fr"
+  },
+  {
+    "id": "C09-024",
+    "label": "graine récalcitrante",
+    "definition": "Graine sensible à la dessiccation.",
+    "chapitre": "9.05",
+    "langue": "fr"
+  },
+  {
+    "id": "C09-025",
+    "label": "viabilité",
+    "definition": "Capacité de la graine vivante à germer dans des conditions adaptées.",
+    "chapitre": "9.05",
+    "langue": "fr"
+  },
+  {
+    "id": "C09-026",
+    "label": "banque de semences",
+    "definition": "Collection de lots documentés et conservés.",
+    "chapitre": "9.05",
+    "langue": "fr"
+  },
+  {
+    "id": "C09-027",
+    "label": "dormance",
+    "definition": "Incapacité temporaire à germer dans des conditions autrement favorables.",
+    "chapitre": "9.06",
+    "langue": "fr"
+  },
+  {
+    "id": "C09-028",
+    "label": "quiescence",
+    "definition": "Absence de germination faute de conditions favorables.",
+    "chapitre": "9.06",
+    "langue": "fr"
+  },
+  {
+    "id": "C09-029",
+    "label": "stratification",
+    "definition": "Exposition contrôlée à des conditions de température et humidité levant certaines dormances.",
+    "chapitre": "9.06",
+    "langue": "fr"
+  },
+  {
+    "id": "C09-030",
+    "label": "scarification",
+    "definition": "Modification de l’enveloppe pour faciliter l’imbibition.",
+    "chapitre": "9.06",
+    "langue": "fr"
+  },
+  {
+    "id": "C09-031",
+    "label": "germination",
+    "definition": "Reprise du développement de l’embryon.",
+    "chapitre": "9.06",
+    "langue": "fr"
+  },
+  {
+    "id": "C09-032",
+    "label": "racine adventive",
+    "definition": "Racine issue d’un organe autre qu’une racine préexistante.",
+    "chapitre": "9.07",
+    "langue": "fr"
+  },
+  {
+    "id": "C09-033",
+    "label": "bouturage",
+    "definition": "Multiplication à partir d’un fragment détaché.",
+    "chapitre": "9.07",
+    "langue": "fr"
+  },
+  {
+    "id": "C09-034",
+    "label": "marcottage",
+    "definition": "Enracinement d’un fragment encore relié au parent.",
+    "chapitre": "9.08",
+    "langue": "fr"
+  },
+  {
+    "id": "C09-035",
+    "label": "division",
+    "definition": "Séparation d’unités végétatives viables.",
+    "chapitre": "9.08",
+    "langue": "fr"
+  },
+  {
+    "id": "C09-036",
+    "label": "stolon",
+    "definition": "Tige permettant la formation de nouveaux individus.",
+    "chapitre": "9.08",
+    "langue": "fr"
+  },
+  {
+    "id": "C09-037",
+    "label": "greffon",
+    "definition": "Partie aérienne insérée sur un porte-greffe.",
+    "chapitre": "9.09",
+    "langue": "fr"
+  },
+  {
+    "id": "C09-038",
+    "label": "porte-greffe",
+    "definition": "Partie support, généralement racinaire, d’une plante greffée.",
+    "chapitre": "9.09",
+    "langue": "fr"
+  },
+  {
+    "id": "C09-039",
+    "label": "cambium",
+    "definition": "Méristème latéral produisant des tissus conducteurs secondaires.",
+    "chapitre": "9.09",
+    "langue": "fr"
+  },
+  {
+    "id": "C09-040",
+    "label": "micropropagation",
+    "definition": "Multiplication en conditions in vitro.",
+    "chapitre": "9.10",
+    "langue": "fr"
+  },
+  {
+    "id": "C09-041",
+    "label": "variation somaclonale",
+    "definition": "Variation génétique ou épigénétique associée à la culture de tissus.",
+    "chapitre": "9.10",
+    "langue": "fr"
+  },
+  {
+    "id": "C09-042",
+    "label": "adaptation locale",
+    "definition": "Avantage évolutif relatif dans le milieu local.",
+    "chapitre": "9.11",
+    "langue": "fr"
+  },
+  {
+    "id": "C09-043",
+    "label": "passeport phytosanitaire",
+    "definition": "Document officiel accompagnant certains mouvements de matériel végétal.",
+    "chapitre": "9.12",
+    "langue": "fr"
+  },
+  {
+    "id": "C09-044",
+    "label": "bien-être animal",
+    "definition": "État physique et mental lié aux conditions de vie.",
+    "chapitre": "9.13",
+    "langue": "fr"
+  },
+  {
+    "id": "C09-045",
+    "label": "matière sèche",
+    "definition": "Masse d’un matériau hors eau.",
+    "chapitre": "9.14",
+    "langue": "fr"
+  },
+  {
+    "id": "C09-046",
+    "label": "rumen",
+    "definition": "Compartiment digestif siège de fermentation microbienne.",
+    "chapitre": "9.14",
+    "langue": "fr"
+  },
+  {
+    "id": "C09-047",
+    "label": "charge instantanée",
+    "definition": "Effectif rapporté à la surface occupée à un instant.",
+    "chapitre": "9.15",
+    "langue": "fr"
+  },
+  {
+    "id": "C09-048",
+    "label": "paddock",
+    "definition": "Subdivision de pâturage.",
+    "chapitre": "9.15",
+    "langue": "fr"
+  },
+  {
+    "id": "C09-049",
+    "label": "résidu de pâture",
+    "definition": "Biomasse restante après prélèvement.",
+    "chapitre": "9.15",
+    "langue": "fr"
+  },
+  {
+    "id": "C09-050",
+    "label": "parcours",
+    "definition": "Zone extérieure accessible aux animaux.",
+    "chapitre": "9.16",
+    "langue": "fr"
+  },
+  {
+    "id": "C09-051",
+    "label": "caecotrophie",
+    "definition": "Réingestion de caecotrophes par le lapin.",
+    "chapitre": "9.22",
+    "langue": "fr"
+  },
+  {
+    "id": "C09-052",
+    "label": "Varroa",
+    "definition": "Acarien parasite des abeilles mellifères.",
+    "chapitre": "9.23",
+    "langue": "fr"
+  },
+  {
+    "id": "C09-053",
+    "label": "biosécurité",
+    "definition": "Mesures réduisant les risques de transmission.",
+    "chapitre": "9.24",
+    "langue": "fr"
+  },
+  {
+    "id": "C09-054",
+    "label": "quarantaine",
+    "definition": "Séparation sanitaire temporaire adaptée au risque.",
+    "chapitre": "9.24",
+    "langue": "fr"
+  },
+  {
+    "id": "C09-055",
+    "label": "bilan de nutriments",
+    "definition": "Comptabilité des entrées, sorties et variations de stock.",
+    "chapitre": "9.24",
+    "langue": "fr"
+  }
+]

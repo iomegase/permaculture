@@ -1,0 +1,930 @@
+[
+  {
+    "id": "HYD-001",
+    "libelle": "Analyse d’un terrain",
+    "chapitres": "4.01",
+    "sources": [
+      "R04-05",
+      "R04-06"
+    ],
+    "statut": "documenté",
+    "niveau_preuve": "Modèles établis ou méthodes; application contextuelle"
+  },
+  {
+    "id": "HYD-002",
+    "libelle": "Cartographie",
+    "chapitres": "4.02",
+    "sources": [
+      "R04-05",
+      "R04-06",
+      "R04-09"
+    ],
+    "statut": "documenté",
+    "niveau_preuve": "Modèles établis ou méthodes; application contextuelle"
+  },
+  {
+    "id": "HYD-003",
+    "libelle": "Topographie",
+    "chapitres": "4.02",
+    "sources": [
+      "R04-05",
+      "R04-06",
+      "R04-09"
+    ],
+    "statut": "documenté",
+    "niveau_preuve": "Modèles établis ou méthodes; application contextuelle"
+  },
+  {
+    "id": "HYD-004",
+    "libelle": "Exposition solaire",
+    "chapitres": "4.03",
+    "sources": [
+      "R04-01",
+      "R04-07",
+      "R04-08"
+    ],
+    "statut": "documenté",
+    "niveau_preuve": "Modèles établis ou méthodes; application contextuelle"
+  },
+  {
+    "id": "HYD-005",
+    "libelle": "Analyse des vents",
+    "chapitres": "4.03",
+    "sources": [
+      "R04-01",
+      "R04-07",
+      "R04-08"
+    ],
+    "statut": "documenté",
+    "niveau_preuve": "B/C (effets contextuels)"
+  },
+  {
+    "id": "HYD-006",
+    "libelle": "Microclimats",
+    "chapitres": "4.03",
+    "sources": [
+      "R04-01",
+      "R04-07",
+      "R04-08"
+    ],
+    "statut": "documenté",
+    "niveau_preuve": "Modèles établis ou méthodes; application contextuelle"
+  },
+  {
+    "id": "HYD-007",
+    "libelle": "Zones de rusticité",
+    "chapitres": "4.03",
+    "sources": [
+      "R04-01",
+      "R04-07",
+      "R04-08"
+    ],
+    "statut": "documenté",
+    "niveau_preuve": "Modèles établis ou méthodes; application contextuelle"
+  },
+  {
+    "id": "HYD-008",
+    "libelle": "Analyse des secteurs",
+    "chapitres": "4.04",
+    "sources": [
+      "R04-03",
+      "R04-04",
+      "R04-07"
+    ],
+    "statut": "documenté",
+    "niveau_preuve": "Modèles établis ou méthodes; application contextuelle"
+  },
+  {
+    "id": "HYD-009",
+    "libelle": "Organisation des zones 0 à 5",
+    "chapitres": "4.04",
+    "sources": [
+      "R04-03",
+      "R04-04",
+      "R04-07"
+    ],
+    "statut": "documenté",
+    "niveau_preuve": "D (heuristique)"
+  },
+  {
+    "id": "HYD-010",
+    "libelle": "Effets de bordure",
+    "chapitres": "4.04",
+    "sources": [
+      "R04-03",
+      "R04-04",
+      "R04-07"
+    ],
+    "statut": "documenté",
+    "niveau_preuve": "Modèles établis ou méthodes; application contextuelle"
+  },
+  {
+    "id": "HYD-011",
+    "libelle": "Flux de matières et d’énergie",
+    "chapitres": "4.03, 4.04",
+    "sources": [
+      "R04-01",
+      "R04-03",
+      "R04-04",
+      "R04-07",
+      "R04-08"
+    ],
+    "statut": "documenté",
+    "niveau_preuve": "Modèles établis ou méthodes; application contextuelle"
+  },
+  {
+    "id": "HYD-012",
+    "libelle": "Organisation des circulations",
+    "chapitres": "4.04",
+    "sources": [
+      "R04-03",
+      "R04-04",
+      "R04-07"
+    ],
+    "statut": "documenté",
+    "niveau_preuve": "Modèles établis ou méthodes; application contextuelle"
+  },
+  {
+    "id": "HYD-013",
+    "libelle": "Dimensionnement des espaces",
+    "chapitres": "4.01, 4.04, 4.16",
+    "sources": [
+      "R04-01",
+      "R04-03",
+      "R04-04",
+      "R04-05",
+      "R04-06",
+      "R04-07",
+      "R04-17",
+      "R04-18",
+      "R04-29"
+    ],
+    "statut": "documenté",
+    "niveau_preuve": "Modèles établis ou méthodes; application contextuelle"
+  },
+  {
+    "id": "HYD-014",
+    "libelle": "Méthode SADIMET",
+    "chapitres": "4.05",
+    "sources": [
+      "R04-03",
+      "R04-04",
+      "R04-10"
+    ],
+    "statut": "documenté",
+    "niveau_preuve": "D (cadre pédagogique)"
+  },
+  {
+    "id": "HYD-015",
+    "libelle": "Méthode OBREDIMET",
+    "chapitres": "4.05",
+    "sources": [
+      "R04-03",
+      "R04-04",
+      "R04-10"
+    ],
+    "statut": "documenté",
+    "niveau_preuve": "D (cadre pédagogique)"
+  },
+  {
+    "id": "HYD-016",
+    "libelle": "Keyline Design",
+    "chapitres": "4.05",
+    "sources": [
+      "R04-03",
+      "R04-04",
+      "R04-10"
+    ],
+    "statut": "documenté",
+    "niveau_preuve": "D (efficacité globale)"
+  },
+  {
+    "id": "HYD-017",
+    "libelle": "Conception multicritère",
+    "chapitres": "4.05",
+    "sources": [
+      "R04-03",
+      "R04-04",
+      "R04-10"
+    ],
+    "statut": "documenté",
+    "niveau_preuve": "Modèles établis ou méthodes; application contextuelle"
+  },
+  {
+    "id": "HYD-018",
+    "libelle": "Planification pluriannuelle",
+    "chapitres": "4.05, 4.16",
+    "sources": [
+      "R04-01",
+      "R04-03",
+      "R04-04",
+      "R04-10",
+      "R04-17",
+      "R04-18",
+      "R04-29"
+    ],
+    "statut": "documenté",
+    "niveau_preuve": "Modèles établis ou méthodes; application contextuelle"
+  },
+  {
+    "id": "HYD-019",
+    "libelle": "Cycle de l’eau",
+    "chapitres": "4.06",
+    "sources": [
+      "R04-09",
+      "R04-11",
+      "R04-12",
+      "R04-13",
+      "R04-14",
+      "R04-27",
+      "R04-28"
+    ],
+    "statut": "documenté",
+    "niveau_preuve": "Modèles établis ou méthodes; application contextuelle"
+  },
+  {
+    "id": "HYD-020",
+    "libelle": "Infiltration",
+    "chapitres": "4.06, 4.13",
+    "sources": [
+      "R04-09",
+      "R04-11",
+      "R04-12",
+      "R04-13",
+      "R04-14",
+      "R04-17",
+      "R04-27",
+      "R04-28",
+      "R04-30",
+      "R04-33"
+    ],
+    "statut": "documenté",
+    "niveau_preuve": "A (synthèse); modèle local à calibrer"
+  },
+  {
+    "id": "HYD-021",
+    "libelle": "Ruissellement",
+    "chapitres": "4.06, 4.13",
+    "sources": [
+      "R04-09",
+      "R04-11",
+      "R04-12",
+      "R04-13",
+      "R04-14",
+      "R04-17",
+      "R04-27",
+      "R04-28",
+      "R04-30",
+      "R04-33"
+    ],
+    "statut": "documenté",
+    "niveau_preuve": "Modèles établis ou méthodes; application contextuelle"
+  },
+  {
+    "id": "HYD-022",
+    "libelle": "Capacité au champ",
+    "chapitres": "4.07",
+    "sources": [
+      "R04-01",
+      "R04-02"
+    ],
+    "statut": "documenté",
+    "niveau_preuve": "Modèles établis ou méthodes; application contextuelle"
+  },
+  {
+    "id": "HYD-023",
+    "libelle": "Point de flétrissement permanent",
+    "chapitres": "4.07",
+    "sources": [
+      "R04-01",
+      "R04-02"
+    ],
+    "statut": "documenté",
+    "niveau_preuve": "Modèles établis ou méthodes; application contextuelle"
+  },
+  {
+    "id": "HYD-024",
+    "libelle": "Réserve utile",
+    "chapitres": "4.07",
+    "sources": [
+      "R04-01",
+      "R04-02"
+    ],
+    "statut": "documenté",
+    "niveau_preuve": "Modèles établis ou méthodes; application contextuelle"
+  },
+  {
+    "id": "HYD-025",
+    "libelle": "Évapotranspiration potentielle et réelle",
+    "chapitres": "4.08",
+    "sources": [
+      "R04-01",
+      "R04-02"
+    ],
+    "statut": "documenté",
+    "niveau_preuve": "Modèles établis ou méthodes; application contextuelle"
+  },
+  {
+    "id": "HYD-026",
+    "libelle": "Besoins hydriques des cultures",
+    "chapitres": "4.07, 4.08",
+    "sources": [
+      "R04-01",
+      "R04-02"
+    ],
+    "statut": "documenté",
+    "niveau_preuve": "Modèles établis ou méthodes; application contextuelle"
+  },
+  {
+    "id": "HYD-027",
+    "libelle": "Captage des sources",
+    "chapitres": "4.09",
+    "sources": [
+      "R04-09",
+      "R04-11",
+      "R04-15",
+      "R04-16",
+      "R04-22",
+      "R04-32"
+    ],
+    "statut": "documenté",
+    "niveau_preuve": "Modèles établis ou méthodes; application contextuelle"
+  },
+  {
+    "id": "HYD-028",
+    "libelle": "Récupération des eaux pluviales",
+    "chapitres": "4.10",
+    "sources": [
+      "R04-17",
+      "R04-29",
+      "R04-31"
+    ],
+    "statut": "documenté",
+    "niveau_preuve": "Modèles établis ou méthodes; application contextuelle"
+  },
+  {
+    "id": "HYD-029",
+    "libelle": "Stockage de l’eau",
+    "chapitres": "4.10, 4.16",
+    "sources": [
+      "R04-01",
+      "R04-17",
+      "R04-18",
+      "R04-29",
+      "R04-31"
+    ],
+    "statut": "documenté",
+    "niveau_preuve": "Modèles établis ou méthodes; application contextuelle"
+  },
+  {
+    "id": "HYD-030",
+    "libelle": "Mares et étangs",
+    "chapitres": "4.14",
+    "sources": [
+      "R04-21",
+      "R04-22",
+      "R04-23",
+      "R04-24",
+      "R04-32"
+    ],
+    "statut": "documenté",
+    "niveau_preuve": "Modèles établis ou méthodes; application contextuelle"
+  },
+  {
+    "id": "HYD-031",
+    "libelle": "Baissières",
+    "chapitres": "4.13",
+    "sources": [
+      "R04-14",
+      "R04-17",
+      "R04-27",
+      "R04-30",
+      "R04-33"
+    ],
+    "statut": "documenté",
+    "niveau_preuve": "Modèles établis ou méthodes; application contextuelle"
+  },
+  {
+    "id": "HYD-032",
+    "libelle": "Noues",
+    "chapitres": "4.13",
+    "sources": [
+      "R04-14",
+      "R04-17",
+      "R04-27",
+      "R04-30",
+      "R04-33"
+    ],
+    "statut": "documenté",
+    "niveau_preuve": "Modèles établis ou méthodes; application contextuelle"
+  },
+  {
+    "id": "HYD-033",
+    "libelle": "Fossés d’infiltration",
+    "chapitres": "4.13",
+    "sources": [
+      "R04-14",
+      "R04-17",
+      "R04-27",
+      "R04-30",
+      "R04-33"
+    ],
+    "statut": "documenté",
+    "niveau_preuve": "Modèles établis ou méthodes; application contextuelle"
+  },
+  {
+    "id": "HYD-034",
+    "libelle": "Irrigation goutte-à-goutte",
+    "chapitres": "4.11, 4.12",
+    "sources": [
+      "R04-16",
+      "R04-18",
+      "R04-19",
+      "R04-20",
+      "R04-29",
+      "R04-34",
+      "R04-35"
+    ],
+    "statut": "documenté",
+    "niveau_preuve": "Modèles établis ou méthodes; application contextuelle"
+  },
+  {
+    "id": "HYD-035",
+    "libelle": "Ollas",
+    "chapitres": "4.12",
+    "sources": [
+      "R04-16",
+      "R04-18",
+      "R04-19",
+      "R04-20",
+      "R04-29",
+      "R04-34"
+    ],
+    "statut": "documenté",
+    "niveau_preuve": "C (transposition limitée)"
+  },
+  {
+    "id": "HYD-036",
+    "libelle": "Irrigation gravitaire",
+    "chapitres": "4.11, 4.12",
+    "sources": [
+      "R04-16",
+      "R04-18",
+      "R04-19",
+      "R04-20",
+      "R04-29",
+      "R04-34",
+      "R04-35"
+    ],
+    "statut": "documenté",
+    "niveau_preuve": "Modèles établis ou méthodes; application contextuelle"
+  },
+  {
+    "id": "HYD-037",
+    "libelle": "Dimensionnement des réseaux",
+    "chapitres": "4.11, 4.12",
+    "sources": [
+      "R04-16",
+      "R04-18",
+      "R04-19",
+      "R04-20",
+      "R04-29",
+      "R04-34",
+      "R04-35"
+    ],
+    "statut": "documenté",
+    "niveau_preuve": "Modèles établis ou méthodes; application contextuelle"
+  },
+  {
+    "id": "HYD-038",
+    "libelle": "Gestion de la sécheresse",
+    "chapitres": "4.15, 4.16",
+    "sources": [
+      "R04-01",
+      "R04-17",
+      "R04-18",
+      "R04-25",
+      "R04-26",
+      "R04-29"
+    ],
+    "statut": "documenté",
+    "niveau_preuve": "A (risques généraux); scénarios hypothétiques"
+  },
+  {
+    "id": "HYD-039",
+    "libelle": "Drainage",
+    "chapitres": "4.14",
+    "sources": [
+      "R04-21",
+      "R04-22",
+      "R04-23",
+      "R04-24",
+      "R04-32"
+    ],
+    "statut": "documenté",
+    "niveau_preuve": "Modèles établis ou méthodes; application contextuelle"
+  },
+  {
+    "id": "HYD-040",
+    "libelle": "Zones humides",
+    "chapitres": "4.14",
+    "sources": [
+      "R04-21",
+      "R04-22",
+      "R04-23",
+      "R04-24",
+      "R04-32"
+    ],
+    "statut": "documenté",
+    "niveau_preuve": "Modèles établis ou méthodes; application contextuelle"
+  },
+  {
+    "id": "HYD-041",
+    "libelle": "Bassin versant",
+    "definition": "Surface contributive à un exutoire selon la topographie.",
+    "chapitres": "4.06",
+    "sources": [
+      "R04-09",
+      "R04-11",
+      "R04-12",
+      "R04-13",
+      "R04-14",
+      "R04-27",
+      "R04-28"
+    ],
+    "statut": "documenté"
+  },
+  {
+    "id": "HYD-042",
+    "libelle": "MNT",
+    "definition": "Grille ou modèle numérique représentant l’altitude du terrain.",
+    "chapitres": "4.02",
+    "sources": [
+      "R04-05",
+      "R04-06",
+      "R04-09"
+    ],
+    "statut": "documenté"
+  },
+  {
+    "id": "HYD-043",
+    "libelle": "Talweg",
+    "definition": "Ligne joignant les points bas d’un vallon.",
+    "chapitres": "4.02",
+    "sources": [
+      "R04-05",
+      "R04-06",
+      "R04-09"
+    ],
+    "statut": "documenté"
+  },
+  {
+    "id": "HYD-044",
+    "libelle": "VPD",
+    "definition": "Déficit de pression de vapeur, exprimé en kPa.",
+    "chapitres": "4.03",
+    "sources": [
+      "R04-01",
+      "R04-07",
+      "R04-08"
+    ],
+    "statut": "documenté"
+  },
+  {
+    "id": "HYD-045",
+    "libelle": "Keypoint",
+    "definition": "Point de transition du profil d’un vallon primaire dans la démarche Keyline.",
+    "chapitres": "4.05",
+    "sources": [
+      "R04-03",
+      "R04-04",
+      "R04-10"
+    ],
+    "statut": "documenté"
+  },
+  {
+    "id": "HYD-046",
+    "libelle": "Conductivité hydraulique",
+    "definition": "Coefficient de transmission d’eau sous gradient de charge, m/s.",
+    "chapitres": "4.06",
+    "sources": [
+      "R04-09",
+      "R04-11",
+      "R04-12",
+      "R04-13",
+      "R04-14",
+      "R04-27",
+      "R04-28"
+    ],
+    "statut": "documenté"
+  },
+  {
+    "id": "HYD-047",
+    "libelle": "Horton",
+    "definition": "Modèle empirique de décroissance de capacité d’infiltration.",
+    "chapitres": "4.06",
+    "sources": [
+      "R04-09",
+      "R04-11",
+      "R04-12",
+      "R04-13",
+      "R04-14",
+      "R04-27",
+      "R04-28"
+    ],
+    "statut": "documenté"
+  },
+  {
+    "id": "HYD-048",
+    "libelle": "Green-Ampt",
+    "definition": "Modèle simplifié d’infiltration avec front humide net.",
+    "chapitres": "4.06",
+    "sources": [
+      "R04-09",
+      "R04-11",
+      "R04-12",
+      "R04-13",
+      "R04-14",
+      "R04-27",
+      "R04-28"
+    ],
+    "statut": "documenté"
+  },
+  {
+    "id": "HYD-049",
+    "libelle": "TAW",
+    "definition": "Quantité d’eau utile totale de la zone racinaire, mm.",
+    "chapitres": "4.07",
+    "sources": [
+      "R04-01",
+      "R04-02"
+    ],
+    "statut": "documenté"
+  },
+  {
+    "id": "HYD-050",
+    "libelle": "RAW",
+    "definition": "Quantité épuisable avant réduction de transpiration dans FAO 56, mm.",
+    "chapitres": "4.07",
+    "sources": [
+      "R04-01",
+      "R04-02"
+    ],
+    "statut": "documenté"
+  },
+  {
+    "id": "HYD-051",
+    "libelle": "ETo",
+    "definition": "Évapotranspiration d’une surface de référence, mm/j.",
+    "chapitres": "4.08",
+    "sources": [
+      "R04-01",
+      "R04-02"
+    ],
+    "statut": "documenté"
+  },
+  {
+    "id": "HYD-052",
+    "libelle": "Kc",
+    "definition": "Coefficient cultural reliant ETc et ETo.",
+    "chapitres": "4.08",
+    "sources": [
+      "R04-01",
+      "R04-02"
+    ],
+    "statut": "documenté"
+  },
+  {
+    "id": "HYD-053",
+    "libelle": "Ks",
+    "definition": "Facteur de réduction de transpiration en cas de stress hydrique.",
+    "chapitres": "4.08",
+    "sources": [
+      "R04-01",
+      "R04-02"
+    ],
+    "statut": "documenté"
+  },
+  {
+    "id": "HYD-054",
+    "libelle": "Déficit hydrique Dr",
+    "definition": "Épuisement du réservoir racinaire depuis la capacité au champ, mm.",
+    "chapitres": "4.08",
+    "sources": [
+      "R04-01",
+      "R04-02"
+    ],
+    "statut": "documenté"
+  },
+  {
+    "id": "HYD-055",
+    "libelle": "Étiage",
+    "definition": "Période ou état de faible débit.",
+    "chapitres": "4.09",
+    "sources": [
+      "R04-09",
+      "R04-11",
+      "R04-15",
+      "R04-16",
+      "R04-22",
+      "R04-32"
+    ],
+    "statut": "documenté"
+  },
+  {
+    "id": "HYD-056",
+    "libelle": "Rabattement",
+    "definition": "Abaissement de niveau d’eau lié au pompage, m.",
+    "chapitres": "4.09",
+    "sources": [
+      "R04-09",
+      "R04-11",
+      "R04-15",
+      "R04-16",
+      "R04-22",
+      "R04-32"
+    ],
+    "statut": "documenté"
+  },
+  {
+    "id": "HYD-057",
+    "libelle": "Débit exploitable",
+    "definition": "Débit disponible compte tenu des contraintes physiques, écologiques et légales.",
+    "chapitres": "4.09",
+    "sources": [
+      "R04-09",
+      "R04-11",
+      "R04-15",
+      "R04-16",
+      "R04-22",
+      "R04-32"
+    ],
+    "statut": "documenté"
+  },
+  {
+    "id": "HYD-058",
+    "libelle": "Volume mort",
+    "definition": "Volume indisponible dans la configuration d’exploitation retenue.",
+    "chapitres": "4.10",
+    "sources": [
+      "R04-17",
+      "R04-29",
+      "R04-31"
+    ],
+    "statut": "documenté"
+  },
+  {
+    "id": "HYD-059",
+    "libelle": "Fiabilité volumétrique",
+    "definition": "Volume servi divisé par volume demandé.",
+    "chapitres": "4.10",
+    "sources": [
+      "R04-17",
+      "R04-29",
+      "R04-31"
+    ],
+    "statut": "documenté"
+  },
+  {
+    "id": "HYD-060",
+    "libelle": "Charge hydraulique",
+    "definition": "Énergie mécanique par unité de poids, exprimée en mètres.",
+    "chapitres": "4.11",
+    "sources": [
+      "R04-29",
+      "R04-35"
+    ],
+    "statut": "documenté"
+  },
+  {
+    "id": "HYD-061",
+    "libelle": "HMT",
+    "definition": "Charge totale qu’une pompe doit fournir au débit considéré.",
+    "chapitres": "4.11",
+    "sources": [
+      "R04-29",
+      "R04-35"
+    ],
+    "statut": "documenté"
+  },
+  {
+    "id": "HYD-062",
+    "libelle": "Darcy-Weisbach",
+    "definition": "Relation de calcul de pertes de charge par frottement en conduite.",
+    "chapitres": "4.11",
+    "sources": [
+      "R04-29",
+      "R04-35"
+    ],
+    "statut": "documenté"
+  },
+  {
+    "id": "HYD-063",
+    "libelle": "DUlq",
+    "definition": "Rapport du débit moyen du quart inférieur au débit moyen total.",
+    "chapitres": "4.12",
+    "sources": [
+      "R04-16",
+      "R04-18",
+      "R04-19",
+      "R04-20",
+      "R04-29",
+      "R04-34"
+    ],
+    "statut": "documenté"
+  },
+  {
+    "id": "HYD-064",
+    "libelle": "SAR",
+    "definition": "Indice de risque sodique fondé sur sodium, calcium et magnésium.",
+    "chapitres": "4.12",
+    "sources": [
+      "R04-16",
+      "R04-18",
+      "R04-19",
+      "R04-20",
+      "R04-29",
+      "R04-34"
+    ],
+    "statut": "documenté"
+  },
+  {
+    "id": "HYD-065",
+    "libelle": "Hydropériode",
+    "definition": "Régime temporel de submersion et de saturation d’un milieu.",
+    "chapitres": "4.14",
+    "sources": [
+      "R04-21",
+      "R04-22",
+      "R04-23",
+      "R04-24",
+      "R04-32"
+    ],
+    "statut": "documenté"
+  },
+  {
+    "id": "HYD-066",
+    "libelle": "Méthode rationnelle",
+    "definition": "Approximation du débit de pointe sous hypothèses de pluie et bassin.",
+    "chapitres": "4.13",
+    "sources": [
+      "R04-14",
+      "R04-17",
+      "R04-27",
+      "R04-30",
+      "R04-33"
+    ],
+    "statut": "documenté"
+  },
+  {
+    "id": "HYD-067",
+    "libelle": "Manning-Strickler",
+    "definition": "Relation de transport en écoulement uniforme à surface libre.",
+    "chapitres": "4.13",
+    "sources": [
+      "R04-14",
+      "R04-17",
+      "R04-27",
+      "R04-30",
+      "R04-33"
+    ],
+    "statut": "documenté"
+  },
+  {
+    "id": "HYD-068",
+    "libelle": "Revanche",
+    "definition": "Marge verticale entre niveau de projet et sommet d’un ouvrage.",
+    "chapitres": "4.13",
+    "sources": [
+      "R04-14",
+      "R04-17",
+      "R04-27",
+      "R04-30",
+      "R04-33"
+    ],
+    "statut": "documenté"
+  },
+  {
+    "id": "HYD-069",
+    "libelle": "Débordement",
+    "definition": "Volume qui excède la capacité de stockage.",
+    "chapitres": "4.10",
+    "sources": [
+      "R04-17",
+      "R04-29",
+      "R04-31"
+    ],
+    "statut": "documenté"
+  },
+  {
+    "id": "HYD-070",
+    "libelle": "Productivité de l’eau",
+    "definition": "Production rapportée à un volume d’eau dont la définition doit être précisée.",
+    "chapitres": "4.08",
+    "sources": [
+      "R04-01",
+      "R04-02"
+    ],
+    "statut": "documenté"
+  }
+]

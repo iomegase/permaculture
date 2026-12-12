@@ -1,0 +1,266 @@
+[
+  {
+    "id": "S10-01",
+    "title": "ANSES — Alimentation : besoins et apports nutritionnels",
+    "url": "https://www.anses.fr/fr/dossier/alimentation-quels-besoins-et-apports-nutritionnels",
+    "type": "Synthèse institutionnelle",
+    "scope": "Repères de nutrition et limites de leur individualisation",
+    "verification": "notice ou extrait web repéré ; texte intégral non audité systématiquement"
+  },
+  {
+    "id": "S10-02",
+    "title": "ANSES — Table de composition nutritionnelle Ciqual 2025",
+    "url": "https://www.anses.fr/fr/article/table-composition-nutritionnelle-du-ciqual",
+    "type": "Base institutionnelle",
+    "scope": "Composition des aliments ; aucune ligne extraite pour les simulations",
+    "verification": "notice ou extrait web repéré ; texte intégral non audité systématiquement"
+  },
+  {
+    "id": "S10-03",
+    "title": "ANSES — Références nutritionnelles en vitamines et minéraux",
+    "url": "https://www.anses.fr/fr/article/references-nutritionnelles-vitamines-mineraux",
+    "type": "Synthèse institutionnelle",
+    "scope": "Fonctions et références par population",
+    "verification": "notice ou extrait web repéré ; texte intégral non audité systématiquement"
+  },
+  {
+    "id": "S10-04",
+    "title": "ANSES — Protéines : rôle, sources et apports recommandés",
+    "url": "https://www.anses.fr/fr/article/proteines-role-sources-et-apports-recommandes",
+    "type": "Synthèse institutionnelle",
+    "scope": "Référence adulte 0,83 g/kg/j",
+    "verification": "notice ou extrait web repéré ; texte intégral non audité systématiquement"
+  },
+  {
+    "id": "S10-05",
+    "title": "EFSA — Dietary reference values for nutrient intakes (2010)",
+    "url": "https://www.efsa.europa.eu/en/press/news/nda100326",
+    "type": "Synthèse institutionnelle",
+    "scope": "Glucides 45–60 % de l’énergie et fibres 25 g/j (adulte)",
+    "verification": "notice ou extrait web repéré ; texte intégral non audité systématiquement"
+  },
+  {
+    "id": "S10-06",
+    "title": "ANSES — Les lipides",
+    "url": "https://www.anses.fr/fr/article/lipides",
+    "type": "Synthèse institutionnelle",
+    "scope": "Fonctions et références des acides gras",
+    "verification": "notice ou extrait web repéré ; texte intégral non audité systématiquement"
+  },
+  {
+    "id": "S10-07",
+    "title": "Agreste — Statistique agricole annuelle et données agricoles",
+    "url": "https://agreste.agriculture.gouv.fr/agreste-web/",
+    "type": "Portail statistique",
+    "scope": "Source à consulter pour données de rendements ; accès direct limité",
+    "verification": "notice ou extrait web repéré ; texte intégral non audité systématiquement"
+  },
+  {
+    "id": "S10-08",
+    "title": "Agreste — Informations sur surfaces et rendements",
+    "url": "https://www.agreste.agriculture.gouv.fr/agreste-web/nouscontacter/DemandeContact/",
+    "type": "Portail statistique",
+    "scope": "Orientation vers SAA, pas de rendement importé",
+    "verification": "notice ou extrait web repéré ; texte intégral non audité systématiquement"
+  },
+  {
+    "id": "S10-09",
+    "title": "FAO — Food Loss and Waste Database",
+    "url": "https://www.fao.org/platform-food-loss-waste/flw-data/en",
+    "type": "Base internationale",
+    "scope": "Mesure des pertes selon étapes et produits",
+    "verification": "notice ou extrait web repéré ; texte intégral non audité systématiquement"
+  },
+  {
+    "id": "S10-10",
+    "title": "ANSES — Le botulisme : comment se prémunir ?",
+    "url": "https://www.anses.fr/fr/article/le-botulisme-comment-se-premunir",
+    "type": "Recommandation sanitaire",
+    "scope": "Risque de procédés insuffisants",
+    "verification": "notice ou extrait web repéré ; texte intégral non audité systématiquement"
+  },
+  {
+    "id": "S10-11",
+    "title": "NCHFP — Ensuring Safe Canned Foods",
+    "url": "https://nchfp.uga.edu/how/pickle/general-information-pickling/ensuring-safe-canned-foods/",
+    "type": "Guide institutionnel",
+    "scope": "Distinction acidité et procédé de conservation",
+    "verification": "notice ou extrait web repéré ; texte intégral non audité systématiquement"
+  },
+  {
+    "id": "S10-12",
+    "title": "NCHFP — Drying",
+    "url": "https://nchfp.uga.edu/how/dry",
+    "type": "Guide institutionnel",
+    "scope": "Procédures spécifiques au produit",
+    "verification": "notice ou extrait web repéré ; texte intégral non audité systématiquement"
+  },
+  {
+    "id": "S10-13",
+    "title": "NCHFP — Recommended Canners",
+    "url": "https://nchfp.uga.edu/how/can/general-information/recommended-canners/",
+    "type": "Guide institutionnel",
+    "scope": "Équipements validés et aliments peu acides",
+    "verification": "notice ou extrait web repéré ; texte intégral non audité systématiquement"
+  },
+  {
+    "id": "S10-14",
+    "title": "NCHFP — Sun Drying",
+    "url": "https://nchfp.uga.edu/how/dry/sun-drying",
+    "type": "Guide institutionnel",
+    "scope": "Limites du séchage extérieur",
+    "verification": "notice ou extrait web repéré ; texte intégral non audité systématiquement"
+  },
+  {
+    "id": "S10-15",
+    "title": "NCHFP — General Information on Fermenting",
+    "url": "https://nchfp.uga.edu/how/ferment/general-information-on-fermenting/",
+    "type": "Guide institutionnel",
+    "scope": "Respect des proportions et du sel",
+    "verification": "notice ou extrait web repéré ; texte intégral non audité systématiquement"
+  },
+  {
+    "id": "S10-16",
+    "title": "Union européenne — Règlement (CE) 852/2004",
+    "url": "https://eur-lex.europa.eu/eli/reg/2004/852/oj",
+    "type": "Texte réglementaire",
+    "scope": "Hygiène des denrées ; vérifier version consolidée et obligations spécifiques",
+    "verification": "notice ou extrait web repéré ; texte intégral non audité systématiquement"
+  },
+  {
+    "id": "S10-17",
+    "title": "NCHFP — Packaging and Storing Dried Foods",
+    "url": "https://nchfp.uga.edu/how/dry/drying-general/packaging-and-storing-dried-foods/",
+    "type": "Guide institutionnel",
+    "scope": "Conditionnement et maîtrise de l’humidité",
+    "verification": "notice ou extrait web repéré ; texte intégral non audité systématiquement"
+  },
+  {
+    "id": "S10-18",
+    "title": "ADEME — Se chauffer au bois : bons gestes",
+    "url": "https://agirpourlatransition.ademe.fr/particuliers/amenager-maison/chauffer/chauffage-bois-moins-consommer-moins-polluer",
+    "type": "Guide institutionnel",
+    "scope": "Humidité et performance de combustion",
+    "verification": "notice ou extrait web repéré ; texte intégral non audité systématiquement"
+  },
+  {
+    "id": "S10-19",
+    "title": "IGN — inventIF, écologie forestière",
+    "url": "https://inventif.ign.fr/ecologie/",
+    "type": "Inventaire institutionnel",
+    "scope": "Définition de la production biologique",
+    "verification": "notice ou extrait web repéré ; texte intégral non audité systématiquement"
+  },
+  {
+    "id": "S10-20",
+    "title": "FAO — Allen et al., Crop Evapotranspiration, Irrigation and Drainage Paper 56 (1998)",
+    "url": "https://www.fao.org/land-water/land/land-governance-and-planning/land-resources-planning-toolbox/detail/crop-evapotranspiration-%28crop-et0%29/en",
+    "type": "Référence méthodologique",
+    "scope": "ET0 et Kc, description du modèle",
+    "verification": "notice ou extrait web repéré ; texte intégral non audité systématiquement"
+  },
+  {
+    "id": "S10-21",
+    "title": "Tamburini et al. — Agricultural diversification promotes multiple ecosystem services without compromising yield (2020)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33148637/",
+    "type": "Méta-analyse ; notice/résumé",
+    "scope": "Effets moyens et limites d’extrapolation",
+    "verification": "notice ou extrait web repéré ; texte intégral non audité systématiquement"
+  },
+  {
+    "id": "S10-22",
+    "title": "Beillouin et al. — Positive but variable effects of crop diversification on biodiversity and ecosystem services (2021)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34114719/",
+    "type": "Synthèse quantitative ; notice/résumé",
+    "scope": "Hétérogénéité des effets",
+    "verification": "notice ou extrait web repéré ; texte intégral non audité systématiquement"
+  },
+  {
+    "id": "S10-23",
+    "title": "OMS — Guidelines for drinking-water quality (2026)",
+    "url": "https://www.who.int/publications/i/item/9789240121225",
+    "type": "Guide institutionnel ; notice",
+    "scope": "Gestion des risques et qualité de l’eau",
+    "verification": "notice ou extrait web repéré ; texte intégral non audité systématiquement"
+  },
+  {
+    "id": "S10-24",
+    "title": "Service Public — Récupération de l’eau de pluie",
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F31481",
+    "type": "Information réglementaire",
+    "scope": "Usages domestiques et séparation des réseaux",
+    "verification": "notice ou extrait web repéré ; texte intégral non audité systématiquement"
+  },
+  {
+    "id": "S10-25",
+    "title": "Commission européenne, JRC — Photovoltaic Geographical Information System",
+    "url": "https://joint-research-centre.ec.europa.eu/photovoltaic-geographical-information-system-pvgis_en",
+    "type": "Outil et documentation",
+    "scope": "Productible local ; aucune simulation réelle de site",
+    "verification": "notice ou extrait web repéré ; texte intégral non audité systématiquement"
+  },
+  {
+    "id": "S10-26",
+    "title": "DRAAF — Résultats économiques 2024 des exploitations agricoles (RICA)",
+    "url": "https://draaf.occitanie.agriculture.gouv.fr/resultats-economiques-et-situation-financiere-des-exploitations-agricoles-d-a9805.html?id_rub=801",
+    "type": "Enquête comptable institutionnelle",
+    "scope": "Repères économiques, pas de ratios transposés",
+    "verification": "notice ou extrait web repéré ; texte intégral non audité systématiquement"
+  },
+  {
+    "id": "S10-27",
+    "title": "INRAE — Les microfermes, un projet de vie au cœur d’un territoire (2017)",
+    "url": "https://www.inrae.fr/actualites/microfermes-projet-vie-au-coeur-dun-territoire",
+    "type": "Synthèse de recherche",
+    "scope": "Conditions de viabilité et simulations",
+    "verification": "notice ou extrait web repéré ; texte intégral non audité systématiquement"
+  },
+  {
+    "id": "S10-28",
+    "title": "FranceAgriMer — Réseau des nouvelles des marchés",
+    "url": "https://www.franceagrimer.fr/chiffre-et-analyses-economiques/observatoires/reseau-des-nouvelles-des-marches-rnm",
+    "type": "Observatoire des prix",
+    "scope": "Sources de prix par stade de commercialisation",
+    "verification": "notice ou extrait web repéré ; texte intégral non audité systématiquement"
+  },
+  {
+    "id": "S10-29",
+    "title": "INRAE — Ferme du Bec Hellouin : la beauté rend productif (2016)",
+    "url": "https://www.inrae.fr/actualites/ferme-du-bec-hellouin-beaute-rend-productif",
+    "type": "Étude de cas ; synthèse publique",
+    "scope": "Conditions de performance, non généralisation",
+    "verification": "notice ou extrait web repéré ; texte intégral non audité systématiquement"
+  },
+  {
+    "id": "S10-30",
+    "title": "Small-scale urban agriculture results in high yields but requires judicious management of inputs to achieve sustainability (2019)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30584110/",
+    "type": "Étude empirique ; résumé",
+    "scope": "Compromis travail, ressources, rendement",
+    "verification": "notice ou extrait web repéré ; texte intégral non audité systématiquement"
+  },
+  {
+    "id": "S10-31",
+    "title": "Ministère de l’Agriculture — Circuit court et local",
+    "url": "https://documentation.ma-cantine.agriculture.gouv.fr/fr/article/circuit-court-et-local-de-quoi-parle-t-on-et-comment-les-declarer-1akdr2y/",
+    "type": "Information institutionnelle",
+    "scope": "Définition de circuit court",
+    "verification": "notice ou extrait web repéré ; texte intégral non audité systématiquement"
+  },
+  {
+    "id": "S10-32",
+    "title": "SEMAE — Règles de commercialisation des semences et plants",
+    "url": "https://www.semae.fr/distributeur-agricole/regles-de-commercialisation-des-semences-et-plants/",
+    "type": "Synthèse réglementaire interprofessionnelle",
+    "scope": "Règles selon espèces, variétés et utilisateurs",
+    "verification": "notice ou extrait web repéré ; texte intégral non audité systématiquement"
+  },
+  {
+    "id": "S10-33",
+    "title": "SEMAE — Réglementation des semences et plants",
+    "url": "https://www.semae.fr/reglementation-semences/",
+    "type": "Synthèse réglementaire interprofessionnelle",
+    "scope": "Contrôle officiel et santé des végétaux",
+    "verification": "notice ou extrait web repéré ; texte intégral non audité systématiquement"
+  }
+]

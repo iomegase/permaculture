@@ -1,0 +1,433 @@
+[
+  {
+    "id": "SOL-001",
+    "nom": "Sol",
+    "definition": "Milieu poreux organisé, constitué de phases minérale, organique, liquide et gazeuse, habité par des organismes.",
+    "synonymes": [
+      "soil"
+    ],
+    "chapitre": "2.01",
+    "source_ids": [
+      "S01",
+      "S02"
+    ]
+  },
+  {
+    "id": "SOL-002",
+    "nom": "Pédogenèse",
+    "definition": "Ensemble des processus formant et différenciant un sol au cours du temps.",
+    "synonymes": [
+      "pedogenesis"
+    ],
+    "chapitre": "2.01",
+    "source_ids": [
+      "S01"
+    ]
+  },
+  {
+    "id": "SOL-003",
+    "nom": "Horizon pédologique",
+    "definition": "Couche identifiée à partir de propriétés morphologiques et analytiques distinctes.",
+    "synonymes": [
+      "soil horizon"
+    ],
+    "chapitre": "2.01",
+    "source_ids": [
+      "S01"
+    ]
+  },
+  {
+    "id": "SOL-004",
+    "nom": "Texture",
+    "definition": "Distribution massique des tailles de particules minérales de la terre fine.",
+    "synonymes": [
+      "soil texture"
+    ],
+    "chapitre": "2.02",
+    "source_ids": [
+      "S03"
+    ]
+  },
+  {
+    "id": "SOL-005",
+    "nom": "Structure",
+    "definition": "Organisation spatiale des particules, agrégats et pores.",
+    "synonymes": [
+      "soil structure"
+    ],
+    "chapitre": "2.02",
+    "source_ids": [
+      "S01",
+      "S02"
+    ]
+  },
+  {
+    "id": "SOL-006",
+    "nom": "Masse volumique apparente sèche",
+    "definition": "Masse sèche de sol rapportée au volume total occupé.",
+    "synonymes": [
+      "bulk density"
+    ],
+    "chapitre": "2.02",
+    "source_ids": [
+      "S04"
+    ]
+  },
+  {
+    "id": "SOL-007",
+    "nom": "Porosité",
+    "definition": "Fraction du volume total occupée par les vides.",
+    "synonymes": [
+      "porosity"
+    ],
+    "chapitre": "2.02",
+    "source_ids": [
+      "S04"
+    ]
+  },
+  {
+    "id": "SOL-008",
+    "nom": "Compaction",
+    "definition": "Réduction du volume poreux sous l'effet de contraintes mécaniques.",
+    "synonymes": [
+      "soil compaction"
+    ],
+    "chapitre": "2.02",
+    "source_ids": [
+      "S04"
+    ]
+  },
+  {
+    "id": "SOL-009",
+    "nom": "Capacité au champ",
+    "definition": "Teneur en eau après drainage d'une partie de l'eau gravitaire, selon une définition opérationnelle.",
+    "synonymes": [
+      "field capacity"
+    ],
+    "chapitre": "2.03",
+    "source_ids": [
+      "S05"
+    ]
+  },
+  {
+    "id": "SOL-010",
+    "nom": "Point de flétrissement permanent",
+    "definition": "Teneur en eau associée conventionnellement à un potentiel matriciel voisin de −1 500 kPa.",
+    "synonymes": [
+      "permanent wilting point"
+    ],
+    "chapitre": "2.03",
+    "source_ids": [
+      "S05"
+    ]
+  },
+  {
+    "id": "SOL-011",
+    "nom": "Réserve utile",
+    "definition": "Quantité d'eau comprise entre les teneurs en eau retenues aux bornes de disponibilité, sur une profondeur donnée.",
+    "synonymes": [
+      "available water capacity"
+    ],
+    "chapitre": "2.03",
+    "source_ids": [
+      "S05"
+    ]
+  },
+  {
+    "id": "SOL-012",
+    "nom": "Capacité d'échange cationique",
+    "definition": "Quantité de charges positives échangeables qu'un sol peut retenir selon une méthode donnée.",
+    "synonymes": [
+      "cation exchange capacity",
+      "CEC"
+    ],
+    "chapitre": "2.04",
+    "source_ids": [
+      "S06"
+    ]
+  },
+  {
+    "id": "SOL-013",
+    "nom": "pH",
+    "definition": "Opposé du logarithme décimal de l'activité des ions hydrogène.",
+    "synonymes": [
+      "pH"
+    ],
+    "chapitre": "2.04",
+    "source_ids": [
+      "S07"
+    ]
+  },
+  {
+    "id": "SOL-014",
+    "nom": "Pouvoir tampon",
+    "definition": "Résistance du milieu à une variation de pH après apport acide ou basique.",
+    "synonymes": [
+      "buffer capacity"
+    ],
+    "chapitre": "2.04",
+    "source_ids": [
+      "S07"
+    ]
+  },
+  {
+    "id": "SOL-015",
+    "nom": "Conductivité électrique",
+    "definition": "Aptitude d'une solution à conduire le courant électrique, liée aux ions dissous.",
+    "synonymes": [
+      "electrical conductivity",
+      "EC"
+    ],
+    "chapitre": "2.04",
+    "source_ids": [
+      "S08"
+    ]
+  },
+  {
+    "id": "SOL-016",
+    "nom": "Matière organique du sol",
+    "definition": "Ensemble des constituants organiques du sol, dont les fractions particulaires et associées aux minéraux.",
+    "synonymes": [
+      "soil organic matter",
+      "SOM"
+    ],
+    "chapitre": "2.05",
+    "source_ids": [
+      "S09",
+      "S10"
+    ]
+  },
+  {
+    "id": "SOL-017",
+    "nom": "Minéralisation",
+    "definition": "Transformation de constituants organiques en formes minérales par des processus biologiques ou chimiques.",
+    "synonymes": [
+      "mineralization"
+    ],
+    "chapitre": "2.05",
+    "source_ids": [
+      "S11"
+    ]
+  },
+  {
+    "id": "SOL-018",
+    "nom": "Rapport C/N",
+    "definition": "Rapport massique du carbone à l'azote d'un matériau.",
+    "synonymes": [
+      "carbon nitrogen ratio"
+    ],
+    "chapitre": "2.05",
+    "source_ids": [
+      "S09",
+      "S11"
+    ]
+  },
+  {
+    "id": "SOL-019",
+    "nom": "Stock de carbone organique",
+    "definition": "Masse de carbone organique par unité de surface et profondeur définies.",
+    "synonymes": [
+      "soil organic carbon stock"
+    ],
+    "chapitre": "2.05",
+    "source_ids": [
+      "S12"
+    ]
+  },
+  {
+    "id": "SOL-020",
+    "nom": "Biodisponibilité",
+    "definition": "Fraction d'un élément susceptible d'être acquise par un organisme dans des conditions données.",
+    "synonymes": [
+      "bioavailability"
+    ],
+    "chapitre": "2.06",
+    "source_ids": [
+      "S07",
+      "S13"
+    ]
+  },
+  {
+    "id": "SOL-021",
+    "nom": "Carence minérale",
+    "definition": "Insuffisance d'un élément essentiel limitant une fonction ou la croissance.",
+    "synonymes": [
+      "nutrient deficiency"
+    ],
+    "chapitre": "2.06",
+    "source_ids": [
+      "S13"
+    ]
+  },
+  {
+    "id": "SOL-022",
+    "nom": "Fixation biologique de l'azote",
+    "definition": "Réduction du diazote atmosphérique en ammoniac par des microorganismes diazotrophes.",
+    "synonymes": [
+      "biological nitrogen fixation"
+    ],
+    "chapitre": "2.07",
+    "source_ids": [
+      "S11"
+    ]
+  },
+  {
+    "id": "SOL-023",
+    "nom": "Nitrification",
+    "definition": "Oxydation biologique de l'ammoniac ou ammonium vers le nitrite et le nitrate.",
+    "synonymes": [
+      "nitrification"
+    ],
+    "chapitre": "2.07",
+    "source_ids": [
+      "S11"
+    ]
+  },
+  {
+    "id": "SOL-024",
+    "nom": "Dénitrification",
+    "definition": "Réduction respiratoire d'oxydes d'azote vers des produits gazeux.",
+    "synonymes": [
+      "denitrification"
+    ],
+    "chapitre": "2.07",
+    "source_ids": [
+      "S11"
+    ]
+  },
+  {
+    "id": "SOL-025",
+    "nom": "Microbiome du sol",
+    "definition": "Communauté microbienne et, selon la définition, ses génomes et son environnement fonctionnel.",
+    "synonymes": [
+      "soil microbiome"
+    ],
+    "chapitre": "2.08",
+    "source_ids": [
+      "S02",
+      "S16"
+    ]
+  },
+  {
+    "id": "SOL-026",
+    "nom": "Rhizosphère",
+    "definition": "Volume de sol influencé par la présence et les activités d'une racine.",
+    "synonymes": [
+      "rhizosphere"
+    ],
+    "chapitre": "2.08",
+    "source_ids": [
+      "S16"
+    ]
+  },
+  {
+    "id": "SOL-027",
+    "nom": "Exsudation racinaire",
+    "definition": "Libération de composés par les racines vivantes dans leur environnement.",
+    "synonymes": [
+      "root exudation"
+    ],
+    "chapitre": "2.08",
+    "source_ids": [
+      "S16"
+    ]
+  },
+  {
+    "id": "SOL-028",
+    "nom": "Mycorhize",
+    "definition": "Association symbiotique entre un champignon et les organes souterrains d'une plante.",
+    "synonymes": [
+      "mycorrhiza"
+    ],
+    "chapitre": "2.08",
+    "source_ids": [
+      "S17"
+    ]
+  },
+  {
+    "id": "SOL-029",
+    "nom": "Réseau trophique du sol",
+    "definition": "Ensemble des relations alimentaires entre organismes du sol et leurs ressources.",
+    "synonymes": [
+      "soil food web"
+    ],
+    "chapitre": "2.09",
+    "source_ids": [
+      "S18"
+    ]
+  },
+  {
+    "id": "SOL-030",
+    "nom": "Bioturbation",
+    "definition": "Redistribution physique du sol par les organismes vivants.",
+    "synonymes": [
+      "bioturbation"
+    ],
+    "chapitre": "2.09",
+    "source_ids": [
+      "S18",
+      "S19"
+    ]
+  },
+  {
+    "id": "SOL-031",
+    "nom": "Échantillon composite",
+    "definition": "Mélange de prélèvements élémentaires représentant une zone et une profondeur définies.",
+    "synonymes": [
+      "composite sample"
+    ],
+    "chapitre": "2.10",
+    "source_ids": [
+      "S20"
+    ]
+  },
+  {
+    "id": "SOL-032",
+    "nom": "Bio-indication végétale",
+    "definition": "Inférence écologique fondée sur la distribution ou l'abondance de plantes indicatrices.",
+    "synonymes": [
+      "plant bioindication"
+    ],
+    "chapitre": "2.10",
+    "source_ids": [
+      "S21"
+    ]
+  },
+  {
+    "id": "SOL-033",
+    "nom": "Érosion hydrique",
+    "definition": "Détachement et transport de particules du sol par les précipitations et écoulements.",
+    "synonymes": [
+      "water erosion"
+    ],
+    "chapitre": "2.11",
+    "source_ids": [
+      "S22"
+    ]
+  },
+  {
+    "id": "SOL-034",
+    "nom": "Lessivage de solutés",
+    "definition": "Transport de substances dissoutes sous la zone étudiée par l'eau drainante.",
+    "synonymes": [
+      "solute leaching"
+    ],
+    "chapitre": "2.11",
+    "source_ids": [
+      "S11"
+    ]
+  },
+  {
+    "id": "SOL-035",
+    "nom": "Culture de couverture",
+    "definition": "Culture implantée principalement pour protéger ou améliorer des fonctions du système entre ou avec les cultures de production.",
+    "synonymes": [
+      "cover crop"
+    ],
+    "chapitre": "2.11",
+    "source_ids": [
+      "S22",
+      "S23"
+    ]
+  }
+]

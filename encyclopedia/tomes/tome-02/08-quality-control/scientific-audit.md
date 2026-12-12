@@ -1,0 +1,5 @@
+# Audit interne — tome 2
+
+37 pages ; 16603 mots extraits du PDF ; 11 chapitres ; 31 références identifiées dont 8 nouvelles ; 49 concepts ; 9 figures ; 116 liens. Les 12 calculs de l’approfondissement sont recalculés dans le CSV associé. Les données fictives sont étiquetées. Les 28 sujets de la partie Sols sont abordés ; leur niveau d’approfondissement varie. L’accès intégral aux sources n’est pas garanti. Les références antérieures n’ont pas toutes été revérifiées dans ce lot. Les sources nouvelles sont documentées par notices et extraits. Aucun résultat de laboratoire universel ne peut être prescrit. Les seuils de fertilisation sont dépendants des calibrations locales. Le classeur d’origine est conservé sans modification.
+
+Contrôle technique : PDF rendu intégralement ; sommaire de 17 entrées, texte sélectionnable, liens présents. Les formules nouvelles sont vérifiées par calcul Python. La revue éditoriale utilise des planches-contact ; les liens externes hérités ne sont pas tous revérifiés.

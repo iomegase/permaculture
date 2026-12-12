@@ -1,0 +1,24 @@
+S11-01	World Flora Online	Download data et backbone taxonomique	https://www.worldfloraonline.org/downloadData	Documentation institutionnelle
+S11-02	Royal Botanic Gardens, Kew	Plants of the World Online: About	https://powo.science.kew.org/about	Documentation institutionnelle
+S11-03	TDWG	Darwin Core List of Terms	https://dwc.tdwg.org/list/	Standard
+S11-04	GBIF	API Reference	https://techdocs.gbif.org/en/openapi/	Documentation technique
+S11-05	GBIF	Data quality requirements: Occurrence datasets	https://www.gbif.org/data-quality-requirements-occurrences	Documentation technique
+S11-06	GBIF	Terms of use	https://www.gbif.org/terms	Conditions d'utilisation
+S11-07	Kattge et al. (2020)	TRY plant trait database – enhanced coverage and open access	https://doi.org/10.1111/gcb.14904	Article ; notice bibliographique consultée
+S11-08	TRY	Data portal	https://www.try-db.org/TryWeb/Database.php	Documentation institutionnelle
+S11-09	MIAPPE	Minimum Information About a Plant Phenotyping Experiment	https://www.miappe.org/	Standard communautaire
+S11-10	BrAPI	Breeding API	https://brapi.org/	Standard communautaire
+S11-11	W3C (2013)	PROV-O: The PROV Ontology	https://www.w3.org/TR/prov-o/	Recommandation
+S11-12	Blanchet, Cazelles et Gravel (2020)	Co-occurrence is not evidence of ecological interactions	https://doi.org/10.1111/ele.13525	Article ; résumé consulté
+S11-13	ISRIC	SoilGrids – Global gridded soil information	https://isric.org/explore/soilgrids/	Documentation institutionnelle
+S11-14	Copernicus Climate Data Store	ERA5-Land hourly data	https://cds.climate.copernicus.eu/datasets/reanalysis-era5-land	Documentation institutionnelle
+S11-15	van der Werf et al. (2007)	Yield-SAFE: a parameter-sparse process-based dynamic model	https://www.sciencedirect.com/science/article/abs/pii/S092585740600231X	Article ; résumé consulté
+S11-16	FAO	AquaCrop – The FAO Crop Water Productivity Model	https://www.fao.org/aquacrop/en/	Documentation institutionnelle
+S11-17	Roberts et al. (2017)	Cross-validation strategies for data with temporal, spatial, hierarchical, or phylogenetic structure	https://doi.org/10.1111/ecog.02881	Article ; résumé consulté
+S11-18	Google OR-Tools	CP-SAT Solver	https://developers.google.com/optimization/cp/cp_solver/	Documentation technique
+S11-19	PostGIS	ST_Intersects	https://postgis.net/docs/ST_Intersects.html	Documentation technique
+S11-20	JSON Schema	Draft 2020-12	https://json-schema.org/draft/2020-12	Spécification
+S11-21	OpenAPI Initiative	OpenAPI Specification	https://spec.openapis.org/oas/	Spécification
+S11-22	scikit-learn	Metrics and scoring: quantifying the quality of predictions	https://scikit-learn.org/stable/modules/model_evaluation.html	Documentation technique
+S11-23	GBIF	Quick guide to publishing data	https://www.gbif.org/publishing-data	Documentation institutionnelle
+S11-24	GBIF	API Downloads	https://techdocs.gbif.org/en/data-use/api-downloads	Documentation technique

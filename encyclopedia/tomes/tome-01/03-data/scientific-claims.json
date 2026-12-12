@@ -1,0 +1,167 @@
+[
+  {
+    "id": "PC-T01-C001",
+    "text": "Le terme permaculture désigne plusieurs dimensions, dont le design et le mouvement.",
+    "chapter": "1.01",
+    "source_ids": [
+      "F01"
+    ],
+    "evidence": "documentaire",
+    "context": "Revue ; accès à la notice et extraits ; littérature anglophone et hétérogénéité des définitions",
+    "review": "audit interne ciblé ; pas de revue indépendante"
+  },
+  {
+    "id": "PC-T01-C002",
+    "text": "Des travaux étayent des applications de principes pris séparément ; ils ne valident pas tout système.",
+    "chapter": "1.03",
+    "source_ids": [
+      "F03"
+    ],
+    "evidence": "C",
+    "context": "Revue narrative ; pratiques et principes, pas validation de systèmes complets",
+    "review": "audit interne ciblé ; pas de revue indépendante"
+  },
+  {
+    "id": "PC-T01-C003",
+    "text": "La diversification est associée à des gains moyens de services sans baisse moyenne de rendement dans la synthèse.",
+    "chapter": "1.08",
+    "source_ids": [
+      "F07"
+    ],
+    "evidence": "A",
+    "context": "Méta-analyse de second ordre ; résultats agrégés, systèmes hétérogènes ; résumé et extraits consultés",
+    "review": "audit interne ciblé ; pas de revue indépendante"
+  },
+  {
+    "id": "PC-T01-C004",
+    "text": "Neuf sites permaculturels appariés présentent des stocks de carbone supérieurs aux témoins locaux ; association non causale.",
+    "chapter": "1.16",
+    "source_ids": [
+      "F08"
+    ],
+    "evidence": "C",
+    "context": "Article accessible ; méthodes, résultats et figures décrites consultés ; neuf sites appariés sans randomisation.",
+    "review": "audit interne ciblé ; pas de revue indépendante"
+  },
+  {
+    "id": "PC-T01-C005",
+    "text": "La diversité modifie la stabilité de la production dans une expérience de prairie à long terme.",
+    "chapter": "1.13",
+    "source_ids": [
+      "F11"
+    ],
+    "evidence": "B",
+    "context": "Notice et résumé consultés ; essai de prairie, non extrapolable directement à un verger",
+    "review": "audit interne ciblé ; pas de revue indépendante"
+  },
+  {
+    "id": "PC-T01-C006",
+    "text": "Facilitation, tolérance et inhibition sont des cadres explicatifs de succession.",
+    "chapter": "1.14",
+    "source_ids": [
+      "F12"
+    ],
+    "evidence": "théorique",
+    "context": "Notice consultée ; cadre conceptuel, pas prédiction locale",
+    "review": "audit interne ciblé ; pas de revue indépendante"
+  },
+  {
+    "id": "PC-T01-C007",
+    "text": "Le différentiel de rendement bio/conventionnel varie avec les pratiques de diversification.",
+    "chapter": "1.17",
+    "source_ids": [
+      "F14"
+    ],
+    "evidence": "A",
+    "context": "Résumé indexé consulté ; accès direct bloqué ; détails statistiques à vérifier",
+    "review": "audit interne ciblé ; pas de revue indépendante"
+  },
+  {
+    "id": "PC-T01-C008",
+    "text": "La diversité a augmenté la résistance de productivité aux extrêmes climatiques dans une synthèse d’expériences en prairie, sans effet net de récupération détecté.",
+    "chapter": "1.13",
+    "source_ids": [
+      "F20"
+    ],
+    "evidence": "A",
+    "context": "Notice, résumé et synthèse éditoriale ; 46 expériences de prairie, pas un essai maraîcher",
+    "review": "audit interne ciblé ; pas de revue indépendante"
+  },
+  {
+    "id": "PC-T01-C009",
+    "text": "Les effets médians de diversification varient avec les pratiques et services.",
+    "chapter": "1.16",
+    "source_ids": [
+      "F22"
+    ],
+    "evidence": "A",
+    "context": "Résumé consulté ; 95 méta-analyses, hétérogénéité et chevauchement possibles",
+    "review": "audit interne ciblé ; pas de revue indépendante"
+  },
+  {
+    "id": "PC-T01-C010",
+    "text": "Une synthèse relie diversité, pollinisation et contrôle biologique aux performances de production.",
+    "chapter": "1.16",
+    "source_ids": [
+      "F23"
+    ],
+    "evidence": "B",
+    "context": "Résumé et extraits consultés ; 89 études, 1 475 sites ; analyses de relations entre variables",
+    "review": "audit interne ciblé ; pas de revue indépendante"
+  },
+  {
+    "id": "PC-T01-C011",
+    "text": "Le LER compare les surfaces pures nécessaires à une même production mixte.",
+    "chapter": "1.08",
+    "source_ids": [
+      "F24"
+    ],
+    "evidence": "méthodologique",
+    "context": "Notice et résumé ; définition et cadre de comparaison du LER",
+    "review": "audit interne ciblé ; pas de revue indépendante"
+  },
+  {
+    "id": "PC-T01-C012",
+    "text": "Les effets de sélection et complémentarité peuvent être partitionnés dans un dispositif approprié.",
+    "chapter": "1.13",
+    "source_ids": [
+      "F27"
+    ],
+    "evidence": "méthodologique",
+    "context": "Notice et résumé ; méthode de partition des effets dans les expériences de biodiversité",
+    "review": "audit interne ciblé ; pas de revue indépendante"
+  },
+  {
+    "id": "PC-T01-C013",
+    "text": "La durée des pratiques de diversification est associée à des gains relatifs de plusieurs services et de rentabilité ; pas de variation significative du rendement avec la durée.",
+    "chapter": "1.16",
+    "source_ids": [
+      "F28"
+    ],
+    "evidence": "A",
+    "context": "Synthèse de second ordre ; durées parfois estimées, disparités géographiques.",
+    "review": "audit interne ciblé ; pas de revue indépendante"
+  },
+  {
+    "id": "PC-T01-C014",
+    "text": "Les différences de rendement entre biologique et conventionnel dépendent du contexte agronomique.",
+    "chapter": "1.17",
+    "source_ids": [
+      "F29"
+    ],
+    "evidence": "A",
+    "context": "Méta-analyse ; ne pas appliquer un écart moyen comme coefficient local.",
+    "review": "audit interne ciblé ; pas de revue indépendante"
+  },
+  {
+    "id": "PC-T01-C015",
+    "text": "Les effets de la gestion biologique sur la diversité varient selon les organismes et l’intensité du paysage.",
+    "chapter": "1.17",
+    "source_ids": [
+      "F30"
+    ],
+    "evidence": "A",
+    "context": "Méta-analyse hiérarchique ; ne permet pas de déduire un rendement.",
+    "review": "audit interne ciblé ; pas de revue indépendante"
+  }
+]

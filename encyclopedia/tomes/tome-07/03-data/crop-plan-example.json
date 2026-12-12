@@ -1,0 +1,41 @@
+[
+  {
+    "id": "B01-P01-C01",
+    "bloc": "B01",
+    "planche": "P01",
+    "culture": "Laitue",
+    "famille": "Asteraceae",
+    "surface_m2": 24,
+    "semis": "2027-02-15",
+    "debut_occupation": "2027-03-15",
+    "fin_occupation": "2027-05-10",
+    "recolte_prevue_kg": 50,
+    "statut": "hypothèse"
+  },
+  {
+    "id": "B01-P01-C02",
+    "bloc": "B01",
+    "planche": "P01",
+    "culture": "Haricot",
+    "famille": "Fabaceae",
+    "surface_m2": 24,
+    "semis": "2027-05-17",
+    "debut_occupation": "2027-05-17",
+    "fin_occupation": "2027-08-31",
+    "recolte_prevue_kg": 45,
+    "statut": "hypothèse"
+  },
+  {
+    "id": "B01-P01-C03",
+    "bloc": "B01",
+    "planche": "P01",
+    "culture": "Épinard",
+    "famille": "Amaranthaceae",
+    "surface_m2": 24,
+    "semis": "2027-09-10",
+    "debut_occupation": "2027-09-10",
+    "fin_occupation": "2027-12-10",
+    "recolte_prevue_kg": 35,
+    "statut": "hypothèse"
+  }
+]

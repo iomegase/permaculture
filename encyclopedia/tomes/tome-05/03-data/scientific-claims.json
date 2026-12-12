@@ -1,0 +1,195 @@
+[
+  {
+    "id": "AF-CLM-001",
+    "sujet": "Complémentarité",
+    "affirmation": "Le cadre de Cannell recherche la capture de ressources autrement non exploitées.",
+    "niveau_preuve": "D",
+    "sources": [
+      "R05-02"
+    ],
+    "limites": "Hypothèse biophysique, non preuve d’une association."
+  },
+  {
+    "id": "AF-CLM-002",
+    "sujet": "Recherche jardins-forêts",
+    "affirmation": "Deux revues exploratoires distinctes signalent des lacunes de données longitudinales.",
+    "niveau_preuve": "C",
+    "sources": [
+      "R05-03",
+      "R05-04"
+    ],
+    "limites": "Corpora distincts, chevauchement possible; études hétérogènes."
+  },
+  {
+    "id": "AF-CLM-003",
+    "sujet": "Flandre",
+    "affirmation": "L’enquête sur 23 jardins-forêts documente la diversité des configurations.",
+    "niveau_preuve": "C",
+    "sources": [
+      "R05-05"
+    ],
+    "limites": "Enquête descriptive."
+  },
+  {
+    "id": "AF-CLM-004",
+    "sujet": "Succession",
+    "affirmation": "Facilitation, tolérance et inhibition sont des mécanismes proposés, non des phases obligatoires.",
+    "niveau_preuve": "cadre théorique",
+    "sources": [
+      "R05-06",
+      "R05-07"
+    ],
+    "limites": "Mécanismes pouvant coexister."
+  },
+  {
+    "id": "AF-CLM-005",
+    "sujet": "Lumière",
+    "affirmation": "Une approximation exponentielle relie la transmission au LAI.",
+    "niveau_preuve": "modèle établi",
+    "sources": [
+      "R05-08"
+    ],
+    "limites": "Coefficient et structure du couvert conditionnent l’application."
+  },
+  {
+    "id": "AF-CLM-006",
+    "sujet": "Racines",
+    "affirmation": "Dans l’étude des noyers hybrides avec blé, les racines fines sont distribuées plus profondément.",
+    "niveau_preuve": "B",
+    "sources": [
+      "R05-09"
+    ],
+    "limites": "Deux peuplements; contexte spécifique."
+  },
+  {
+    "id": "AF-CLM-007",
+    "sujet": "Modélisation",
+    "affirmation": "Hi-sAFe associe les processus des arbres et cultures.",
+    "niveau_preuve": "modèle",
+    "sources": [
+      "R05-10"
+    ],
+    "limites": "Pas de simulation calibrée dans le tome."
+  },
+  {
+    "id": "AF-CLM-008",
+    "sujet": "Carbone",
+    "affirmation": "Dans les sites français étudiés, des taux moyens positifs de stockage sont estimés.",
+    "niveau_preuve": "B",
+    "sources": [
+      "R05-12"
+    ],
+    "limites": "Plages entre sites et comparaison à témoins."
+  },
+  {
+    "id": "AF-CLM-009",
+    "sujet": "Carbone tempéré",
+    "affirmation": "La synthèse de 61 observations documente des taux variables de stockage dans les sols.",
+    "niveau_preuve": "A",
+    "sources": [
+      "R05-13"
+    ],
+    "limites": "Hétérogénéité; nature du ± à confirmer."
+  },
+  {
+    "id": "AF-CLM-010",
+    "sujet": "Pollinisation",
+    "affirmation": "Les variétés de noisetier doivent être compatibles en pollen et phénologie.",
+    "niveau_preuve": "guide technique",
+    "sources": [
+      "R05-15"
+    ],
+    "limites": "Vérifier cultivar, conditions locales."
+  },
+  {
+    "id": "AF-CLM-011",
+    "sujet": "Myrtille",
+    "affirmation": "Un guide horticole situe le pH recommandé dans un domaine acide de 4,0–5,5.",
+    "niveau_preuve": "guide technique",
+    "sources": [
+      "R05-18"
+    ],
+    "limites": "Recommandation locale, méthode de pH non spécifiée."
+  },
+  {
+    "id": "AF-CLM-012",
+    "sujet": "Vent",
+    "affirmation": "La synthèse trouve une plage de porosité optique favorable à une rangée.",
+    "niveau_preuve": "A",
+    "sources": [
+      "R05-23"
+    ],
+    "limites": "Non généralisable aux autres structures."
+  },
+  {
+    "id": "AF-CLM-013",
+    "sujet": "Rendement allées",
+    "affirmation": "La synthèse de 18 essais rapporte une réduction moyenne de 30 % du grain.",
+    "niveau_preuve": "A",
+    "sources": [
+      "R05-25"
+    ],
+    "limites": "Ne concerne pas les récoltes du jardin-forêt complet."
+  },
+  {
+    "id": "AF-CLM-014",
+    "sujet": "Sécheresse",
+    "affirmation": "Une étude allemande rapporte un bénéfice de présence des arbres sur l’orge en année sèche.",
+    "niveau_preuve": "B",
+    "sources": [
+      "R05-26"
+    ],
+    "limites": "Site et année spécifiques."
+  },
+  {
+    "id": "AF-CLM-015",
+    "sujet": "Champignons",
+    "affirmation": "La durée indicative de colonisation des bûches de shiitake est de 6–18 mois.",
+    "niveau_preuve": "guide technique",
+    "sources": [
+      "R05-28"
+    ],
+    "limites": "Souche et conditions variables."
+  },
+  {
+    "id": "AF-CLM-016",
+    "sujet": "Polycultures",
+    "affirmation": "Dans la comparaison américaine, production massique faible malgré des bénéfices écologiques.",
+    "niveau_preuve": "C",
+    "sources": [
+      "R05-30"
+    ],
+    "limites": "Systèmes non équivalents, étude observationnelle."
+  },
+  {
+    "id": "AF-CLM-017",
+    "sujet": "Biodiversité",
+    "affirmation": "La synthèse cumulative de 2021 nuance les bénéfices de biodiversité selon le témoin.",
+    "niveau_preuve": "A",
+    "sources": [
+      "R05-32",
+      "R05-33"
+    ],
+    "limites": "Effets hétérogènes, non universels."
+  },
+  {
+    "id": "AF-CLM-018",
+    "sujet": "Services",
+    "affirmation": "La carte 2026 identifie des lacunes de preuve sur 30 des 38 groupes CICES.",
+    "niveau_preuve": "C",
+    "sources": [
+      "R05-34"
+    ],
+    "limites": "Couverture documentaire et non absence d’effet."
+  },
+  {
+    "id": "AF-CLM-019",
+    "sujet": "Suède",
+    "affirmation": "La recherche participative sur 12 fermes décrit l’établissement de jardins-forêts.",
+    "niveau_preuve": "C",
+    "sources": [
+      "R05-36"
+    ],
+    "limites": "Pas d’essai long de rendement."
+  }
+]

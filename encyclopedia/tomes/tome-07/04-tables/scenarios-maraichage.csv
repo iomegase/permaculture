@@ -1,0 +1,4 @@
+scenario,net_m2,rendement_vendu_kg_m2_an,prix_eur_kg,quantite_kg,ca_eur,charges_variables_eur,charges_fixes_eur,solde_eur,heures,solde_eur_h,nature
+Prudent,960,2.5,2.8,2400.0,6720.0,2600,3000,1120.0,900,1.2444444444444445,simulation hypothétique
+Central,960,4,3.2,3840,12288.0,3500,3000,5788.0,1050,5.512380952380952,simulation hypothétique
+Favorable,960,5.5,3.5,5280.0,18480.0,4800,3000,10680.0,1200,8.9,simulation hypothétique

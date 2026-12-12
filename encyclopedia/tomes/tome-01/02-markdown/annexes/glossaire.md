@@ -1,0 +1,38 @@
+# Glossaire
+
+- **Agroécologie** — Discipline, pratiques et mouvement mobilisant l’écologie pour les systèmes alimentaires. (1.01, 1.08, 1.17).
+- **Autonomie** — Capacité à satisfaire un besoin dans une frontière et une durée définies. (1.02, 1.19).
+- **Biomimétisme** — Inspiration de mécanismes biologiques, à tester dans le contexte cible. (1.04, 1.10).
+- **Capacité de charge** — Effectif soutenable dans des conditions et une durée spécifiées. (1.05, 1.12).
+- **Carbone organique** — Carbone présent dans les composés organiques ; stock distinct des flux. (1.07, 1.15).
+- **Communauté** — Ensemble de populations coexistant dans un milieu. (1.05, 1.06).
+- **Complémentarité** — Contribution conjointe liée à une utilisation différenciée ou facilitée des ressources. (1.13).
+- **Covariance** — Mesure de variation conjointe de deux variables. (1.13).
+- **Diversité fonctionnelle** — Variabilité des traits liés aux fonctions écologiques. (1.13).
+- **Écosystème** — Communauté et environnement physique en interaction. (1.04, 1.05).
+- **Émergence** — Propriété issue des interactions de composants. (1.04).
+- **Équivalence de surface** — Ratio LER comparant mélange et cultures pures. (1.08).
+- **Facilitation** — Interaction favorable à au moins un partenaire dans le contexte étudié. (1.06, 1.14).
+- **Flux** — Quantité transférée par unité de temps. (1.04, 1.15).
+- **Hystérésis** — Dépendance de la trajectoire à l’histoire du système. (1.12).
+- **Immigration** — Entrée d’individus dans une population délimitée. (1.05).
+- **Indice foliaire** — Surface de feuilles rapportée à la surface de sol. (1.10).
+- **Interaction factorielle** — Écart à l’additivité des effets dans une échelle donnée. (1.18).
+- **Minéralisation** — Transformation de matière organique en formes minérales. (1.07).
+- **Niche écologique** — Ensemble de conditions et de ressources permettant la persistance. (1.05).
+- **Nitrification** — Oxydation microbienne de l’ammonium vers nitrite et nitrate. (1.07).
+- **Ontologie** — Représentation explicite de concepts, propriétés et relations. (1.09).
+- **Pareto** — Frontière des options non dominées pour les critères choisis. (1.19).
+- **Population** — Individus d’une espèce dans une aire et une période définies. (1.05).
+- **Production primaire nette** — Production primaire brute moins respiration autotrophe. (1.15).
+- **Pseudoréplication** — Confusion entre sous-échantillons et unités expérimentales indépendantes. (1.18).
+- **Redondance fonctionnelle** — Pluralité de composants pouvant assurer une même fonction. (1.03, 1.13).
+- **Résilience** — Persistance de fonctions et relations face aux perturbations ; à distinguer de la récupération. (1.05, 1.12).
+- **Résistance** — Amplitude de changement pendant une perturbation. (1.05, 1.13).
+- **Rétroaction** — Effet en retour d’une variable sur sa propre dynamique. (1.04, 1.12).
+- **Richesse spécifique** — Nombre d’espèces recensées dans une unité donnée. (1.13).
+- **Sélection** — Contribution liée à la dominance des espèces selon leur performance. (1.13).
+- **Stock** — Quantité présente à un instant donné. (1.04, 1.15).
+- **Succession** — Changement de composition et structure d’une communauté dans le temps. (1.06, 1.14).
+- **Témoin** — Modalité de référence définie pour une comparaison. (1.16, 1.18).
+- **Unité fonctionnelle** — Dénominateur explicite d’une comparaison de systèmes. (1.08, 1.17).

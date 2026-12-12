@@ -1,0 +1,58 @@
+[
+  {
+    "id": "F08-01",
+    "fonction": "Régulation biologique",
+    "mecanisme": "Prédation, parasitisme, antagonisme",
+    "indicateur": "Densité et dommages du ravageur",
+    "sources": [
+      "R08-40",
+      "R08-42"
+    ]
+  },
+  {
+    "id": "F08-02",
+    "fonction": "Pollinisation",
+    "mecanisme": "Transfert de pollen compatible",
+    "indicateur": "Nouaison et visites standardisées",
+    "sources": [
+      "R08-43"
+    ]
+  },
+  {
+    "id": "F08-03",
+    "fonction": "Refuge",
+    "mecanisme": "Ressources, abri et microclimat",
+    "indicateur": "Occupation et reproduction",
+    "sources": [
+      "R08-46"
+    ]
+  },
+  {
+    "id": "F08-04",
+    "fonction": "Connectivité",
+    "mecanisme": "Déplacement entre habitats",
+    "indicateur": "Occupation, continuité et franchissement",
+    "sources": [
+      "R08-46"
+    ]
+  },
+  {
+    "id": "F08-05",
+    "fonction": "Décomposition",
+    "mecanisme": "Transformation des matières organiques",
+    "indicateur": "Perte de masse ou activité mesurée",
+    "sources": [
+      "R08-50"
+    ]
+  },
+  {
+    "id": "F08-06",
+    "fonction": "Conservation",
+    "mecanisme": "Maintien des espèces et habitats",
+    "indicateur": "Richesse et état de conservation",
+    "sources": [
+      "R08-48",
+      "R08-51"
+    ]
+  }
+]

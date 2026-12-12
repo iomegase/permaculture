@@ -1,0 +1,7 @@
+﻿id,valeur,unite,nature,source,contexte
+Q06-01,98,méta-analyses,compte rapporté,R06-01,diversification agricole
+Q06-02,5160,études originales,compte rapporté,R06-01,diversification agricole
+Q06-03,41946,comparaisons,compte rapporté,R06-01,diversification agricole
+Q06-04,16,%,effet agrégé moyen rapporté,R06-02,service de régulation ; IC non extrait
+Q06-05,552,expériences,compte rapporté,R06-03,diversification et régulation herbivores
+Q06-06,28,cas déclarés,toxicovigilance,R06-22,"confusions colchique/ail des ours ou poireau sauvage, 2020–2022"

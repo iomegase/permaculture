@@ -1,0 +1,134 @@
+[
+  {
+    "id": "HYD-REL-001",
+    "source_id": "HYD-003",
+    "relation": "conditionne",
+    "cible_id": "HYD-041"
+  },
+  {
+    "id": "HYD-REL-002",
+    "source_id": "HYD-042",
+    "relation": "représente",
+    "cible_id": "HYD-003"
+  },
+  {
+    "id": "HYD-REL-003",
+    "source_id": "HYD-041",
+    "relation": "délimite la surface contributive",
+    "cible_id": "HYD-021"
+  },
+  {
+    "id": "HYD-REL-004",
+    "source_id": "HYD-020",
+    "relation": "peut réduire",
+    "cible_id": "HYD-021"
+  },
+  {
+    "id": "HYD-REL-005",
+    "source_id": "HYD-046",
+    "relation": "influence",
+    "cible_id": "HYD-020"
+  },
+  {
+    "id": "HYD-REL-006",
+    "source_id": "HYD-022",
+    "relation": "borne supérieure conventionnelle",
+    "cible_id": "HYD-024"
+  },
+  {
+    "id": "HYD-REL-007",
+    "source_id": "HYD-023",
+    "relation": "borne inférieure conventionnelle",
+    "cible_id": "HYD-024"
+  },
+  {
+    "id": "HYD-REL-008",
+    "source_id": "HYD-049",
+    "relation": "détermine avec p",
+    "cible_id": "HYD-050"
+  },
+  {
+    "id": "HYD-REL-009",
+    "source_id": "HYD-051",
+    "relation": "contribue au calcul",
+    "cible_id": "HYD-026"
+  },
+  {
+    "id": "HYD-REL-010",
+    "source_id": "HYD-052",
+    "relation": "multiplie pour obtenir ETc",
+    "cible_id": "HYD-051"
+  },
+  {
+    "id": "HYD-REL-011",
+    "source_id": "HYD-054",
+    "relation": "détermine selon le modèle",
+    "cible_id": "HYD-053"
+  },
+  {
+    "id": "HYD-REL-012",
+    "source_id": "HYD-055",
+    "relation": "peut limiter",
+    "cible_id": "HYD-057"
+  },
+  {
+    "id": "HYD-REL-013",
+    "source_id": "HYD-058",
+    "relation": "réduit le volume utile",
+    "cible_id": "HYD-029"
+  },
+  {
+    "id": "HYD-REL-014",
+    "source_id": "HYD-069",
+    "relation": "sortie de bilan",
+    "cible_id": "HYD-029"
+  },
+  {
+    "id": "HYD-REL-015",
+    "source_id": "HYD-060",
+    "relation": "composante",
+    "cible_id": "HYD-061"
+  },
+  {
+    "id": "HYD-REL-016",
+    "source_id": "HYD-062",
+    "relation": "quantifie une perte",
+    "cible_id": "HYD-061"
+  },
+  {
+    "id": "HYD-REL-017",
+    "source_id": "HYD-063",
+    "relation": "évalue l’uniformité",
+    "cible_id": "HYD-034"
+  },
+  {
+    "id": "HYD-REL-018",
+    "source_id": "HYD-064",
+    "relation": "risque selon EC et sol",
+    "cible_id": "HYD-020"
+  },
+  {
+    "id": "HYD-REL-019",
+    "source_id": "HYD-065",
+    "relation": "caractérise",
+    "cible_id": "HYD-040"
+  },
+  {
+    "id": "HYD-REL-020",
+    "source_id": "HYD-039",
+    "relation": "modifie potentiellement",
+    "cible_id": "HYD-065"
+  },
+  {
+    "id": "HYD-REL-021",
+    "source_id": "HYD-066",
+    "relation": "estime un débit de pointe",
+    "cible_id": "HYD-021"
+  },
+  {
+    "id": "HYD-REL-022",
+    "source_id": "HYD-067",
+    "relation": "aide à estimer transport sous hypothèses",
+    "cible_id": "HYD-032"
+  }
+]

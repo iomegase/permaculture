@@ -1,0 +1,4 @@
+id,bloc,planche,culture,famille,surface_m2,semis,debut_occupation,fin_occupation,recolte_prevue_kg,statut
+B01-P01-C01,B01,P01,Laitue,Asteraceae,24,2027-02-15,2027-03-15,2027-05-10,50,hypothèse
+B01-P01-C02,B01,P01,Haricot,Fabaceae,24,2027-05-17,2027-05-17,2027-08-31,45,hypothèse
+B01-P01-C03,B01,P01,Épinard,Amaranthaceae,24,2027-09-10,2027-09-10,2027-12-10,35,hypothèse

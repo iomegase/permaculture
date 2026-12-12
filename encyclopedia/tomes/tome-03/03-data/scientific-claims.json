@@ -1,0 +1,65 @@
+[
+  {
+    "id": "CLAIM-03-001",
+    "sources": "V20",
+    "affirmation": "Les BX du maïs modulent les rétroactions du sol via le microbiote",
+    "niveau": "B",
+    "conditions": "génotypes et sols conditionnés"
+  },
+  {
+    "id": "CLAIM-03-002",
+    "sources": "V24",
+    "affirmation": "Le limonène de Tagetes patula contribue à limiter les aleurodes de serre",
+    "niveau": "B",
+    "conditions": "serre, Trialeurodes vaporariorum"
+  },
+  {
+    "id": "CLAIM-03-003",
+    "sources": "V21",
+    "affirmation": "LER de prélèvement du P moyen 1,24 ± 0,04 (erreur standard)",
+    "niveau": "A",
+    "conditions": "méta-analyse céréales/légumineuses ; pas toute paire"
+  },
+  {
+    "id": "CLAIM-03-004",
+    "sources": "V22",
+    "affirmation": "Complémentarité des acquisitions d’azote",
+    "niveau": "A",
+    "conditions": "29 études de terrain tempérées"
+  },
+  {
+    "id": "CLAIM-03-005",
+    "sources": "V25",
+    "affirmation": "Les bandes fleuries modifient les services de régulation et pollinisation",
+    "niveau": "A",
+    "conditions": "effets variables ; rendement non garanti"
+  },
+  {
+    "id": "CLAIM-03-006",
+    "sources": "V18",
+    "affirmation": "Les preuves de bénéfices universels des réseaux mycorhiziens sont insuffisantes",
+    "niveau": "C",
+    "conditions": "revue critique de la littérature forestière"
+  },
+  {
+    "id": "CLAIM-03-007",
+    "sources": "V19",
+    "affirmation": "Les interactions végétales peuvent devenir moins négatives avec le stress",
+    "niveau": "A",
+    "conditions": "727 tests ; dépend de l’indicateur"
+  },
+  {
+    "id": "CLAIM-03-008",
+    "sources": "V15;V16",
+    "affirmation": "Les voies PRR et NLR interagissent",
+    "niveau": "B",
+    "conditions": "expériences moléculaires, plantes modèles"
+  },
+  {
+    "id": "CLAIM-03-009",
+    "sources": "V26",
+    "affirmation": "La phytoextraction varie selon espèce et environnement",
+    "niveau": "A",
+    "conditions": "48 herbacées ; pas recommandation alimentaire"
+  }
+]

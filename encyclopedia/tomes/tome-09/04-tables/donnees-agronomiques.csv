@@ -1,0 +1,13 @@
+indicateur,valeur,unite,type_donnee,source_id,conditions
+température de stockage orthodoxe,-18,°C,standard technique,S09-01;S09-42,stockage spécialisé après séchage
+"tomate, nombre de parents pour maintien",10,plants (borne inférieure),guide technique,S09-05,10–20 selon guide ; pas seuil universel
+"tomate, nombre de parents pour maintien",20,plants (borne supérieure),guide technique,S09-05,10–20 selon guide
+"poule bio, aire extérieure",4,m²/oiseau,norme juridique,S09-22,pondeuses visées par règlement
+"poule bio, densité intérieure maximale",6,oiseaux/m²,norme juridique,S09-22,surface utilisable
+"cuivre chèvre, référence basse",15,mg/kg MS,manuel vétérinaire,S09-26,non dose de supplément
+"cuivre chèvre, référence haute",25,mg/kg MS,manuel vétérinaire,S09-26,non dose de supplément
+"cuivre mouton, référence basse",5,mg/kg MS,manuel vétérinaire,S09-26,non dose de supplément
+"cuivre mouton, référence haute",8,mg/kg MS,manuel vétérinaire,S09-26,non dose de supplément
+germination exemple,90,%,simulation,,100 graines fictives
+surface paddock exemple,321.428571,m²,calcul sur hypothèses,,"6 kg MS/j, 3 j, 700 kg MS/ha, efficacité 0,8"
+foin hivernal exemple,1245.674740484429,kg brut,calcul sur hypothèses,,"4 animaux, 150 jours, 1,5 kg MS/j"

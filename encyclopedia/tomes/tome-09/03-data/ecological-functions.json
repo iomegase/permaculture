@@ -1,0 +1,48 @@
+[
+  {
+    "id": "EF09-01",
+    "fonction": "pollinisation",
+    "organismes": "Abeilles et autres pollinisateurs",
+    "limites": "Service dépendant de la culture et du paysage",
+    "source_ids": [
+      "S09-30",
+      "S09-31"
+    ]
+  },
+  {
+    "id": "EF09-02",
+    "fonction": "gestion herbacée",
+    "organismes": "Moutons, oies, ânes",
+    "limites": "Effet variable avec charge, saison et ressource",
+    "source_ids": [
+      "S09-17",
+      "S09-18"
+    ]
+  },
+  {
+    "id": "EF09-03",
+    "fonction": "gestion ligneuse",
+    "organismes": "Chèvres",
+    "limites": "Effet conditionnel ; arbres sensibles à protéger",
+    "source_ids": [
+      "S09-26"
+    ]
+  },
+  {
+    "id": "EF09-04",
+    "fonction": "recyclage nutriments",
+    "organismes": "Animaux d’élevage",
+    "limites": "Déjections issues de ressources importées ou locales ; risque d’excès",
+    "source_ids": []
+  },
+  {
+    "id": "EF09-05",
+    "fonction": "recherche invertébrés",
+    "organismes": "Canards, poules",
+    "limites": "Effet à vérifier expérimentalement, non sélectif",
+    "source_ids": [
+      "S09-20",
+      "S09-23"
+    ]
+  }
+]

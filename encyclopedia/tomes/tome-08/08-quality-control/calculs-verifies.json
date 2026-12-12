@@ -1,0 +1,200 @@
+[
+  {
+    "feuille": "Incidence",
+    "cellule": "B8",
+    "valeur": 0.1,
+    "attendu": 0.1
+  },
+  {
+    "feuille": "Incidence",
+    "cellule": "B9",
+    "valeur": 10,
+    "attendu": 10
+  },
+  {
+    "feuille": "Incidence",
+    "cellule": "B10",
+    "valeur": 0.1285400136697275,
+    "attendu": 0.1285400136697275
+  },
+  {
+    "feuille": "Incidence",
+    "cellule": "B11",
+    "valeur": 0.0850648896781564,
+    "attendu": 0.0850648896781564
+  },
+  {
+    "feuille": "Incidence",
+    "cellule": "B12",
+    "valeur": 4.347512399157111,
+    "attendu": 4.347512399157111
+  },
+  {
+    "feuille": "Incidence",
+    "cellule": "B13",
+    "valeur": 21.36049033478839,
+    "attendu": 21.36049033478839
+  },
+  {
+    "feuille": "Épidémie",
+    "cellule": "B10",
+    "valeur": 25.127565939220045,
+    "attendu": 25.127565939220037
+  },
+  {
+    "feuille": "Épidémie",
+    "cellule": "B11",
+    "valeur": 3.1677777175068473,
+    "attendu": 3.1677777175068473
+  },
+  {
+    "feuille": "Épidémie",
+    "cellule": "B12",
+    "valeur": 0.6335555435013693,
+    "attendu": 0.6335555435013696
+  },
+  {
+    "feuille": "Surveillance",
+    "cellule": "B14",
+    "valeur": 13,
+    "attendu": 13
+  },
+  {
+    "feuille": "Surveillance",
+    "cellule": "B15",
+    "valeur": 1,
+    "attendu": 1
+  },
+  {
+    "feuille": "Surveillance",
+    "cellule": "B16",
+    "valeur": 1.7,
+    "attendu": 1.7
+  },
+  {
+    "feuille": "Décision",
+    "cellule": "B13",
+    "valeur": 6.666666666666667,
+    "attendu": 6.666666666666667
+  },
+  {
+    "feuille": "Décision",
+    "cellule": "B14",
+    "valeur": 68.75,
+    "attendu": 68.75
+  },
+  {
+    "feuille": "AUDPC",
+    "cellule": "B14",
+    "valeur": 227.5,
+    "attendu": 227.5
+  },
+  {
+    "feuille": "AUDPC",
+    "cellule": "B15",
+    "valeur": 140,
+    "attendu": 140
+  },
+  {
+    "feuille": "AUDPC",
+    "cellule": "B16",
+    "valeur": 38.46153846153846,
+    "attendu": 38.46153846153846
+  },
+  {
+    "feuille": "Biocontrôle",
+    "cellule": "B8",
+    "valeur": 2.857142857142857,
+    "attendu": 2.857142857142857
+  },
+  {
+    "feuille": "Biocontrôle",
+    "cellule": "B9",
+    "valeur": 10,
+    "attendu": 10
+  },
+  {
+    "feuille": "Extraits",
+    "cellule": "B10",
+    "valeur": 20,
+    "attendu": 20
+  },
+  {
+    "feuille": "Extraits",
+    "cellule": "B11",
+    "valeur": 80,
+    "attendu": 80
+  },
+  {
+    "feuille": "Extraits",
+    "cellule": "B12",
+    "valeur": 40,
+    "attendu": 40
+  },
+  {
+    "feuille": "Extraits",
+    "cellule": "B16",
+    "valeur": 2,
+    "attendu": 2
+  },
+  {
+    "feuille": "Extraits",
+    "cellule": "B17",
+    "valeur": 1,
+    "attendu": 1
+  },
+  {
+    "feuille": "Extraits",
+    "cellule": "B18",
+    "valeur": 9,
+    "attendu": 9
+  },
+  {
+    "feuille": "Diversité",
+    "cellule": "B11",
+    "valeur": 100,
+    "attendu": 100
+  },
+  {
+    "feuille": "Diversité",
+    "cellule": "B12",
+    "valeur": 1.2798542258336674,
+    "attendu": 1.2798542258336676
+  },
+  {
+    "feuille": "Diversité",
+    "cellule": "B13",
+    "valeur": 3.5961154666243216,
+    "attendu": 3.5961154666243225
+  },
+  {
+    "feuille": "Diversité",
+    "cellule": "B14",
+    "valeur": 12,
+    "attendu": 12
+  },
+  {
+    "feuille": "Diversité",
+    "cellule": "B15",
+    "valeur": 13.636363636363647,
+    "attendu": 13.636363636363647
+  },
+  {
+    "feuille": "Mare et BACI",
+    "cellule": "B12",
+    "valeur": 120,
+    "attendu": 120
+  },
+  {
+    "feuille": "Mare et BACI",
+    "cellule": "B13",
+    "valeur": 2.4,
+    "attendu": 2.4
+  },
+  {
+    "feuille": "Mare et BACI",
+    "cellule": "B14",
+    "valeur": 5,
+    "attendu": 5
+  }
+]

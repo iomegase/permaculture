@@ -1,0 +1,33 @@
+01	ANSES — Alimentation : besoins et apports nutritionnels	https://www.anses.fr/fr/dossier/alimentation-quels-besoins-et-apports-nutritionnels	Synthèse institutionnelle	Repères de nutrition et limites de leur individualisation
+02	ANSES — Table de composition nutritionnelle Ciqual 2025	https://www.anses.fr/fr/article/table-composition-nutritionnelle-du-ciqual	Base institutionnelle	Composition des aliments ; aucune ligne extraite pour les simulations
+03	ANSES — Références nutritionnelles en vitamines et minéraux	https://www.anses.fr/fr/article/references-nutritionnelles-vitamines-mineraux	Synthèse institutionnelle	Fonctions et références par population
+04	ANSES — Protéines : rôle, sources et apports recommandés	https://www.anses.fr/fr/article/proteines-role-sources-et-apports-recommandes	Synthèse institutionnelle	Référence adulte 0,83 g/kg/j
+05	EFSA — Dietary reference values for nutrient intakes (2010)	https://www.efsa.europa.eu/en/press/news/nda100326	Synthèse institutionnelle	Glucides 45–60 % de l’énergie et fibres 25 g/j (adulte)
+06	ANSES — Les lipides	https://www.anses.fr/fr/article/lipides	Synthèse institutionnelle	Fonctions et références des acides gras
+07	Agreste — Statistique agricole annuelle et données agricoles	https://agreste.agriculture.gouv.fr/agreste-web/	Portail statistique	Source à consulter pour données de rendements ; accès direct limité
+08	Agreste — Informations sur surfaces et rendements	https://www.agreste.agriculture.gouv.fr/agreste-web/nouscontacter/DemandeContact/	Portail statistique	Orientation vers SAA, pas de rendement importé
+09	FAO — Food Loss and Waste Database	https://www.fao.org/platform-food-loss-waste/flw-data/en	Base internationale	Mesure des pertes selon étapes et produits
+10	ANSES — Le botulisme : comment se prémunir ?	https://www.anses.fr/fr/article/le-botulisme-comment-se-premunir	Recommandation sanitaire	Risque de procédés insuffisants
+11	NCHFP — Ensuring Safe Canned Foods	https://nchfp.uga.edu/how/pickle/general-information-pickling/ensuring-safe-canned-foods/	Guide institutionnel	Distinction acidité et procédé de conservation
+12	NCHFP — Drying	https://nchfp.uga.edu/how/dry	Guide institutionnel	Procédures spécifiques au produit
+13	NCHFP — Recommended Canners	https://nchfp.uga.edu/how/can/general-information/recommended-canners/	Guide institutionnel	Équipements validés et aliments peu acides
+14	NCHFP — Sun Drying	https://nchfp.uga.edu/how/dry/sun-drying	Guide institutionnel	Limites du séchage extérieur
+15	NCHFP — General Information on Fermenting	https://nchfp.uga.edu/how/ferment/general-information-on-fermenting/	Guide institutionnel	Respect des proportions et du sel
+16	Union européenne — Règlement (CE) 852/2004	https://eur-lex.europa.eu/eli/reg/2004/852/oj	Texte réglementaire	Hygiène des denrées ; vérifier version consolidée et obligations spécifiques
+17	NCHFP — Packaging and Storing Dried Foods	https://nchfp.uga.edu/how/dry/drying-general/packaging-and-storing-dried-foods/	Guide institutionnel	Conditionnement et maîtrise de l’humidité
+18	ADEME — Se chauffer au bois : bons gestes	https://agirpourlatransition.ademe.fr/particuliers/amenager-maison/chauffer/chauffage-bois-moins-consommer-moins-polluer	Guide institutionnel	Humidité et performance de combustion
+19	IGN — inventIF, écologie forestière	https://inventif.ign.fr/ecologie/	Inventaire institutionnel	Définition de la production biologique
+20	FAO — Allen et al., Crop Evapotranspiration, Irrigation and Drainage Paper 56 (1998)	https://www.fao.org/land-water/land/land-governance-and-planning/land-resources-planning-toolbox/detail/crop-evapotranspiration-%28crop-et0%29/en	Référence méthodologique	ET0 et Kc, description du modèle
+21	Tamburini et al. — Agricultural diversification promotes multiple ecosystem services without compromising yield (2020)	https://pubmed.ncbi.nlm.nih.gov/33148637/	Méta-analyse ; notice/résumé	Effets moyens et limites d’extrapolation
+22	Beillouin et al. — Positive but variable effects of crop diversification on biodiversity and ecosystem services (2021)	https://pubmed.ncbi.nlm.nih.gov/34114719/	Synthèse quantitative ; notice/résumé	Hétérogénéité des effets
+23	OMS — Guidelines for drinking-water quality (2026)	https://www.who.int/publications/i/item/9789240121225	Guide institutionnel ; notice	Gestion des risques et qualité de l’eau
+24	Service Public — Récupération de l’eau de pluie	https://www.service-public.gouv.fr/particuliers/vosdroits/F31481	Information réglementaire	Usages domestiques et séparation des réseaux
+25	Commission européenne, JRC — Photovoltaic Geographical Information System	https://joint-research-centre.ec.europa.eu/photovoltaic-geographical-information-system-pvgis_en	Outil et documentation	Productible local ; aucune simulation réelle de site
+26	DRAAF — Résultats économiques 2024 des exploitations agricoles (RICA)	https://draaf.occitanie.agriculture.gouv.fr/resultats-economiques-et-situation-financiere-des-exploitations-agricoles-d-a9805.html?id_rub=801	Enquête comptable institutionnelle	Repères économiques, pas de ratios transposés
+27	INRAE — Les microfermes, un projet de vie au cœur d’un territoire (2017)	https://www.inrae.fr/actualites/microfermes-projet-vie-au-coeur-dun-territoire	Synthèse de recherche	Conditions de viabilité et simulations
+28	FranceAgriMer — Réseau des nouvelles des marchés	https://www.franceagrimer.fr/chiffre-et-analyses-economiques/observatoires/reseau-des-nouvelles-des-marches-rnm	Observatoire des prix	Sources de prix par stade de commercialisation
+29	INRAE — Ferme du Bec Hellouin : la beauté rend productif (2016)	https://www.inrae.fr/actualites/ferme-du-bec-hellouin-beaute-rend-productif	Étude de cas ; synthèse publique	Conditions de performance, non généralisation
+30	Small-scale urban agriculture results in high yields but requires judicious management of inputs to achieve sustainability (2019)	https://pubmed.ncbi.nlm.nih.gov/30584110/	Étude empirique ; résumé	Compromis travail, ressources, rendement
+31	Ministère de l’Agriculture — Circuit court et local	https://documentation.ma-cantine.agriculture.gouv.fr/fr/article/circuit-court-et-local-de-quoi-parle-t-on-et-comment-les-declarer-1akdr2y/	Information institutionnelle	Définition de circuit court
+32	SEMAE — Règles de commercialisation des semences et plants	https://www.semae.fr/distributeur-agricole/regles-de-commercialisation-des-semences-et-plants/	Synthèse réglementaire interprofessionnelle	Règles selon espèces, variétés et utilisateurs
+33	SEMAE — Réglementation des semences et plants	https://www.semae.fr/reglementation-semences/	Synthèse réglementaire interprofessionnelle	Contrôle officiel et santé des végétaux

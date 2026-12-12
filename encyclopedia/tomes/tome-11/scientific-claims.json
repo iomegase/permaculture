@@ -1,0 +1,36 @@
+[
+  {
+    "id": "C11-01",
+    "statement": "Les cooccurrences ne suffisent pas à établir une interaction causale.",
+    "sources": [
+      "S11-12"
+    ],
+    "status": "documented",
+    "chapter": "11.07"
+  },
+  {
+    "id": "C11-02",
+    "statement": "Les données SoilGrids de 250 m ne constituent pas une analyse de sol locale.",
+    "sources": [
+      "S11-13"
+    ],
+    "status": "documented_with_inference",
+    "chapter": "11.09"
+  },
+  {
+    "id": "C11-03",
+    "statement": "La validation par blocs tient compte des dépendances spatiales ou temporelles.",
+    "sources": [
+      "S11-17"
+    ],
+    "status": "documented",
+    "chapter": "11.20"
+  },
+  {
+    "id": "C11-04",
+    "statement": "La sélection synthétique A+C+D est optimale selon le modèle illustratif.",
+    "sources": [],
+    "status": "computed_synthetic",
+    "chapter": "11.11"
+  }
+]

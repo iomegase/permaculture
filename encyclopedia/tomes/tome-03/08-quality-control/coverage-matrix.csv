@@ -1,0 +1,41 @@
+﻿id,sujet,chapitre,statut,approfondissement,sources,nb_sources,niveau_preuve,donnees_quantitatives,applications,illustration,validation
+PV-001,Photosynthèse,3.01,rédigé,variable selon sujet,"V01,V06,V07,V08",4,voir chapitre,voir chapitre,voir chapitre,schéma de chapitre,contrôle éditorial; revue documentaire non systématique
+PV-002,Respiration cellulaire,3.02,rédigé,variable selon sujet,"V02,V04",2,voir chapitre,voir chapitre,voir chapitre,schéma de chapitre,contrôle éditorial; revue documentaire non systématique
+PV-003,Métabolisme végétal,3.02,rédigé,variable selon sujet,"V02,V04",2,voir chapitre,voir chapitre,voir chapitre,schéma de chapitre,contrôle éditorial; revue documentaire non systématique
+PV-004,Transport de la sève,3.03,rédigé,variable selon sujet,"V03,V09,V10",3,voir chapitre,voir chapitre,voir chapitre,schéma de chapitre,contrôle éditorial; revue documentaire non systématique
+PV-005,Évapotranspiration,3.03,rédigé,variable selon sujet,"V03,V09,V10",3,voir chapitre,voir chapitre,voir chapitre,schéma de chapitre,contrôle éditorial; revue documentaire non systématique
+PV-006,Nutrition minérale,3.04,rédigé,variable selon sujet,"V04,V27",2,voir chapitre,voir chapitre,voir chapitre,schéma de chapitre,contrôle éditorial; revue documentaire non systématique
+PV-007,Absorption racinaire,3.04,rédigé,variable selon sujet,"V04,V27",2,voir chapitre,voir chapitre,voir chapitre,schéma de chapitre,contrôle éditorial; revue documentaire non systématique
+PV-008,Hormones végétales,3.05,rédigé,variable selon sujet,"V04,V11,V12,V13",4,voir chapitre,voir chapitre,voir chapitre,schéma de chapitre,contrôle éditorial; revue documentaire non systématique
+PV-009,Germination et dormance,3.05,rédigé,variable selon sujet,"V04,V11,V12,V13",4,voir chapitre,voir chapitre,voir chapitre,schéma de chapitre,contrôle éditorial; revue documentaire non systématique
+PV-010,Croissance et développement,3.05,rédigé,variable selon sujet,"V04,V11,V12,V13",4,voir chapitre,voir chapitre,voir chapitre,schéma de chapitre,contrôle éditorial; revue documentaire non systématique
+PV-011,Photopériodisme,3.05,rédigé,variable selon sujet,"V04,V11,V12,V13",4,voir chapitre,voir chapitre,voir chapitre,schéma de chapitre,contrôle éditorial; revue documentaire non systématique
+PV-012,Vernalisation,3.05,rédigé,variable selon sujet,"V04,V11,V12,V13",4,voir chapitre,voir chapitre,voir chapitre,schéma de chapitre,contrôle éditorial; revue documentaire non systématique
+PV-013,Floraison et fructification,3.05,rédigé,variable selon sujet,"V04,V11,V12,V13",4,voir chapitre,voir chapitre,voir chapitre,schéma de chapitre,contrôle éditorial; revue documentaire non systématique
+PV-014,Reproduction sexuée et végétative,3.05,rédigé,variable selon sujet,"V04,V11,V12,V13",4,voir chapitre,voir chapitre,voir chapitre,schéma de chapitre,contrôle éditorial; revue documentaire non systématique
+PV-015,"Adaptation aux stress hydriques, thermiques et nutritionnels",3.06,rédigé,variable selon sujet,"V09,V14",2,voir chapitre,voir chapitre,voir chapitre,schéma de chapitre,contrôle éditorial; revue documentaire non systématique
+PV-016,Résistance au gel et à la sécheresse,3.06,rédigé,variable selon sujet,"V09,V14",2,voir chapitre,voir chapitre,voir chapitre,schéma de chapitre,contrôle éditorial; revue documentaire non systématique
+PV-017,Systèmes immunitaires végétaux,3.07,rédigé,variable selon sujet,"V15,V16,V17",3,voir chapitre,voir chapitre,voir chapitre,schéma de chapitre,contrôle éditorial; revue documentaire non systématique
+PV-018,Communication chimique entre végétaux,3.07,rédigé,variable selon sujet,"V15,V16,V17",3,voir chapitre,voir chapitre,voir chapitre,schéma de chapitre,contrôle éditorial; revue documentaire non systématique
+PV-019,Métabolites secondaires,3.07,rédigé,variable selon sujet,"V15,V16,V17",3,voir chapitre,voir chapitre,voir chapitre,schéma de chapitre,contrôle éditorial; revue documentaire non systématique
+PV-020,Symbiose,3.08,rédigé,variable selon sujet,"V18,V19",2,voir chapitre,voir chapitre,voir chapitre,schéma de chapitre,contrôle éditorial; revue documentaire non systématique
+PV-021,Mutualisme,3.08,rédigé,variable selon sujet,"V18,V19",2,voir chapitre,voir chapitre,voir chapitre,schéma de chapitre,contrôle éditorial; revue documentaire non systématique
+PV-022,Commensalisme,3.08,rédigé,variable selon sujet,"V18,V19",2,voir chapitre,voir chapitre,voir chapitre,schéma de chapitre,contrôle éditorial; revue documentaire non systématique
+PV-023,Facilitation écologique,3.08,rédigé,variable selon sujet,"V18,V19",2,voir chapitre,voir chapitre,voir chapitre,schéma de chapitre,contrôle éditorial; revue documentaire non systématique
+PV-024,Compétition racinaire,3.08,rédigé,variable selon sujet,"V18,V19",2,voir chapitre,voir chapitre,voir chapitre,schéma de chapitre,contrôle éditorial; revue documentaire non systématique
+PV-025,Compétition lumineuse,3.08,rédigé,variable selon sujet,"V18,V19",2,voir chapitre,voir chapitre,voir chapitre,schéma de chapitre,contrôle éditorial; revue documentaire non systématique
+PV-026,Parasitisme,3.08,rédigé,variable selon sujet,"V18,V19",2,voir chapitre,voir chapitre,voir chapitre,schéma de chapitre,contrôle éditorial; revue documentaire non systématique
+PV-027,Allélopathie,3.09,rédigé,variable selon sujet,"V05,V20",2,voir chapitre,voir chapitre,voir chapitre,schéma de chapitre,contrôle éditorial; revue documentaire non systématique
+PV-028,Plantes fixatrices d’azote,3.10,rédigé,variable selon sujet,"V18,V21,V22",3,voir chapitre,voir chapitre,voir chapitre,schéma de chapitre,contrôle éditorial; revue documentaire non systématique
+PV-029,Effets répulsifs et attractifs,3.11,rédigé,variable selon sujet,"V23,V24,V25",3,voir chapitre,voir chapitre,voir chapitre,schéma de chapitre,contrôle éditorial; revue documentaire non systématique
+PV-030,Plantes compagnes,3.11,rédigé,variable selon sujet,"V23,V24,V25",3,voir chapitre,voir chapitre,voir chapitre,schéma de chapitre,contrôle éditorial; revue documentaire non systématique
+PV-031,Plantes pièges,3.11,rédigé,variable selon sujet,"V23,V24,V25",3,voir chapitre,voir chapitre,voir chapitre,schéma de chapitre,contrôle éditorial; revue documentaire non systématique
+PV-032,Plantes accumulatrices de nutriments,3.12,rédigé,variable selon sujet,"V20,V21,V22,V23,V24,V25,V26",7,voir chapitre,voir chapitre,voir chapitre,schéma de chapitre,contrôle éditorial; revue documentaire non systématique
+PV-033,Plantes couvre-sol,3.12,rédigé,variable selon sujet,"V20,V21,V22,V23,V24,V25,V26",7,voir chapitre,voir chapitre,voir chapitre,schéma de chapitre,contrôle éditorial; revue documentaire non systématique
+PV-034,Plantes pionnières,3.12,rédigé,variable selon sujet,"V20,V21,V22,V23,V24,V25,V26",7,voir chapitre,voir chapitre,voir chapitre,schéma de chapitre,contrôle éditorial; revue documentaire non systématique
+PV-035,Plantes nourricières,3.12,rédigé,variable selon sujet,"V20,V21,V22,V23,V24,V25,V26",7,voir chapitre,voir chapitre,voir chapitre,schéma de chapitre,contrôle éditorial; revue documentaire non systématique
+PV-036,Plantes mellifères,3.12,rédigé,variable selon sujet,"V20,V21,V22,V23,V24,V25,V26",7,voir chapitre,voir chapitre,voir chapitre,schéma de chapitre,contrôle éditorial; revue documentaire non systématique
+PV-037,Plantes insectaires,3.12,rédigé,variable selon sujet,"V20,V21,V22,V23,V24,V25,V26",7,voir chapitre,voir chapitre,voir chapitre,schéma de chapitre,contrôle éditorial; revue documentaire non systématique
+PV-038,Plantes bio-indicatrices,3.12,rédigé,variable selon sujet,"V20,V21,V22,V23,V24,V25,V26",7,voir chapitre,voir chapitre,voir chapitre,schéma de chapitre,contrôle éditorial; revue documentaire non systématique
+PV-039,Plantes dépolluantes,3.12,rédigé,variable selon sujet,"V20,V21,V22,V23,V24,V25,V26",7,voir chapitre,voir chapitre,voir chapitre,schéma de chapitre,contrôle éditorial; revue documentaire non systématique
+PV-040,Plantes médicinales,3.12,rédigé,variable selon sujet,"V20,V21,V22,V23,V24,V25,V26",7,voir chapitre,voir chapitre,voir chapitre,schéma de chapitre,contrôle éditorial; revue documentaire non systématique

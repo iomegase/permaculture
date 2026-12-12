@@ -1,0 +1,32 @@
+# 5.09 — Haies multifonctionnelles, lisières et agroforesterie intraparcellaire
+
+## 5.09.1 — Fonctions des haies et critères de conception
+
+Une haie est un élément linéaire de végétation ligneuse, souvent associé à un ourlet herbacé, un talus, un fossé ou un réseau d'autres haies. Sa valeur dépend de sa continuité, de ses différentes hauteurs, de son emprise, de la diversité et de l'âge de ses plantes, ainsi que du contexte paysager. Une haie isolée ne joue pas nécessairement le même rôle qu'un corridor connecté. Les guides de l'OFB recommandent un diagnostic de l'existant et une gestion durable planifiée (R05-22).
+
+Les fonctions recherchées peuvent être la réduction du vent, la protection contre l'érosion, la filtration des écoulements, la continuité d'habitat, la fourniture de pollen et de nectar, la production de fruits, de bois ou de fourrage. Elles ne sont pas toutes maximisées par la même structure. Une haie continue et haute peut réduire le vent mais faire obstacle à certaines circulations d'air froid ; une haie régulièrement taillée pour fournir du bois peut perdre temporairement des ressources florales et des habitats. Prévoir des objectifs distincts et les zones où les fonctions priment sur la production.
+
+La porosité optique est la fraction de vide d'une projection frontale de la haie. Elle n'est pas identique à sa porosité aérodynamique. Une méta-analyse portant sur 299 points de données a identifié une porosité optique de 20–40 % comme favorable à l'effet brise-vent pour les haies à une rangée étudiées (R05-23). Cela ne définit pas une valeur optimale pour une haie à plusieurs rangs ni toutes les directions de vent. Des recommandations techniques peuvent employer d'autres plages et méthodes. Une haie trop étanche favorise la turbulence sous le vent ; une haie très ajourée protège peu. Mesurer la vitesse du vent en amont et à plusieurs distances sous le vent, rapportées à la hauteur H de la haie.
+
+Exemple fictif : vent témoin de 6 m/s et vent sous le vent de 3,9 m/s, soit une réduction de 35 % au point et à la période mesurés. Une haie de 4 m de hauteur permet d'exprimer un transect de 4, 12, 20 et 40 m en 1H, 3H, 5H et 10H. La valeur de 35 % n'est pas un gain de rendement ni une prédiction sur toute la zone.
+
+![Figure 5.09 — Haie, porosité et points de mesure du vent](../../05-illustrations/svg/figure-05-09.svg)
+
+*Source et lecture : schéma de mesure original, distances en multiples de H ; les flèches ne représentent pas une simulation aérodynamique. R05-22 et R05-23.*
+
+## 5.09.2 — Installer et gérer une haie productive
+
+Choisir des essences adaptées au sol et au climat, compatibles avec la conservation des habitats locaux ; privilégier des plants d'origine appropriée. Les candidats peuvent inclure charme, érable champêtre, noisetier, cornouiller mâle, aubépine et divers fruitiers selon les contraintes phytosanitaires et la provenance. Vérifier la compatibilité avec les maladies des cultures voisines : certaines espèces peuvent héberger des organismes indésirables. Ne pas importer des végétaux simplement pour leur croissance rapide si leur comportement envahissant n'est pas évalué.
+
+Une haie de 100 m de longueur avec un rang au pas de 1,5 m, marges de 1 m aux extrémités, contient ⌊98/1,5⌋ + 1 = 66 plants. Un deuxième rang décalé peut augmenter le volume de végétation ; réserver sa largeur et les accès indépendamment du nombre de plants. Une bande de 3 m de large sur 100 m occupe 300 m², soit 3 % d'un hectare. Ces données géométriques doivent entrer dans le bilan de production et le coût de gestion. Enregistrer les mortalités, les remplacements et le temps de travail.
+
+L'entretien peut comprendre taille latérale raisonnée, recépage de sujets adaptés, gestion de l'ourlet et renouvellement par tronçons. Éviter la taille simultanée de la totalité du réseau lorsque l'objectif est de conserver la continuité des ressources. Les périodes d'intervention doivent tenir compte des espèces, de la nidification, des contraintes de sécurité et des règles locales. Ne pas tailler automatiquement chaque année une haie dont la fonction exige des fleurs ou des fruits sur le bois d'un certain âge. Ne jamais déposer de bois contaminé par des agents pathogènes dans un circuit de paillage sans évaluer le risque.
+
+## 5.09.3 — Cultures en allées et mécanisation
+
+Dans un système intraparcellaire, le choix de largeur entre rangs doit intégrer la largeur de travail des outils, leurs marges latérales, les tournières, le développement des couronnes et la distance aux troncs. Un espacement multiple de la largeur de travail peut réduire les passages non productifs ; vérifier la réalité des trajectoires plutôt que de retenir un multiple théorique. Les branches basses, protections, tuteurs et canalisations ne doivent pas interférer avec les machines. Les racines peuvent subir des blessures et le tassement peut réduire le fonctionnement du sol. Les récoltes arborées nécessitent une voie d'accès même lorsque la culture annuelle occupe l'allée.
+
+Les résultats sur les rendements des cultures en allées varient selon le système. La revue de Majaura et al. (2024) identifie des gradients de rendement et des réponses dépendant notamment de la position et de la culture (R05-24). Panozzo et al. (2026) synthétisent 18 essais de blé, orge, soja et maïs en climat tempéré et rapportent une réduction moyenne de 30 % du rendement grain sur les allées par rapport au plein soleil. La distance, l'âge des arbres, la phénologie des cultures et le climat modulent les résultats (R05-25). Cette moyenne ne concerne pas toutes les productions de la parcelle, n'intègre pas automatiquement les fruits ou le bois, et ne doit pas servir de coefficient à appliquer à un jardin-forêt. Elle justifie néanmoins l'examen critique des pertes agricoles lorsque les arbres grandissent.
+
+Une étude allemande de 2025 sur l'orge d'été et des rangées de peupliers dans une allée de 48 m documente un bénéfice lié à la présence des arbres durant une année de sécheresse (R05-26). Ce résultat n'annule pas la tendance moyenne précédente : les mécanismes et le signe de l'effet peuvent changer avec les conditions météorologiques. Il faut donc étudier plusieurs années et comparer les témoins pertinents. Une stratégie de conception peut conserver des cultures hivernales lorsque les arbres caducs sont dépourvus de feuilles pendant une partie du cycle, ou remplacer progressivement une culture d'été devenue moins productive. L'espacement à retenir reste une décision locale.
+

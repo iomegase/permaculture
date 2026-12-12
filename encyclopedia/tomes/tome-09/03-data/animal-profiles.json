@@ -1,0 +1,125 @@
+[
+  {
+    "id": "A09-01",
+    "nom": "Poule",
+    "taxon": "Gallus gallus domesticus",
+    "chapitre": "9.16",
+    "ressources": "Aliment complet adapté à la ponte",
+    "fonctions": "Œufs, grattage",
+    "risques": "Prédation, IAHP, lésions",
+    "source_ids": [
+      "S09-20",
+      "S09-21",
+      "S09-45"
+    ],
+    "surface_universelle_m2": null,
+    "ration_prescriptive": null
+  },
+  {
+    "id": "A09-02",
+    "nom": "Canard",
+    "taxon": "Anas platyrhynchos domesticus / Cairina moschata domestica",
+    "chapitre": "9.17",
+    "ressources": "Ration palmipèdes, eau comportementale",
+    "fonctions": "Recherche d’invertébrés",
+    "risques": "Boue, IAHP, dégâts",
+    "source_ids": [
+      "S09-23",
+      "S09-24"
+    ],
+    "surface_universelle_m2": null,
+    "ration_prescriptive": null
+  },
+  {
+    "id": "A09-03",
+    "nom": "Oie",
+    "taxon": "Anser anser domesticus (exemple)",
+    "chapitre": "9.18",
+    "ressources": "Herbe et ration complémentaire adaptée",
+    "fonctions": "Pâturage herbacé",
+    "risques": "Dégâts, territorialité",
+    "source_ids": [
+      "S09-23",
+      "S09-24"
+    ],
+    "surface_universelle_m2": null,
+    "ration_prescriptive": null
+  },
+  {
+    "id": "A09-04",
+    "nom": "Mouton",
+    "taxon": "Ovis aries",
+    "chapitre": "9.19",
+    "ressources": "Fourrage adapté au stade",
+    "fonctions": "Pâturage",
+    "risques": "Parasites, cuivre, boiteries",
+    "source_ids": [
+      "S09-19",
+      "S09-25"
+    ],
+    "surface_universelle_m2": null,
+    "ration_prescriptive": null
+  },
+  {
+    "id": "A09-05",
+    "nom": "Chèvre",
+    "taxon": "Capra hircus",
+    "chapitre": "9.20",
+    "ressources": "Fourrage et broutage compatibles",
+    "fonctions": "Broutage ligneux",
+    "risques": "Dégâts aux arbres, parasites",
+    "source_ids": [
+      "S09-19",
+      "S09-26"
+    ],
+    "surface_universelle_m2": null,
+    "ration_prescriptive": null
+  },
+  {
+    "id": "A09-06",
+    "nom": "Âne",
+    "taxon": "Equus asinus",
+    "chapitre": "9.21",
+    "ressources": "Fourrage fibreux peu énergétique",
+    "fonctions": "Pâturage",
+    "risques": "Fourbure, hyperlipémie, pieds",
+    "source_ids": [
+      "S09-27",
+      "S09-36"
+    ],
+    "surface_universelle_m2": null,
+    "ration_prescriptive": null
+  },
+  {
+    "id": "A09-07",
+    "nom": "Lapin",
+    "taxon": "Oryctolagus cuniculus",
+    "chapitre": "9.22",
+    "ressources": "Fibres et ration adaptée",
+    "fonctions": "Production, déjections",
+    "risques": "Transit, chaleur, maladies virales",
+    "source_ids": [
+      "S09-28",
+      "S09-29"
+    ],
+    "surface_universelle_m2": null,
+    "ration_prescriptive": null
+  },
+  {
+    "id": "A09-08",
+    "nom": "Abeille mellifère",
+    "taxon": "Apis mellifera",
+    "chapitre": "9.23",
+    "ressources": "Nectar, pollen, eau, réserves",
+    "fonctions": "Pollinisation, miel",
+    "risques": "Varroa, compétition, piqûres",
+    "source_ids": [
+      "S09-30",
+      "S09-31",
+      "S09-32",
+      "S09-44"
+    ],
+    "surface_universelle_m2": null,
+    "ration_prescriptive": null
+  }
+]

@@ -1,0 +1,7 @@
+{
+  "status":"simulation, valeurs non mesurées et non garanties", "eta":0.85,"source_l_s":0,"stock_m3":48,"dry_days":20,"forage_margin":0.2,"hll_cost":16000,"tourism_shared":20000,"tourism_variable":0.30,"tourism_fixed_per_unit":2000,
+  "land":[["zone humide provisoire (hypothèse)",3000],["infrastructures et accès",3000],["maraîchage marchand",9000],["PPAM",2000],["petits fruits",2000],["autonomie humaine",2500],["verger/jardin forêt",3500],["fourrages cultivés",500],["rotation et réserve",4500],["bois",30000],["landes et milieux ouverts (dont STECAL éventuel)",70000]],
+  "animals":[["Chèvres",2,2.2],["Moutons",2,1.5],["Ânes",2,3]],
+  "food":[["Pommes de terre",300,2,0.8,770,20,1],["Seigle",300,0.25,0.8,3300,100,20],["Épeautre (grain vêtu)",300,0.25,0.6,3400,140,25],["Avoine (grain vêtu)",200,0.25,0.6,3700,130,65],["Sarrasin",200,0.12,0.7,3400,120,30],["Légumineuses sèches",300,0.15,0.85,3400,230,20],["Légumes divers",400,1.5,0.8,350,15,2],["Tournesol (huile extraite)",300,0.15,0.30,9000,0,1000],["Rotation sans récolte",200,0,0,0,0,0]],
+  "economy":[[1,0,0,0,1.6,0.35,4000,45000,450],[2,3000,6,0,1.6,0.35,8500,22000,1800],[3,5000,7,3000,1.6,0.35,12000,18000,2600],[4,7000,7,6000,1.6,0.35,16000,15000,3400],[5,9000,7,10000,1.6,0.35,20000,12000,4200]]
+}

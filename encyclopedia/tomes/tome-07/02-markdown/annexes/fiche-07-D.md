@@ -1,0 +1,3 @@
+## Fiche 7.D — Essai comparatif de couverture ou de fertilisant
+
+Définir l'objectif et une variable primaire (par exemple rendement vendu kg/m²). Comparer au témoin avec des modalités bien définies. Randomiser dans des blocs ; conserver densité, variété, surface et date comparables. Mesurer aussi eau, temps, adventices, salinité et bilan des nutriments. Séparer effet de la couverture physique et effet fertilisant lorsque c'est possible. Fixer la durée et les critères de fin avant l'essai. Ne pas interpréter une différence non significative comme une preuve d'équivalence ; documenter l'incertitude et les conditions. Ne pas appliquer de produit expérimental non conforme à des denrées destinées à la vente.

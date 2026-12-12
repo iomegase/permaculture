@@ -1,0 +1,13 @@
+chapitre,indicateur,valeur_calculée,unité,formule,statut
+2.02,Porosité,0.4528301886792453,m³/m³,"1 − 1,45/2,65","exemple fictif, calcul original"
+2.02,Porosité air,0.07283018867924529,m³/m³,"n − 0,38","exemple fictif, calcul original"
+2.03,Réserve utile,72.4,mm,"1 000 × (0,25×0,16×0,9 + 0,35×0,13×0,8)","exemple fictif, calcul original"
+2.03,Volume brut,5.082352941176471,m³,"18×240/1 000/0,85","exemple fictif, calcul original"
+2.04,Saturation bases,74.71600410407508,%,somme bases/CEC × 100,"exemple fictif, calcul original"
+2.05,Stock après 10 ans,29.12099942455451,t C/ha,"37,5 + (25−37,5)exp(−0,4)","exemple fictif, calcul original"
+2.05,Stock masse équivalente,70.8,t C/ha,"3 600×0,018 + 600×0,010","exemple fictif, calcul original"
+2.06,Export P,6.48,kg P/ha,"18 000×0,12×0,003","exemple fictif, calcul original"
+2.07,Reliquat N,58.5,kg N/ha,3 900×15/1 000,"exemple fictif, calcul original"
+2.07,Fixation aérienne,54.6,kg N/ha,"3 000×0,028×0,65","exemple fictif, calcul original"
+2.10,Moyenne bio-indication,4.666666666666667,score ordinal,(3×2+5×3+7)/6,"exemple fictif, calcul original"
+2.11,Épaisseur érodée,0.46153846153846145,mm/an,"6/1,30/10 000×1 000","exemple fictif, calcul original"

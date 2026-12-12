@@ -1,0 +1,50 @@
+[
+  {
+    "id": "C12-01",
+    "taxon_id": "P12-0117",
+    "claim": "Risque de confusion avec Colchicum autumnale pouvant causer une intoxication mortelle.",
+    "source_id": "S12-22",
+    "status": "documentary_guidance",
+    "scope": "assertion ciblée; ne valide pas le reste du profil"
+  },
+  {
+    "id": "C12-02",
+    "taxon_id": "P12-0120",
+    "claim": "Plante toxique; risque de confusion avec ail des ours.",
+    "source_id": "S12-22",
+    "status": "documentary_guidance",
+    "scope": "assertion ciblée; ne valide pas le reste du profil"
+  },
+  {
+    "id": "C12-03",
+    "taxon_id": "P12-0051",
+    "claim": "Les courges amères doivent être écartées en raison du risque lié aux cucurbitacines.",
+    "source_id": "S12-23",
+    "status": "documentary_guidance",
+    "scope": "assertion ciblée; ne valide pas le reste du profil"
+  },
+  {
+    "id": "C12-04",
+    "taxon_id": "P12-0010",
+    "claim": "Risque de confusion avec le marron d’Inde non comestible.",
+    "source_id": "S12-24",
+    "status": "documentary_guidance",
+    "scope": "assertion ciblée; ne valide pas le reste du profil"
+  },
+  {
+    "id": "C12-05",
+    "taxon_id": "P12-0095",
+    "claim": "Les préparations de millepertuis nécessitent une vérification des interactions médicamenteuses et des contre-indications.",
+    "source_id": "S12-28",
+    "status": "documentary_guidance",
+    "scope": "assertion ciblée; ne valide pas le reste du profil"
+  },
+  {
+    "id": "C12-06",
+    "taxon_id": "P12-0001",
+    "claim": "Le porte-greffe et la conduite influencent les dimensions finales du pommier.",
+    "source_id": "S12-10",
+    "status": "documentary_guidance",
+    "scope": "assertion ciblée; ne valide pas le reste du profil"
+  }
+]

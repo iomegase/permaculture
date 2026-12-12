@@ -1,0 +1,137 @@
+[
+  {
+    "id": "CC07-01",
+    "taxon": "Secale cereale",
+    "famille": "Poaceae",
+    "fenetre": "automne–printemps",
+    "fonction": "capture nitrate",
+    "vigilance": "destruction et carbone",
+    "dose_semis_kg_ha": null,
+    "source_ids": [
+      "R07-09",
+      "R07-10",
+      "R07-28"
+    ],
+    "statut": "candidat; dose locale non renseignée"
+  },
+  {
+    "id": "CC07-02",
+    "taxon": "Avena sativa",
+    "famille": "Poaceae",
+    "fenetre": "fin été/automne ou printemps",
+    "fonction": "couverture",
+    "vigilance": "gel selon variété",
+    "dose_semis_kg_ha": null,
+    "source_ids": [
+      "R07-09",
+      "R07-10",
+      "R07-28"
+    ],
+    "statut": "candidat; dose locale non renseignée"
+  },
+  {
+    "id": "CC07-03",
+    "taxon": "Vicia villosa",
+    "famille": "Fabaceae",
+    "fenetre": "automne–printemps",
+    "fonction": "fixation si nodulée",
+    "vigilance": "repousse, graines",
+    "dose_semis_kg_ha": null,
+    "source_ids": [
+      "R07-09",
+      "R07-10",
+      "R07-28"
+    ],
+    "statut": "candidat; dose locale non renseignée"
+  },
+  {
+    "id": "CC07-04",
+    "taxon": "Vicia faba",
+    "famille": "Fabaceae",
+    "fenetre": "printemps/automne selon type",
+    "fonction": "fixation si nodulée",
+    "vigilance": "pathogènes",
+    "dose_semis_kg_ha": null,
+    "source_ids": [
+      "R07-09",
+      "R07-10",
+      "R07-28"
+    ],
+    "statut": "candidat; dose locale non renseignée"
+  },
+  {
+    "id": "CC07-05",
+    "taxon": "Trifolium incarnatum",
+    "famille": "Fabaceae",
+    "fenetre": "fin été/automne",
+    "fonction": "fixation si nodulée",
+    "vigilance": "conditions hivernales",
+    "dose_semis_kg_ha": null,
+    "source_ids": [
+      "R07-09",
+      "R07-10",
+      "R07-28"
+    ],
+    "statut": "candidat; dose locale non renseignée"
+  },
+  {
+    "id": "CC07-06",
+    "taxon": "Phacelia tanacetifolia",
+    "famille": "Boraginaceae",
+    "fenetre": "printemps/fin été",
+    "fonction": "couverture, floraison",
+    "vigilance": "ressemis",
+    "dose_semis_kg_ha": null,
+    "source_ids": [
+      "R07-09",
+      "R07-10",
+      "R07-28"
+    ],
+    "statut": "candidat; dose locale non renseignée"
+  },
+  {
+    "id": "CC07-07",
+    "taxon": "Fagopyrum esculentum",
+    "famille": "Polygonaceae",
+    "fenetre": "saison hors gel",
+    "fonction": "couverture rapide",
+    "vigilance": "graine et gel",
+    "dose_semis_kg_ha": null,
+    "source_ids": [
+      "R07-09",
+      "R07-10",
+      "R07-28"
+    ],
+    "statut": "candidat; dose locale non renseignée"
+  },
+  {
+    "id": "CC07-08",
+    "taxon": "Sinapis alba",
+    "famille": "Brassicaceae",
+    "fenetre": "fin été/automne",
+    "fonction": "capture N",
+    "vigilance": "rotation brassicacées",
+    "dose_semis_kg_ha": null,
+    "source_ids": [
+      "R07-09",
+      "R07-10",
+      "R07-28"
+    ],
+    "statut": "candidat; dose locale non renseignée"
+  },
+  {
+    "id": "CC07-09",
+    "taxon": "Raphanus sativus",
+    "famille": "Brassicaceae",
+    "fenetre": "fin été",
+    "fonction": "couverture",
+    "vigilance": "rotation et repousse",
+    "dose_semis_kg_ha": null,
+    "source_ids": [
+      "R07-09",
+      "R07-10",
+      "R07-28"
+    ],
+    "statut": "candidat; dose locale non renseignée"
+  }
+]

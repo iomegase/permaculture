@@ -1,0 +1,14 @@
+{
+  "bilan_hydrique": -5,
+  "LER": 1.2,
+  "stock_1_an": 97.0,
+  "equilibre": 80.0,
+  "logistique_5_ans": 90.17061207585675,
+  "logistique_10_ans": 171.69728995164283,
+  "transmission_L3": 0.22313016014842982,
+  "autonomie_eau_j": 40.0,
+  "production_utile": 550.0,
+  "productivite": 2.2916666666666665,
+  "difference_moyenne": -18.25,
+  "difference_sd": 2.8722813232690143
+}

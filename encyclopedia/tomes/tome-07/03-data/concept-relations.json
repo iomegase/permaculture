@@ -1,0 +1,240 @@
+[
+  {
+    "id": "REL07-001",
+    "subject_id": "C07-001",
+    "predicate": "utilise",
+    "object_id": "C07-007",
+    "nature": "relation conceptuelle contextualisée"
+  },
+  {
+    "id": "REL07-002",
+    "subject_id": "C07-001",
+    "predicate": "peut_utiliser",
+    "object_id": "C07-003",
+    "nature": "relation conceptuelle contextualisée"
+  },
+  {
+    "id": "REL07-003",
+    "subject_id": "C07-002",
+    "predicate": "combine",
+    "object_id": "C07-004",
+    "nature": "relation conceptuelle contextualisée"
+  },
+  {
+    "id": "REL07-004",
+    "subject_id": "C07-002",
+    "predicate": "combine",
+    "object_id": "C07-024",
+    "nature": "relation conceptuelle contextualisée"
+  },
+  {
+    "id": "REL07-005",
+    "subject_id": "C07-007",
+    "predicate": "délimite",
+    "object_id": "C07-008",
+    "nature": "relation conceptuelle contextualisée"
+  },
+  {
+    "id": "REL07-006",
+    "subject_id": "C07-009",
+    "predicate": "inclut",
+    "object_id": "C07-008",
+    "nature": "relation conceptuelle contextualisée"
+  },
+  {
+    "id": "REL07-007",
+    "subject_id": "C07-012",
+    "predicate": "limite_lumière",
+    "object_id": "C07-014",
+    "nature": "relation conceptuelle contextualisée"
+  },
+  {
+    "id": "REL07-008",
+    "subject_id": "C07-015",
+    "predicate": "vise",
+    "object_id": "C07-014",
+    "nature": "relation conceptuelle contextualisée"
+  },
+  {
+    "id": "REL07-009",
+    "subject_id": "C07-018",
+    "predicate": "est_un",
+    "object_id": "C07-017",
+    "nature": "relation conceptuelle contextualisée"
+  },
+  {
+    "id": "REL07-010",
+    "subject_id": "C07-017",
+    "predicate": "peut_assurer",
+    "object_id": "C07-019",
+    "nature": "relation conceptuelle contextualisée"
+  },
+  {
+    "id": "REL07-011",
+    "subject_id": "C07-021",
+    "predicate": "peut_permettre",
+    "object_id": "C07-020",
+    "nature": "relation conceptuelle contextualisée"
+  },
+  {
+    "id": "REL07-012",
+    "subject_id": "C07-022",
+    "predicate": "alimente",
+    "object_id": "C07-043",
+    "nature": "relation conceptuelle contextualisée"
+  },
+  {
+    "id": "REL07-013",
+    "subject_id": "C07-024",
+    "predicate": "complète",
+    "object_id": "C07-025",
+    "nature": "relation conceptuelle contextualisée"
+  },
+  {
+    "id": "REL07-014",
+    "subject_id": "C07-025",
+    "predicate": "peut_être_évaluée_par",
+    "object_id": "C07-026",
+    "nature": "relation conceptuelle contextualisée"
+  },
+  {
+    "id": "REL07-015",
+    "subject_id": "C07-029",
+    "predicate": "suit",
+    "object_id": "C07-028",
+    "nature": "relation conceptuelle contextualisée"
+  },
+  {
+    "id": "REL07-016",
+    "subject_id": "C07-030",
+    "predicate": "peut_aider_à_estimer",
+    "object_id": "C07-033",
+    "nature": "relation conceptuelle contextualisée"
+  },
+  {
+    "id": "REL07-017",
+    "subject_id": "C07-035",
+    "predicate": "lié_à",
+    "object_id": "C07-036",
+    "nature": "relation conceptuelle contextualisée"
+  },
+  {
+    "id": "REL07-018",
+    "subject_id": "C07-040",
+    "predicate": "succède_potentiellement_à",
+    "object_id": "C07-039",
+    "nature": "relation conceptuelle contextualisée"
+  },
+  {
+    "id": "REL07-019",
+    "subject_id": "C07-042",
+    "predicate": "s_oppose_au_bilan_net_de",
+    "object_id": "C07-043",
+    "nature": "relation conceptuelle contextualisée"
+  },
+  {
+    "id": "REL07-020",
+    "subject_id": "C07-044",
+    "predicate": "alimente",
+    "object_id": "C07-045",
+    "nature": "relation conceptuelle contextualisée"
+  },
+  {
+    "id": "REL07-021",
+    "subject_id": "C07-047",
+    "predicate": "peut_inclure",
+    "object_id": "C07-048",
+    "nature": "relation conceptuelle contextualisée"
+  },
+  {
+    "id": "REL07-022",
+    "subject_id": "C07-047",
+    "predicate": "est_piloté_par",
+    "object_id": "C07-049",
+    "nature": "relation conceptuelle contextualisée"
+  },
+  {
+    "id": "REL07-023",
+    "subject_id": "C07-048",
+    "predicate": "ne_suffit_pas_à_prouver",
+    "object_id": "C07-052",
+    "nature": "relation conceptuelle contextualisée"
+  },
+  {
+    "id": "REL07-024",
+    "subject_id": "C07-050",
+    "predicate": "distinct_de",
+    "object_id": "C07-051",
+    "nature": "relation conceptuelle contextualisée"
+  },
+  {
+    "id": "REL07-025",
+    "subject_id": "C07-053",
+    "predicate": "distinct_de",
+    "object_id": "C07-047",
+    "nature": "relation conceptuelle contextualisée"
+  },
+  {
+    "id": "REL07-026",
+    "subject_id": "C07-054",
+    "predicate": "distinct_de",
+    "object_id": "C07-047",
+    "nature": "relation conceptuelle contextualisée"
+  },
+  {
+    "id": "REL07-027",
+    "subject_id": "C07-056",
+    "predicate": "peut_causer",
+    "object_id": "C07-042",
+    "nature": "relation conceptuelle contextualisée"
+  },
+  {
+    "id": "REL07-028",
+    "subject_id": "C07-056",
+    "predicate": "contient",
+    "object_id": "C07-057",
+    "nature": "relation conceptuelle contextualisée"
+  },
+  {
+    "id": "REL07-029",
+    "subject_id": "C07-063",
+    "predicate": "caractérise",
+    "object_id": "C07-061",
+    "nature": "relation conceptuelle contextualisée"
+  },
+  {
+    "id": "REL07-030",
+    "subject_id": "C07-046",
+    "predicate": "informe",
+    "object_id": "C07-045",
+    "nature": "relation conceptuelle contextualisée"
+  },
+  {
+    "id": "REL07-031",
+    "subject_id": "C07-067",
+    "predicate": "distinct_de",
+    "object_id": "C07-066",
+    "nature": "relation conceptuelle contextualisée"
+  },
+  {
+    "id": "REL07-032",
+    "subject_id": "C07-070",
+    "predicate": "diffère_potentiellement_de",
+    "object_id": "C07-069",
+    "nature": "relation conceptuelle contextualisée"
+  },
+  {
+    "id": "REL07-033",
+    "subject_id": "C07-074",
+    "predicate": "partie_de",
+    "object_id": "C07-045",
+    "nature": "relation conceptuelle contextualisée"
+  },
+  {
+    "id": "REL07-034",
+    "subject_id": "C07-075",
+    "predicate": "soutient",
+    "object_id": "C07-074",
+    "nature": "relation conceptuelle contextualisée"
+  }
+]

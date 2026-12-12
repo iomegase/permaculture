@@ -1,0 +1,62 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "Permaculture – prototype documentaire",
+    "version": "0.1.0"
+  },
+  "paths": {
+    "/v1/guilds/solve": {
+      "post": {
+        "summary": "Résolution synthétique (contrat, non déployé)",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "./scenario.schema.json"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Solution ou infaisabilité",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "required": [
+                    "engine",
+                    "version",
+                    "status",
+                    "scenario_hash",
+                    "result",
+                    "scores",
+                    "limitations"
+                  ],
+                  "properties": {
+                    "status": {
+                      "enum": [
+                        "optimal_demo",
+                        "infeasible_demo"
+                      ]
+                    },
+                    "result": {
+                      "type": [
+                        "object",
+                        "null"
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Entrée invalide"
+          }
+        }
+      }
+    }
+  }
+}

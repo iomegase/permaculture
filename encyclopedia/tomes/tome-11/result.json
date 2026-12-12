@@ -1,0 +1,119 @@
+{
+  "engine": "11.1-demo",
+  "version": "synthetic-1",
+  "scenario_hash": "38a5ce66fc7ad1c778dab09d7c7cb5a2336b5fe6403b6e719495578afd476c15",
+  "status": "optimal_demo",
+  "feasible_count": 3,
+  "result": {
+    "selected": [
+      "A",
+      "C",
+      "D"
+    ],
+    "roles": [
+      "canopy",
+      "cover",
+      "flower",
+      "food"
+    ],
+    "totals": {
+      "area": 19,
+      "cost": 60,
+      "water": 9
+    },
+    "objective": 2.0474358974358973
+  },
+  "scores": {
+    "A": {
+      "status": "scored",
+      "score": 1.0,
+      "coverage": 1.0,
+      "conservative": 1.0,
+      "missing": [],
+      "criteria": {
+        "ph": 1.0,
+        "light": 1.0,
+        "water": 1.0
+      }
+    },
+    "B": {
+      "status": "scored",
+      "score": 1.0,
+      "coverage": 1.0,
+      "conservative": 1.0,
+      "missing": [],
+      "criteria": {
+        "ph": 1.0,
+        "light": 1.0,
+        "water": 1.0
+      }
+    },
+    "C": {
+      "status": "scored",
+      "score": 1.0,
+      "coverage": 1.0,
+      "conservative": 1.0,
+      "missing": [],
+      "criteria": {
+        "ph": 1.0,
+        "light": 1.0,
+        "water": 1.0
+      }
+    },
+    "D": {
+      "status": "scored",
+      "score": 0.8833333333333333,
+      "coverage": 1.0,
+      "conservative": 0.8833333333333333,
+      "missing": [],
+      "criteria": {
+        "ph": 1.0,
+        "light": 0.6666666666666667,
+        "water": 1.0
+      }
+    },
+    "E": {
+      "status": "indeterminate",
+      "score": 1.0,
+      "coverage": 0.65,
+      "conservative": 0.65,
+      "missing": [
+        "light"
+      ],
+      "criteria": {
+        "ph": 1.0,
+        "light": null,
+        "water": 1.0
+      }
+    },
+    "F": {
+      "status": "scored",
+      "score": 1.0,
+      "coverage": 1.0,
+      "conservative": 1.0,
+      "missing": [],
+      "criteria": {
+        "ph": 1.0,
+        "light": 1.0,
+        "water": 1.0
+      }
+    },
+    "G": {
+      "status": "blocked",
+      "score": 1.0,
+      "coverage": 1.0,
+      "conservative": 1.0,
+      "missing": [],
+      "criteria": {
+        "ph": 1.0,
+        "light": 1.0,
+        "water": 1.0
+      }
+    }
+  },
+  "limitations": [
+    "synthetic data",
+    "additive area; no spatial placement guarantee",
+    "objective and thresholds not agronomically validated"
+  ]
+}

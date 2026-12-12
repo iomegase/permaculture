@@ -1,0 +1,2 @@
+# Limites
+Revue ciblée et audit interne, non revue systématique exhaustive. Ne pas extrapoler les résultats d’agroforesterie en allées à l’ensemble d’un jardin-forêt. Les dimensions, rendements, coefficients de croissance et seuils de décision hypothétiques sont des exercices et doivent être remplacés par des mesures. Les fiches de plantes ne constituent pas le catalogue exhaustif du tome 12. Les relations ontologiques sont locales à ce volume ; la fusion entre tomes et les synonymes doivent être réconciliés dans l’édition intégrale.

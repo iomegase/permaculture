@@ -1,0 +1,16 @@
+﻿id,emetteur,cible,affirmation,niveau_preuve,source_ids,donnee,limite,statut
+E06-001,Systèmes agricoles diversifiés,Services écosystémiques,Effets moyens favorables sur plusieurs services sans baisse moyenne de rendement,A,R06-01,"98 méta-analyses, 5160 études, 41946 comparaisons",pas un résultat de guilde,documenté dans le contexte de la source
+E06-002,Bandes florales,Cultures adjacentes,Amélioration moyenne de régulation des ravageurs dans la synthèse,A,R06-02,"16 % en moyenne ; 18 études régulation, 17 pollinisation",effet variable ; pas de garantie de rendement,documenté dans le contexte de la source
+E06-003,Diversification végétale,Herbivores/ennemis naturels,Effets agrégés selon mécanismes et dispositifs,A,R06-03,552 expériences dans 45 articles,pas de validation de couple,documenté dans le contexte de la source
+E06-004,Tagetes patula,Trialeurodes vaporariorum,"Répulsion via limonène sous serre, introduction précoce",B,R06-04,non extrait,tomate sous serre ; pas extrapolation plein air,documenté dans le contexte de la source
+E06-005,Tagetes patula,Solanum lycopersicum,Protection indirecte contre aleurodes dans le dispositif,B,R06-04,non extrait,effet tardif limité ; pas Calendula,documenté dans le contexte de la source
+E06-006,Céréales et légumineuses,Système associé,Complémentarité dans usage de l’azote,B,R06-19;R06-20,non extrait,pas de transfert direct garanti,documenté dans le contexte de la source
+E06-007,Couvert vivant,Arbre fruitier,Concurrence possible pour eau et azote,C,R06-33;R06-46,non extrait,dépend de l’âge et du couvert,documenté dans le contexte de la source
+E06-008,Juglans nigra,Plantes voisines,"Prudence face à la juglone, preuves paysagères discutées",D,R06-17;R06-18,non extrait,ne pas transférer à Juglans regia,documenté dans le contexte de la source
+E06-009,Réseau mycorhizien commun,Plantes connectées,Transfert net bénéfique non déductible de la connexion,C,R06-05;R06-45,non extrait,contexte forestier ; effets à démontrer,documenté dans le contexte de la source
+E06-010,Compétition et rétroaction du sol,Espèces végétales étudiées,Effets souvent négatifs et contextuels,A,R06-47,"38 études, 150 espèces",pas d’évaluation de chaque paire du volume,documenté dans le contexte de la source
+E06-011,Vaccinium corymbosum,Sol de culture,"pH cible de guide 4,5–5,5",C,R06-12,"pH 4,5–5,5",recommandation horticole régionale,documenté dans le contexte de la source
+E06-012,Ribes spp. cultivés,Sol de culture,"pH cible du guide ontarien 5,5–7",C,R06-10,"pH 5,5–7,0",pas un optimum universel,documenté dans le contexte de la source
+E06-013,Pommier/poirier et certains Prunus,Cultivars compatibles,Besoin de pollen compatible selon cultivar,C,R06-09,non extrait,"vérifier cultivar, phénologie, ploïdie",documenté dans le contexte de la source
+E06-014,Hippophae rhamnoides,Plant femelle,Pollinisateur mâle nécessaire aux cultivars dioïques,C,R06-27,non extrait,sexe et pollen à confirmer,documenté dans le contexte de la source
+E06-015,Allium ursinum,Consommateur humain,Confusion possible avec colchique toxique,C,R06-22,28 cas déclarés 2020–2022,"toxicovigilance, pas incidence",documenté dans le contexte de la source

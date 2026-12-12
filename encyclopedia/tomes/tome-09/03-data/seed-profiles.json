@@ -1,0 +1,170 @@
+[
+  {
+    "id": "PS09-01",
+    "nom": "Tomate",
+    "taxon": "Solanum lycopersicum",
+    "pollinisation": "autogamie dominante",
+    "cycle": "annuel",
+    "source_ids": [
+      "S09-04",
+      "S09-43"
+    ],
+    "distance_isolement_m": null,
+    "nombre_parents_min": null,
+    "limite": "Risque indicatif, vérifier cultivar et objectif de pureté"
+  },
+  {
+    "id": "PS09-02",
+    "nom": "Haricot commun",
+    "taxon": "Phaseolus vulgaris",
+    "pollinisation": "autogamie dominante",
+    "cycle": "annuel",
+    "source_ids": [
+      "S09-04",
+      "S09-43"
+    ],
+    "distance_isolement_m": null,
+    "nombre_parents_min": null,
+    "limite": "Risque indicatif, vérifier cultivar et objectif de pureté"
+  },
+  {
+    "id": "PS09-03",
+    "nom": "Pois",
+    "taxon": "Pisum sativum",
+    "pollinisation": "autogamie dominante",
+    "cycle": "annuel",
+    "source_ids": [
+      "S09-04",
+      "S09-43"
+    ],
+    "distance_isolement_m": null,
+    "nombre_parents_min": null,
+    "limite": "Risque indicatif, vérifier cultivar et objectif de pureté"
+  },
+  {
+    "id": "PS09-04",
+    "nom": "Laitue",
+    "taxon": "Lactuca sativa",
+    "pollinisation": "autogamie dominante",
+    "cycle": "annuel",
+    "source_ids": [
+      "S09-04",
+      "S09-43"
+    ],
+    "distance_isolement_m": null,
+    "nombre_parents_min": null,
+    "limite": "Risque indicatif, vérifier cultivar et objectif de pureté"
+  },
+  {
+    "id": "PS09-05",
+    "nom": "Poivron",
+    "taxon": "Capsicum annuum",
+    "pollinisation": "variable",
+    "cycle": "annuel en climat tempéré",
+    "source_ids": [
+      "S09-04",
+      "S09-43"
+    ],
+    "distance_isolement_m": null,
+    "nombre_parents_min": null,
+    "limite": "Risque indicatif, vérifier cultivar et objectif de pureté"
+  },
+  {
+    "id": "PS09-06",
+    "nom": "Maïs",
+    "taxon": "Zea mays",
+    "pollinisation": "vent, allogamie",
+    "cycle": "annuel",
+    "source_ids": [
+      "S09-04",
+      "S09-43"
+    ],
+    "distance_isolement_m": null,
+    "nombre_parents_min": null,
+    "limite": "Risque indicatif, vérifier cultivar et objectif de pureté"
+  },
+  {
+    "id": "PS09-07",
+    "nom": "Courge",
+    "taxon": "Cucurbita spp.",
+    "pollinisation": "insectes",
+    "cycle": "annuel",
+    "source_ids": [
+      "S09-04",
+      "S09-43"
+    ],
+    "distance_isolement_m": null,
+    "nombre_parents_min": null,
+    "limite": "Risque indicatif, vérifier cultivar et objectif de pureté"
+  },
+  {
+    "id": "PS09-08",
+    "nom": "Concombre",
+    "taxon": "Cucumis sativus",
+    "pollinisation": "insectes",
+    "cycle": "annuel",
+    "source_ids": [
+      "S09-04",
+      "S09-43"
+    ],
+    "distance_isolement_m": null,
+    "nombre_parents_min": null,
+    "limite": "Risque indicatif, vérifier cultivar et objectif de pureté"
+  },
+  {
+    "id": "PS09-09",
+    "nom": "Chou",
+    "taxon": "Brassica oleracea",
+    "pollinisation": "insectes, allogamie fréquente",
+    "cycle": "souvent bisannuel",
+    "source_ids": [
+      "S09-04",
+      "S09-43"
+    ],
+    "distance_isolement_m": null,
+    "nombre_parents_min": null,
+    "limite": "Risque indicatif, vérifier cultivar et objectif de pureté"
+  },
+  {
+    "id": "PS09-10",
+    "nom": "Carotte",
+    "taxon": "Daucus carota",
+    "pollinisation": "insectes",
+    "cycle": "bisannuel",
+    "source_ids": [
+      "S09-04",
+      "S09-43"
+    ],
+    "distance_isolement_m": null,
+    "nombre_parents_min": null,
+    "limite": "Risque indicatif, vérifier cultivar et objectif de pureté"
+  },
+  {
+    "id": "PS09-11",
+    "nom": "Betterave",
+    "taxon": "Beta vulgaris",
+    "pollinisation": "vent",
+    "cycle": "bisannuel",
+    "source_ids": [
+      "S09-04",
+      "S09-43"
+    ],
+    "distance_isolement_m": null,
+    "nombre_parents_min": null,
+    "limite": "Risque indicatif, vérifier cultivar et objectif de pureté"
+  },
+  {
+    "id": "PS09-12",
+    "nom": "Oignon",
+    "taxon": "Allium cepa",
+    "pollinisation": "insectes",
+    "cycle": "souvent bisannuel",
+    "source_ids": [
+      "S09-04",
+      "S09-43"
+    ],
+    "distance_isolement_m": null,
+    "nombre_parents_min": null,
+    "limite": "Risque indicatif, vérifier cultivar et objectif de pureté"
+  }
+]

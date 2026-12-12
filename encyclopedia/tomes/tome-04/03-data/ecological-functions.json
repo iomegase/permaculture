@@ -1,0 +1,39 @@
+[
+  {
+    "id": "HYD-FNC-001",
+    "libelle": "Protection de surface",
+    "mecanisme": "Interception des impacts de gouttes et maintien de racines",
+    "limites": "Peut consommer de l’eau",
+    "sources": [
+      "R04-14"
+    ]
+  },
+  {
+    "id": "HYD-FNC-002",
+    "libelle": "Régulation microclimatique",
+    "mecanisme": "Modification du rayonnement et du vent par végétation",
+    "limites": "Concurrence et ombrage",
+    "sources": [
+      "R04-07"
+    ]
+  },
+  {
+    "id": "HYD-FNC-003",
+    "libelle": "Rétention temporaire",
+    "mecanisme": "Stockage dans sol, dépressions ou milieux humides",
+    "limites": "Capacité et saturation variables",
+    "sources": [
+      "R04-17",
+      "R04-21"
+    ]
+  },
+  {
+    "id": "HYD-FNC-004",
+    "libelle": "Habitat aquatique",
+    "mecanisme": "Hydropériode, structure et qualité d’eau",
+    "limites": "Prélèvements et espèces introduites peuvent perturber",
+    "sources": [
+      "R04-21"
+    ]
+  }
+]

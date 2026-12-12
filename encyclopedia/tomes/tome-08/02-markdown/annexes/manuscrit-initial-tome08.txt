@@ -1,0 +1,292 @@
+ENCYCLOPÉDIE SCIENTIFIQUE, AGRONOMIQUE ET TECHNIQUE
+
+PERMACULTURE
+TOME 08 / 13
+
+Protection des cultures et
+biodiversité fonctionnelle
+Comprendre, concevoir et gérer des écosystèmes agricoles autonomes, productifs et
+résilients
+
+Manuscrit initial. Diagnostic avant traitement ; aucune recette phytosanitaire non vérifiée ni autorisation
+supposée.
+
+Version de travail • Décembre 2026
+
+PERMACULTURE / TOME 08
+
+ÉDITION DE TRAVAIL • 2026
+
+Sommaire
+8.01 — Identifier la cause d'un dommage
+
+3
+
+8.02 — Immunité végétale et substances naturelles
+
+3
+
+8.03 — Protection intégrée et lutte biologique
+
+4
+
+8.04 — Réglementation et calendrier de prévention
+
+4
+
+8.05 — Biodiversité, réseau trophique et habitats
+
+5
+
+8.06 — Suivi de la biodiversité et restauration
+
+5
+
+8.90 — Références documentaires
+
+5
+
+8.91 — Limites et contrôle scientifique
+
+6
+
+Manuscrit initial — validation approfondie à poursuivre
+
+2
+
+PERMACULTURE / TOME 08
+
+ÉDITION DE TRAVAIL • 2026
+
+Lecture des preuves : A = synthèses robustes ; B = études pertinentes avec limites ; C = observations limitées ; D
+= hypothèses ou pratiques insuffisamment démontrées. Les exemples chiffrés sans étude citée sont des calculs
+sur hypothèses, pas des résultats mesurés.
+
+8.01 — Identifier la cause d'un dommage
+Une maladie résulte d'une interaction entre organisme hôte, agent pathogène et environnement favorable.
+Une carence, une phytotoxicité, une asphyxie racinaire ou un stress thermique peuvent imiter une maladie.
+Les oomycètes, tels que les agents de certains mildious, ne sont pas des champignons au sens taxonomique.
+Les bactéries colonisent divers tissus et les virus détournent les mécanismes cellulaires de l'hôte ; certains
+virus sont transmis par des vecteurs. Le diagnostic visuel est une hypothèse, non une confirmation.
+Symptôme
+
+Hypothèses
+
+Contrôle initial
+
+Taches nécrotiques
+
+Champignon, bactérie, brûlure
+
+Distribution, météo, loupe, laboratoire
+
+Mosaïque, déformation
+
+Virus, stress, herbicide
+
+Comparer plants, test si nécessaire
+
+Flétrissement
+
+Manque d'eau, asphyxie, pathogène
+vasculaire
+
+Humidité et état des racines
+
+Chlorose
+
+Carence, pH, racines atteintes
+
+Analyse sol et tissus
+
+Trous et galeries
+
+Insectes, limaces, autres consommateurs
+
+Identifier organisme et stade
+
+Relever la proportion de plants touchés et la gravité sur un échantillon défini. L'incidence = plants
+symptomatiques / plants observés. Exemple : 18/120 = 15 %. Ce n'est pas la perte de rendement.
+Cartographier le foyer, noter l'évolution et isoler le matériel susceptible de propager l'agent. Consulter un
+diagnostic professionnel pour les organismes réglementés ou lorsque les dégâts sont atypiques.
+
+8.02 — Immunité végétale et substances naturelles
+Les barrières constitutives (cuticule, parois, composés de défense) précèdent les réponses induites. La
+perception d'un motif microbien peut entraîner un signal calcique, une production d'espèces réactives de
+l'oxygène et des changements d'expression génétique. La résistance systémique acquise est souvent
+associée à l'acide salicylique ; la résistance systémique induite par certains microorganismes mobilise
+notamment jasmonates et éthylène, selon les interactions. Il n'existe pas de stimulant immunitaire universel
+[V04].
+Les plantes synthétisent des composés actifs, par exemple certains terpénoïdes, phénoliques, alcaloïdes ou
+dérivés de glucosinolates. Un composé actif n'est pas nécessairement sélectif, sans danger pour les
+pollinisateurs ni stable en plein champ. Macération, infusion, décoction et fermentation modifient
+l'extraction et la composition ; sans standardisation, une dose volumique ne garantit pas une concentration
+active. Les extraits peuvent brûler les feuilles ou présenter des risques sanitaires. Ne pas extrapoler une
+activité en laboratoire à une efficacité ou une innocuité réelle.
+
+Manuscrit initial — validation approfondie à poursuivre
+
+3
+
+PERMACULTURE / TOME 08
+
+ÉDITION DE TRAVAIL • 2026
+
+8.03 — Protection intégrée et lutte biologique
+La protection intégrée repose sur la prévention, la surveillance, la décision proportionnée et l'évaluation. Les
+mesures culturales comprennent diversité des rotations, choix de variétés adaptées, hygiène, gestion de
+l'humidité et barrières physiques. Les mesures biologiques peuvent exploiter prédateurs, parasitoïdes ou
+microorganismes compatibles avec la cible. Un parasitoïde utilise généralement un hôte individuel pour son
+développement et finit par le tuer, contrairement à un prédateur qui consomme plusieurs proies au cours de
+sa vie.
+Cible
+
+Prévention
+
+Intervention à évaluer
+
+Pucerons
+
+Éviter excès N, surveiller colonies
+
+Auxiliaires adaptés, retrait ciblé si
+pertinent
+
+Limaces
+
+Surveillance nocturne, gérer abris
+
+Barrière, collecte, produit autorisé selon
+usage
+
+Mildiou
+
+Ventilation, variétés adaptées, surveillance
+
+Diagnostic et mesure autorisée selon
+culture
+
+Chenilles
+
+Identifier espèce et stade
+
+Filet ou solution biologique autorisée
+
+Maladie tellurique
+
+Rotation, hygiène, plants sains
+
+Diagnostic laboratoire et gestion du foyer
+
+Les seuils d'intervention dépendent de la culture, du stade, du prix, des dommages et des auxiliaires.
+Compter avant et après intervention, utiliser si possible des zones comparables non traitées et rechercher
+les effets non ciblés. Une baisse spontanée de ravageurs ne démontre pas l'efficacité du traitement.
+
+8.04 — Réglementation et calendrier de prévention
+Le biocontrôle est défini en France dans le cadre de la lutte intégrée ; ce statut ne signifie pas que tout
+extrait naturel est autorisé. Le catalogue E-Phy de l'Anses indique les produits et usages, conditions d'emploi
+et retraits [P01, P02]. Vérifier aussi les substances de base et leurs conditions spécifiques au niveau
+européen, la catégorie d'utilisateur, la culture et le stade. Une préparation peut relever de règles différentes
+selon l'usage revendiqué. La présence d'un produit dans un article ne suffit pas à autoriser son utilisation.
+Période relative
+
+Opération de prévention
+
+Avant saison
+
+Revoir historique, rotation, matériel et variétés
+
+Implantation
+
+Vérifier état des plants, densité et irrigation
+
+Croissance
+
+Inspecter régulièrement feuilles, tiges, racines si nécessaire
+
+Floraison
+
+Protéger les pollinisateurs, vérifier restrictions d'intervention
+
+Récolte
+
+Respecter délais applicables, éviter propagation entre
+parcelles
+
+Après récolte
+
+Enregistrer dégâts, gérer résidus selon diagnostic
+
+Les calendriers doivent suivre les stades des cultures, la météo et la pression réelle. Données scientifiques
+insuffisantes pour une recette universelle de purin, décoction ou macération. Les fiches spécifiques de dose,
+efficacité et réglementation doivent être vérifiées individuellement.
+
+Manuscrit initial — validation approfondie à poursuivre
+
+4
+
+PERMACULTURE / TOME 08
+
+ÉDITION DE TRAVAIL • 2026
+
+8.05 — Biodiversité, réseau trophique et habitats
+La biodiversité fonctionnelle décrit notamment la diversité de traits et de fonctions utiles au
+fonctionnement écologique. Une richesse spécifique élevée peut coexister avec l'absence de la fonction
+recherchée. Une haie, une lisière, une prairie fleurie ou une mare peuvent fournir nourriture, refuges ou
+sites de reproduction ; leur efficacité dépend du contexte, de la continuité et de la gestion. Les réseaux
+trophiques incluent producteurs, consommateurs, décomposeurs et multiples interactions indirectes.
+Les oiseaux peuvent consommer insectes ou fruits ; les amphibiens dépendent souvent d'habitats
+aquatiques et terrestres ; les reptiles utilisent refuges et gradients thermiques ; certains mammifères
+dispersent des graines, d'autres endommagent les cultures. Les pollinisateurs sauvages ont des besoins de
+nidification et de nourriture différents. Ne pas confondre abondance d'abeilles domestiques et diversité de
+pollinisateurs sauvages.
+Prévoir habitats diversifiés, floraisons étalées, zones non perturbées et gestion raisonnée des lisières. Une
+mare écologique nécessite une conception adaptée au sol et au bassin versant ; éviter l'introduction
+d'espèces, la pollution et le piégeage de faune. Identifier précisément les espèces invasives avant
+intervention ; ne pas transporter de fragments, graines ou terre contaminée. Les méthodes de gestion
+doivent tenir compte des espèces protégées et des obligations réglementaires.
+
+8.06 — Suivi de la biodiversité et restauration
+Installer des points d'observation reproductibles, définir durée et conditions météorologiques, relever
+espèces et abondances sans comparer des protocoles incompatibles. Les transects pollinisateurs doivent
+être répétés en saison ; les oiseaux nécessitent des créneaux adaptés ; pour la flore, utiliser des placettes de
+surface fixe et des relevés de recouvrement. Une non-détection n'établit pas l'absence d'une espèce.
+Comparer à l'état initial, et si possible à un site témoin. Relever aussi l'effort d'observation, les pratiques et
+événements climatiques. Pour les auxiliaires, suivre dégâts sur cultures et non seulement présence des
+prédateurs. La diversification présente des avantages moyens documentés pour plusieurs services, mais les
+effets ne sont pas systématiques pour chaque taxon [F07, A02].
+Indicateurs : richesse par groupe, recouvrement des espèces cibles, durée de floraison, surface d'habitat
+semi-naturel, incidence des ravageurs, quantité d'interventions. Un tableau de bord écologique ne doit pas
+additionner des indicateurs de nature différente sans justification.
+
+8.90 — Références documentaires
+[F07] Tamburini et al. (2020) — Agricultural diversification promotes multiple ecosystem services without compromising yield.
+Méta-analyse de second ordre ; résultats agrégés, systèmes hétérogènes ; résumé et extraits consultés. Consulter la source.
+[V04] OpenStax (2018) — Biology 2e, 30 Plant Form and Physiology. Manuel ; mécanismes généraux, ne remplace pas revue
+moléculaire spécialisée. Consulter la source.
+[A02] Ecology and Evolution (2021) — European agroforestry has no unequivocal effect on biodiversity: a time-cumulative
+meta-analysis. Méta-analyse ; effets selon témoins et taxons ; résumé et extraits. Consulter la source.
+[P01] ANSES — E-Phy, catalogue des produits et usages autorisés en France. Portail réglementaire, vérifier l'usage au moment
+de la décision. Consulter la source.
+[P02] Ministère de l’Agriculture — Quels sont les produits de biocontrôle ?. Page institutionnelle ; autorisation et conditions
+par produit. Consulter la source.
+
+Manuscrit initial — validation approfondie à poursuivre
+
+5
+
+PERMACULTURE / TOME 08
+
+ÉDITION DE TRAVAIL • 2026
+
+8.91 — Limites et contrôle scientifique
+Ce volume constitue un manuscrit initial. Les sources sont identifiées et consultées au niveau indiqué ; une
+lecture intégrale, une extraction des conditions expérimentales et un audit indépendant de chaque
+affirmation restent nécessaires. Les exemples sont calculés sur hypothèses explicites ; ils ne sont pas des
+prescriptions universelles. Les rubriques non approfondies sont consignées dans le manifeste global.
+
+Manuscrit initial — validation approfondie à poursuivre
+
+6
+
+

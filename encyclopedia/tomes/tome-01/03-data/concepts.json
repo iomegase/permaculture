@@ -1,0 +1,380 @@
+[
+  {
+    "id": "PC-T01-001",
+    "label": "Agroécologie",
+    "definition": "Discipline, pratiques et mouvement mobilisant l’écologie pour les systèmes alimentaires.",
+    "chapters": [
+      "1.01",
+      "1.08",
+      "1.17"
+    ],
+    "status": "définition éditoriale",
+    "synonyms": []
+  },
+  {
+    "id": "PC-T01-002",
+    "label": "Autonomie",
+    "definition": "Capacité à satisfaire un besoin dans une frontière et une durée définies.",
+    "chapters": [
+      "1.02",
+      "1.19"
+    ],
+    "status": "définition éditoriale",
+    "synonyms": []
+  },
+  {
+    "id": "PC-T01-003",
+    "label": "Biomimétisme",
+    "definition": "Inspiration de mécanismes biologiques, à tester dans le contexte cible.",
+    "chapters": [
+      "1.04",
+      "1.10"
+    ],
+    "status": "définition éditoriale",
+    "synonyms": []
+  },
+  {
+    "id": "PC-T01-004",
+    "label": "Capacité de charge",
+    "definition": "Effectif soutenable dans des conditions et une durée spécifiées.",
+    "chapters": [
+      "1.05",
+      "1.12"
+    ],
+    "status": "définition éditoriale",
+    "synonyms": []
+  },
+  {
+    "id": "PC-T01-005",
+    "label": "Carbone organique",
+    "definition": "Carbone présent dans les composés organiques ; stock distinct des flux.",
+    "chapters": [
+      "1.07",
+      "1.15"
+    ],
+    "status": "définition éditoriale",
+    "synonyms": []
+  },
+  {
+    "id": "PC-T01-006",
+    "label": "Communauté",
+    "definition": "Ensemble de populations coexistant dans un milieu.",
+    "chapters": [
+      "1.05",
+      "1.06"
+    ],
+    "status": "définition éditoriale",
+    "synonyms": []
+  },
+  {
+    "id": "PC-T01-007",
+    "label": "Complémentarité",
+    "definition": "Contribution conjointe liée à une utilisation différenciée ou facilitée des ressources.",
+    "chapters": [
+      "1.13"
+    ],
+    "status": "définition éditoriale",
+    "synonyms": []
+  },
+  {
+    "id": "PC-T01-008",
+    "label": "Covariance",
+    "definition": "Mesure de variation conjointe de deux variables.",
+    "chapters": [
+      "1.13"
+    ],
+    "status": "définition éditoriale",
+    "synonyms": []
+  },
+  {
+    "id": "PC-T01-009",
+    "label": "Diversité fonctionnelle",
+    "definition": "Variabilité des traits liés aux fonctions écologiques.",
+    "chapters": [
+      "1.13"
+    ],
+    "status": "définition éditoriale",
+    "synonyms": []
+  },
+  {
+    "id": "PC-T01-010",
+    "label": "Écosystème",
+    "definition": "Communauté et environnement physique en interaction.",
+    "chapters": [
+      "1.04",
+      "1.05"
+    ],
+    "status": "définition éditoriale",
+    "synonyms": []
+  },
+  {
+    "id": "PC-T01-011",
+    "label": "Émergence",
+    "definition": "Propriété issue des interactions de composants.",
+    "chapters": [
+      "1.04"
+    ],
+    "status": "définition éditoriale",
+    "synonyms": []
+  },
+  {
+    "id": "PC-T01-012",
+    "label": "Équivalence de surface",
+    "definition": "Ratio LER comparant mélange et cultures pures.",
+    "chapters": [
+      "1.08"
+    ],
+    "status": "définition éditoriale",
+    "synonyms": []
+  },
+  {
+    "id": "PC-T01-013",
+    "label": "Facilitation",
+    "definition": "Interaction favorable à au moins un partenaire dans le contexte étudié.",
+    "chapters": [
+      "1.06",
+      "1.14"
+    ],
+    "status": "définition éditoriale",
+    "synonyms": []
+  },
+  {
+    "id": "PC-T01-014",
+    "label": "Flux",
+    "definition": "Quantité transférée par unité de temps.",
+    "chapters": [
+      "1.04",
+      "1.15"
+    ],
+    "status": "définition éditoriale",
+    "synonyms": []
+  },
+  {
+    "id": "PC-T01-015",
+    "label": "Hystérésis",
+    "definition": "Dépendance de la trajectoire à l’histoire du système.",
+    "chapters": [
+      "1.12"
+    ],
+    "status": "définition éditoriale",
+    "synonyms": []
+  },
+  {
+    "id": "PC-T01-016",
+    "label": "Immigration",
+    "definition": "Entrée d’individus dans une population délimitée.",
+    "chapters": [
+      "1.05"
+    ],
+    "status": "définition éditoriale",
+    "synonyms": []
+  },
+  {
+    "id": "PC-T01-017",
+    "label": "Indice foliaire",
+    "definition": "Surface de feuilles rapportée à la surface de sol.",
+    "chapters": [
+      "1.10"
+    ],
+    "status": "définition éditoriale",
+    "synonyms": []
+  },
+  {
+    "id": "PC-T01-018",
+    "label": "Interaction factorielle",
+    "definition": "Écart à l’additivité des effets dans une échelle donnée.",
+    "chapters": [
+      "1.18"
+    ],
+    "status": "définition éditoriale",
+    "synonyms": []
+  },
+  {
+    "id": "PC-T01-019",
+    "label": "Minéralisation",
+    "definition": "Transformation de matière organique en formes minérales.",
+    "chapters": [
+      "1.07"
+    ],
+    "status": "définition éditoriale",
+    "synonyms": []
+  },
+  {
+    "id": "PC-T01-020",
+    "label": "Niche écologique",
+    "definition": "Ensemble de conditions et de ressources permettant la persistance.",
+    "chapters": [
+      "1.05"
+    ],
+    "status": "définition éditoriale",
+    "synonyms": []
+  },
+  {
+    "id": "PC-T01-021",
+    "label": "Nitrification",
+    "definition": "Oxydation microbienne de l’ammonium vers nitrite et nitrate.",
+    "chapters": [
+      "1.07"
+    ],
+    "status": "définition éditoriale",
+    "synonyms": []
+  },
+  {
+    "id": "PC-T01-022",
+    "label": "Ontologie",
+    "definition": "Représentation explicite de concepts, propriétés et relations.",
+    "chapters": [
+      "1.09"
+    ],
+    "status": "définition éditoriale",
+    "synonyms": []
+  },
+  {
+    "id": "PC-T01-023",
+    "label": "Pareto",
+    "definition": "Frontière des options non dominées pour les critères choisis.",
+    "chapters": [
+      "1.19"
+    ],
+    "status": "définition éditoriale",
+    "synonyms": []
+  },
+  {
+    "id": "PC-T01-024",
+    "label": "Population",
+    "definition": "Individus d’une espèce dans une aire et une période définies.",
+    "chapters": [
+      "1.05"
+    ],
+    "status": "définition éditoriale",
+    "synonyms": []
+  },
+  {
+    "id": "PC-T01-025",
+    "label": "Production primaire nette",
+    "definition": "Production primaire brute moins respiration autotrophe.",
+    "chapters": [
+      "1.15"
+    ],
+    "status": "définition éditoriale",
+    "synonyms": []
+  },
+  {
+    "id": "PC-T01-026",
+    "label": "Pseudoréplication",
+    "definition": "Confusion entre sous-échantillons et unités expérimentales indépendantes.",
+    "chapters": [
+      "1.18"
+    ],
+    "status": "définition éditoriale",
+    "synonyms": []
+  },
+  {
+    "id": "PC-T01-027",
+    "label": "Redondance fonctionnelle",
+    "definition": "Pluralité de composants pouvant assurer une même fonction.",
+    "chapters": [
+      "1.03",
+      "1.13"
+    ],
+    "status": "définition éditoriale",
+    "synonyms": []
+  },
+  {
+    "id": "PC-T01-028",
+    "label": "Résilience",
+    "definition": "Persistance de fonctions et relations face aux perturbations ; à distinguer de la récupération.",
+    "chapters": [
+      "1.05",
+      "1.12"
+    ],
+    "status": "définition éditoriale",
+    "synonyms": []
+  },
+  {
+    "id": "PC-T01-029",
+    "label": "Résistance",
+    "definition": "Amplitude de changement pendant une perturbation.",
+    "chapters": [
+      "1.05",
+      "1.13"
+    ],
+    "status": "définition éditoriale",
+    "synonyms": []
+  },
+  {
+    "id": "PC-T01-030",
+    "label": "Rétroaction",
+    "definition": "Effet en retour d’une variable sur sa propre dynamique.",
+    "chapters": [
+      "1.04",
+      "1.12"
+    ],
+    "status": "définition éditoriale",
+    "synonyms": []
+  },
+  {
+    "id": "PC-T01-031",
+    "label": "Richesse spécifique",
+    "definition": "Nombre d’espèces recensées dans une unité donnée.",
+    "chapters": [
+      "1.13"
+    ],
+    "status": "définition éditoriale",
+    "synonyms": []
+  },
+  {
+    "id": "PC-T01-032",
+    "label": "Sélection",
+    "definition": "Contribution liée à la dominance des espèces selon leur performance.",
+    "chapters": [
+      "1.13"
+    ],
+    "status": "définition éditoriale",
+    "synonyms": []
+  },
+  {
+    "id": "PC-T01-033",
+    "label": "Stock",
+    "definition": "Quantité présente à un instant donné.",
+    "chapters": [
+      "1.04",
+      "1.15"
+    ],
+    "status": "définition éditoriale",
+    "synonyms": []
+  },
+  {
+    "id": "PC-T01-034",
+    "label": "Succession",
+    "definition": "Changement de composition et structure d’une communauté dans le temps.",
+    "chapters": [
+      "1.06",
+      "1.14"
+    ],
+    "status": "définition éditoriale",
+    "synonyms": []
+  },
+  {
+    "id": "PC-T01-035",
+    "label": "Témoin",
+    "definition": "Modalité de référence définie pour une comparaison.",
+    "chapters": [
+      "1.16",
+      "1.18"
+    ],
+    "status": "définition éditoriale",
+    "synonyms": []
+  },
+  {
+    "id": "PC-T01-036",
+    "label": "Unité fonctionnelle",
+    "definition": "Dénominateur explicite d’une comparaison de systèmes.",
+    "chapters": [
+      "1.08",
+      "1.17"
+    ],
+    "status": "définition éditoriale",
+    "synonyms": []
+  }
+]

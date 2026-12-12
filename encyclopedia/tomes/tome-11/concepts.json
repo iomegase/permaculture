@@ -1,0 +1,62 @@
+[
+  {
+    "id": "T11-01",
+    "label": "Taxon",
+    "definition": "Concept de classification versionné."
+  },
+  {
+    "id": "T11-02",
+    "label": "Cultivar",
+    "definition": "Matériel cultivé nommé, distinct du concept taxonomique."
+  },
+  {
+    "id": "T11-03",
+    "label": "Trait",
+    "definition": "Caractéristique définie avec méthode et unité."
+  },
+  {
+    "id": "T11-04",
+    "label": "Assertion",
+    "definition": "Proposition contextualisée associée à une source."
+  },
+  {
+    "id": "T11-05",
+    "label": "Provenance",
+    "definition": "Historique de l’origine et des transformations."
+  },
+  {
+    "id": "T11-06",
+    "label": "Couverture",
+    "definition": "Fraction pondérée des critères connus."
+  },
+  {
+    "id": "T11-07",
+    "label": "Guilde",
+    "definition": "Assemblage de plantes visant des fonctions explicites."
+  },
+  {
+    "id": "T11-08",
+    "label": "Contrainte forte",
+    "definition": "Condition non compensable."
+  },
+  {
+    "id": "T11-09",
+    "label": "Pareto",
+    "definition": "Ensemble de solutions non dominées."
+  },
+  {
+    "id": "T11-10",
+    "label": "Validation externe",
+    "definition": "Évaluation sur des données non utilisées pour le réglage."
+  },
+  {
+    "id": "T11-11",
+    "label": "Cooccurrence",
+    "definition": "Présence conjointe observée, sans causalité présumée."
+  },
+  {
+    "id": "T11-12",
+    "label": "Scénario",
+    "definition": "Jeu versionné de paramètres et hypothèses."
+  }
+]

@@ -1,0 +1,86 @@
+[
+  {
+    "id": "PC-T01-R001",
+    "subject_id": "PC-T01-033",
+    "predicate": "est_modifie_par",
+    "object_id": "PC-T01-014",
+    "context": "relation conceptuelle ; effet conditionnel si indiqué"
+  },
+  {
+    "id": "PC-T01-R002",
+    "subject_id": "PC-T01-006",
+    "predicate": "comprend",
+    "object_id": "PC-T01-024",
+    "context": "relation conceptuelle ; effet conditionnel si indiqué"
+  },
+  {
+    "id": "PC-T01-R003",
+    "subject_id": "PC-T01-010",
+    "predicate": "comprend",
+    "object_id": "PC-T01-006",
+    "context": "relation conceptuelle ; effet conditionnel si indiqué"
+  },
+  {
+    "id": "PC-T01-R004",
+    "subject_id": "PC-T01-009",
+    "predicate": "peut_favoriser",
+    "object_id": "PC-T01-029",
+    "context": "relation conceptuelle ; effet conditionnel si indiqué"
+  },
+  {
+    "id": "PC-T01-R005",
+    "subject_id": "PC-T01-027",
+    "predicate": "peut_favoriser",
+    "object_id": "PC-T01-028",
+    "context": "relation conceptuelle ; effet conditionnel si indiqué"
+  },
+  {
+    "id": "PC-T01-R006",
+    "subject_id": "PC-T01-007",
+    "predicate": "peut_modifier",
+    "object_id": "PC-T01-025",
+    "context": "relation conceptuelle ; effet conditionnel si indiqué"
+  },
+  {
+    "id": "PC-T01-R007",
+    "subject_id": "PC-T01-030",
+    "predicate": "peut_modifier",
+    "object_id": "PC-T01-033",
+    "context": "relation conceptuelle ; effet conditionnel si indiqué"
+  },
+  {
+    "id": "PC-T01-R008",
+    "subject_id": "PC-T01-034",
+    "predicate": "modifie",
+    "object_id": "PC-T01-006",
+    "context": "relation conceptuelle ; effet conditionnel si indiqué"
+  },
+  {
+    "id": "PC-T01-R009",
+    "subject_id": "PC-T01-020",
+    "predicate": "contraint",
+    "object_id": "PC-T01-024",
+    "context": "relation conceptuelle ; effet conditionnel si indiqué"
+  },
+  {
+    "id": "PC-T01-R010",
+    "subject_id": "PC-T01-004",
+    "predicate": "contraint",
+    "object_id": "PC-T01-024",
+    "context": "relation conceptuelle ; effet conditionnel si indiqué"
+  },
+  {
+    "id": "PC-T01-R011",
+    "subject_id": "PC-T01-035",
+    "predicate": "est_requis_pour",
+    "object_id": "PC-T01-018",
+    "context": "relation conceptuelle ; effet conditionnel si indiqué"
+  },
+  {
+    "id": "PC-T01-R012",
+    "subject_id": "PC-T01-036",
+    "predicate": "conditionne",
+    "object_id": "PC-T01-012",
+    "context": "relation conceptuelle ; effet conditionnel si indiqué"
+  }
+]

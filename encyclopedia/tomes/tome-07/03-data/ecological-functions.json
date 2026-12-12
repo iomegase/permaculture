@@ -1,0 +1,51 @@
+[
+  {
+    "id": "F07-01",
+    "libelle": "Protection physique du sol",
+    "definition": "Réduire énergie des gouttes et exposition de la surface.",
+    "concepts_lies": "Couvert végétal; Paillage",
+    "limites": "Dépend de couverture, infiltration et pente."
+  },
+  {
+    "id": "F07-02",
+    "libelle": "Capture de nitrate",
+    "definition": "Prélever du N minéral pendant une fenêtre interculturale.",
+    "concepts_lies": "Couvert végétal; Capture de nitrate",
+    "limites": "Ne pas confondre capture et fixation."
+  },
+  {
+    "id": "F07-03",
+    "libelle": "Fixation de N₂",
+    "definition": "Introduire N issu de l’atmosphère dans la biomasse.",
+    "concepts_lies": "Nodulation; Fixation biologique de l’azote",
+    "limites": "Symbiose et environnement déterminants."
+  },
+  {
+    "id": "F07-04",
+    "libelle": "Recyclage de matière",
+    "definition": "Transformer et restituer des éléments organiques et minéraux.",
+    "concepts_lies": "Compostage aérobie; Minéralisation",
+    "limites": "Nutriments, contaminants et pertes à contrôler."
+  },
+  {
+    "id": "F07-05",
+    "libelle": "Régulation des adventices",
+    "definition": "Réduire levée, développement ou reproduction.",
+    "concepts_lies": "Occultation; Paillage; Rotation",
+    "limites": "Espèce et stade déterminants."
+  },
+  {
+    "id": "F07-06",
+    "libelle": "Complémentarité spatiale ou temporelle",
+    "definition": "Mieux utiliser certaines ressources entre cultures.",
+    "concepts_lies": "Association culturale; Rotation",
+    "limites": "Hypothèse à tester via rendement, coût et LER."
+  },
+  {
+    "id": "F07-07",
+    "libelle": "Amélioration structurale",
+    "definition": "Préserver ou modifier agrégation et pores.",
+    "concepts_lies": "Non-travail du sol; Amendement",
+    "limites": "Dépend sol, trafic et état initial."
+  }
+]

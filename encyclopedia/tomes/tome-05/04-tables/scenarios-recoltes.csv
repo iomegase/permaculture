@@ -1,0 +1,4 @@
+scenario,arbres,arbustes,legumes_m2,surface_brute_m2,kg_arbre,kg_arbuste,kg_m2_net,perte_fraction,kg_brut,kg_utilisable,kg_m2_brut,nature
+Prudent,6,12,100,600,8,0.8,1,0.25,157.6,118.2,0.197,hypothèse calculée
+Central,6,12,100,600,20,2,2.5,0.15,394.0,334.9,0.55817,hypothèse calculée
+Favorable,6,12,100,600,35,4,4,0.1,658,592.2,0.987,hypothèse calculée

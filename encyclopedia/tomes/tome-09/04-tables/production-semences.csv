@@ -1,0 +1,13 @@
+id,nom,taxon,pollinisation,cycle,source_ids,distance_isolement_m,nombre_parents_min,limite
+PS09-01,Tomate,Solanum lycopersicum,autogamie dominante,annuel,"[""S09-04"", ""S09-43""]",,,"Risque indicatif, vérifier cultivar et objectif de pureté"
+PS09-02,Haricot commun,Phaseolus vulgaris,autogamie dominante,annuel,"[""S09-04"", ""S09-43""]",,,"Risque indicatif, vérifier cultivar et objectif de pureté"
+PS09-03,Pois,Pisum sativum,autogamie dominante,annuel,"[""S09-04"", ""S09-43""]",,,"Risque indicatif, vérifier cultivar et objectif de pureté"
+PS09-04,Laitue,Lactuca sativa,autogamie dominante,annuel,"[""S09-04"", ""S09-43""]",,,"Risque indicatif, vérifier cultivar et objectif de pureté"
+PS09-05,Poivron,Capsicum annuum,variable,annuel en climat tempéré,"[""S09-04"", ""S09-43""]",,,"Risque indicatif, vérifier cultivar et objectif de pureté"
+PS09-06,Maïs,Zea mays,"vent, allogamie",annuel,"[""S09-04"", ""S09-43""]",,,"Risque indicatif, vérifier cultivar et objectif de pureté"
+PS09-07,Courge,Cucurbita spp.,insectes,annuel,"[""S09-04"", ""S09-43""]",,,"Risque indicatif, vérifier cultivar et objectif de pureté"
+PS09-08,Concombre,Cucumis sativus,insectes,annuel,"[""S09-04"", ""S09-43""]",,,"Risque indicatif, vérifier cultivar et objectif de pureté"
+PS09-09,Chou,Brassica oleracea,"insectes, allogamie fréquente",souvent bisannuel,"[""S09-04"", ""S09-43""]",,,"Risque indicatif, vérifier cultivar et objectif de pureté"
+PS09-10,Carotte,Daucus carota,insectes,bisannuel,"[""S09-04"", ""S09-43""]",,,"Risque indicatif, vérifier cultivar et objectif de pureté"
+PS09-11,Betterave,Beta vulgaris,vent,bisannuel,"[""S09-04"", ""S09-43""]",,,"Risque indicatif, vérifier cultivar et objectif de pureté"
+PS09-12,Oignon,Allium cepa,insectes,souvent bisannuel,"[""S09-04"", ""S09-43""]",,,"Risque indicatif, vérifier cultivar et objectif de pureté"

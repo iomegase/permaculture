@@ -1,0 +1,7 @@
+id,concept_id,description,valeur,unite,type,source_id,url,incertitude,contexte
+CLM-SOL-005,SOL-030,Effet moyen de la présence des vers sur le rendement des cultures dans la méta-analyse.,25,%,résultat publié,S19,https://pmc.ncbi.nlm.nih.gov/articles/PMC5376159/,,"Effets conditionnels, IC non extrait"
+CLM-SOL-006,SOL-030,Effet moyen de la présence des vers sur la biomasse aérienne.,23,%,résultat publié,S19,https://pmc.ncbi.nlm.nih.gov/articles/PMC5376159/,,"Effets conditionnels, IC non extrait"
+CLM-SOL-007,SOL-032,Espèces vasculaires couvertes par le jeu d’indicateurs harmonisé européen.,8908,espèces,résultat publié,S21,https://doi.org/10.1111/jvs.13168,,Valeurs ordinales et couverture variable
+CLM-SOL-008,SOL-035,"Réduction moyenne du ruissellement saisonnier, couvert hivernal vs sol nu.",68,%,résultat publié,S22,https://doi.org/10.1111/sum.13047,,Variabilité et biais de publication pour le travail réduit
+CLM-SOL-009,SOL-035,"Réduction moyenne de la perte de sol, couvert hivernal vs sol nu.",72,%,résultat publié,S22,https://doi.org/10.1111/sum.13047,,Variabilité et biais de publication pour le travail réduit
+CLM-SOL-010,SOL-019,Pente moyenne de variation de stock de C avec les années de couverture.,0.32,Mg C/ha/an,résultat publié,S23,https://research.slu.se/en/publications/carbon-sequestration-in-agricultural-soils-via-cultivation-of-cov/,"± 0,08 ; type non extrait",R² faible ; nature du ± non vérifiée

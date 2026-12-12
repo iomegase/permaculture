@@ -1,0 +1,30 @@
+test_bad_budget (test_engine.Tests.test_bad_budget) ... ok
+test_blocked (test_engine.Tests.test_blocked) ... ok
+test_boundary (test_engine.Tests.test_boundary) ... ok
+test_duplicate (test_engine.Tests.test_duplicate) ... ok
+test_exact (test_engine.Tests.test_exact) ... ok
+test_foreign_key (test_engine.Tests.test_foreign_key) ... ok
+test_infeasible (test_engine.Tests.test_infeasible) ... ok
+test_interval_clamp (test_engine.Tests.test_interval_clamp) ... ok
+test_interval_inside (test_engine.Tests.test_interval_inside) ... ok
+test_interval_outside (test_engine.Tests.test_interval_outside) ... ok
+test_limit (test_engine.Tests.test_limit) ... ok
+test_missing_critical (test_engine.Tests.test_missing_critical) ... ok
+test_no_conflict (test_engine.Tests.test_no_conflict) ... ok
+test_no_unsafe (test_engine.Tests.test_no_unsafe) ... ok
+test_obstacle (test_engine.Tests.test_obstacle) ... ok
+test_pair_fail (test_engine.Tests.test_pair_fail) ... ok
+test_pair_pass (test_engine.Tests.test_pair_pass) ... ok
+test_pareto (test_engine.Tests.test_pareto) ... ok
+test_range_error (test_engine.Tests.test_range_error) ... ok
+test_repeat (test_engine.Tests.test_repeat) ... ok
+test_schema (test_engine.Tests.test_schema) ... ok
+test_unknown (test_engine.Tests.test_unknown) ... ok
+test_weights_example (test_engine.Tests.test_weights_example) ... ok
+test_yield (test_engine.Tests.test_yield) ... ok
+test_yield_invalid (test_engine.Tests.test_yield_invalid) ... ok
+
+----------------------------------------------------------------------
+Ran 25 tests in 0.009s
+
+OK

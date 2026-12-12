@@ -1,0 +1,4 @@
+id,produit,unite,N_total_kg_unite,P_total_kg_unite,KeqN,cout_eur_unite,dose_theorique_30kg_Neff,P_total_kg_ha,cout_eur_ha,nature
+AM07-01,Compost,t fraîche,8.25,2.2,0.15,45,24.242424242424242,53.333333333333336,1090.909090909091,Hypothèse illustrative; ni dose recommandée ni analyse réelle
+AM07-02,Fumier,t fraîche,6,1.5,0.25,25,20.0,30.0,500.0,Hypothèse illustrative; ni dose recommandée ni analyse réelle
+AM07-03,Lisier,m³,4,0.7,0.55,12,13.636363636363635,9.545454545454543,163.63636363636363,Hypothèse illustrative; ni dose recommandée ni analyse réelle

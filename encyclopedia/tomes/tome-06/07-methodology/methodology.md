@@ -1,0 +1,2 @@
+# Méthodologie — Tome 6
+Revue ciblée bilingue ; sources originales, méta-analyses et guides. Les observations et recommandations sont séparées des hypothèses de gabarit et des calendriers indicatifs. Niveaux A–D éditoriaux. Chaque guilde conserve son identifiant initial. Les plans sont calculés dans un repère métrique et les paires ne sont pas interprétées comme des relations biologiques démontrées. Les dates de floraison et dimensions de projet ne sont pas des extractions validées de TRY ou FungalRoot.

@@ -1,0 +1,16 @@
+﻿id,valeur,unite,variable,contexte,source,nature,incertitude
+Q08-01,89,études,Dainese,synthèse mondiale,R08-40,résultat publié / périmètre d’étude,non extraite ; voir source
+Q08-02,1475,sites,Dainese,synthèse mondiale,R08-40,résultat publié / périmètre d’étude,non extraite ; voir source
+Q08-03,98,méta-analyses,Tamburini,synthèse de second ordre,R08-41,résultat publié / périmètre d’étude,non extraite ; voir source
+Q08-04,5160,études originales,Tamburini,synthèse de second ordre,R08-41,résultat publié / périmètre d’étude,non extraite ; voir source
+Q08-05,41946,comparaisons,Tamburini,synthèse de second ordre,R08-41,résultat publié / périmètre d’étude,non extraite ; voir source
+Q08-06,132,études,Karp,paysages agricoles,R08-42,résultat publié / périmètre d’étude,non extraite ; voir source
+Q08-07,6759,sites,Karp,paysages agricoles,R08-42,résultat publié / périmètre d’étude,non extraite ; voir source
+Q08-08,41,systèmes culturaux,Garibaldi,pollinisation mondiale,R08-43,résultat publié / périmètre d’étude,non extraite ; voir source
+Q08-09,16,% augmentation moyenne,Service de régulation,bandes fleuries vs témoins,R08-44,résultat publié / périmètre d’étude,non extraite ; voir source
+Q08-10,-40,% variation relative,Larves de criocère,"blé suisse, 10 vs 15 champs",R08-45,résultat publié / périmètre d’étude,non extraite ; voir source
+Q08-11,-53,% variation relative,Adultes seconde génération,"blé suisse, 10 vs 15 champs",R08-45,résultat publié / périmètre d’étude,non extraite ; voir source
+Q08-12,-61,% variation relative,Dégâts,"blé suisse, 10 vs 15 champs",R08-45,résultat publié / périmètre d’étude,non extraite ; voir source
+Q08-13,10,champs,Traitement bandes fleuries,blé suisse,R08-45,résultat publié / périmètre d’étude,non extraite ; voir source
+Q08-14,15,champs,Témoins,blé suisse,R08-45,résultat publié / périmètre d’étude,non extraite ; voir source
+Q08-15,20,minutes,Effort SPIPOLL,"protocole standardisé, non résultat expérimental",R08-49,protocole,non extraite ; voir source

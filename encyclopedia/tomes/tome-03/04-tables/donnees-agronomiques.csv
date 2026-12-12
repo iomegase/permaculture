@@ -1,0 +1,5 @@
+﻿id,indicateur,valeur,unite,incertitude,type_incertitude,population,source,type,limite
+Q03-001,LER prélèvement de phosphore,1.24,sans dimension,0.04,erreur standard,associations céréales-légumineuses,V21,moyenne publiée,ne valide pas une paire précise
+Q03-002,Nombre études de terrain,29,études,,,associations céréales-légumineuses tempérées,V22,effectif de synthèse,pas nombre de parcelles
+Q03-003,Nombre tests gradient de stress,727,tests,,,communautés végétales,V19,effectif de synthèse,indicateurs variés
+Q03-004,Espèces herbacées évaluées,48,espèces,,,phytoextraction métaux,V26,effectif de synthèse,pas une prescription de dépollution

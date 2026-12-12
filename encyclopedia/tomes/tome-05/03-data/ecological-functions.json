@@ -1,0 +1,72 @@
+[
+  {
+    "id": "AF-FUNC-01",
+    "fonction": "Interception lumineuse",
+    "concept_id": "AF-05-016",
+    "mecanisme": "Réduction du rayonnement transmis",
+    "indicateur": "DLI relatif",
+    "limites": "Peut limiter rendement",
+    "sources": [
+      "R05-08"
+    ]
+  },
+  {
+    "id": "AF-FUNC-02",
+    "fonction": "Protection contre le vent",
+    "concept_id": "AF-05-051",
+    "mecanisme": "Modification du champ de vitesse",
+    "indicateur": "Vitesse relative du vent",
+    "limites": "Selon structure et direction",
+    "sources": [
+      "R05-23"
+    ]
+  },
+  {
+    "id": "AF-FUNC-03",
+    "fonction": "Apport de matière organique",
+    "concept_id": "AF-05-042",
+    "mecanisme": "Restitution de résidus",
+    "indicateur": "kg MS/an",
+    "limites": "Recyclage non création de nutriments",
+    "sources": [
+      "R05-12",
+      "R05-13"
+    ]
+  },
+  {
+    "id": "AF-FUNC-04",
+    "fonction": "Exploration profonde",
+    "concept_id": "AF-05-036",
+    "mecanisme": "Modification de distribution racinaire",
+    "indicateur": "Densité par horizon",
+    "limites": "Dépend sol, espèces",
+    "sources": [
+      "R05-09"
+    ]
+  },
+  {
+    "id": "AF-FUNC-05",
+    "fonction": "Habitat",
+    "concept_id": "AF-05-056",
+    "mecanisme": "Substrats et refuges",
+    "indicateur": "Inventaire et sécurité",
+    "limites": "Dépend groupe biologique",
+    "sources": [
+      "R05-32",
+      "R05-33"
+    ]
+  },
+  {
+    "id": "AF-FUNC-06",
+    "fonction": "Production alimentaire",
+    "concept_id": "AF-05-004",
+    "mecanisme": "Récoltes de plusieurs composantes",
+    "indicateur": "kg utilisables/an",
+    "limites": "Manque de données longitudinales",
+    "sources": [
+      "R05-03",
+      "R05-04",
+      "R05-30"
+    ]
+  }
+]

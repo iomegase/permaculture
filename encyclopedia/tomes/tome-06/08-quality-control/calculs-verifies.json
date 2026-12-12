@@ -1,0 +1,338 @@
+[
+  {
+    "feuille": "Géométrie",
+    "cellule": "B12",
+    "valeur": 3.5,
+    "attendu": 3.5
+  },
+  {
+    "feuille": "Géométrie",
+    "cellule": "B13",
+    "valeur": 0.6,
+    "attendu": 0.6
+  },
+  {
+    "feuille": "Géométrie",
+    "cellule": "B14",
+    "valeur": 3.9,
+    "attendu": 3.9
+  },
+  {
+    "feuille": "Géométrie",
+    "cellule": "B15",
+    "valeur": 0.3999999999999999,
+    "attendu": 0.4
+  },
+  {
+    "feuille": "Lumière",
+    "cellule": "B12",
+    "valeur": 6.92820323027551,
+    "attendu": 6.92820323027551
+  },
+  {
+    "feuille": "Lumière",
+    "cellule": "B13",
+    "valeur": 12.96,
+    "attendu": 12.96
+  },
+  {
+    "feuille": "Lumière",
+    "cellule": "B14",
+    "valeur": 0.22313016014842982,
+    "attendu": 0.22313016014842982
+  },
+  {
+    "feuille": "Lumière",
+    "cellule": "B15",
+    "valeur": 6.693904804452894,
+    "attendu": 6.693904804452894
+  },
+  {
+    "feuille": "Eau",
+    "cellule": "B10",
+    "valeur": 16,
+    "attendu": 16
+  },
+  {
+    "feuille": "Eau",
+    "cellule": "B11",
+    "valeur": 338.8235294117647,
+    "attendu": 338.8235294117647
+  },
+  {
+    "feuille": "Azote",
+    "cellule": "B11",
+    "valeur": 0.21599999999999997,
+    "attendu": 0.216
+  },
+  {
+    "feuille": "Azote",
+    "cellule": "B12",
+    "valeur": 0.12959999999999997,
+    "attendu": 0.1296
+  },
+  {
+    "feuille": "Azote",
+    "cellule": "B13",
+    "valeur": 0.06,
+    "attendu": 0.06
+  },
+  {
+    "feuille": "LER et réponse",
+    "cellule": "B11",
+    "valeur": 1.2916666666666665,
+    "attendu": 1.2916666666666665
+  },
+  {
+    "feuille": "LER et réponse",
+    "cellule": "B12",
+    "valeur": 22.580645161290313,
+    "attendu": 22.580645161290313
+  },
+  {
+    "feuille": "LER et réponse",
+    "cellule": "B13",
+    "valeur": 1.2,
+    "attendu": 1.2
+  },
+  {
+    "feuille": "LER et réponse",
+    "cellule": "B14",
+    "valeur": 0.1823215567939546,
+    "attendu": 0.1823215567939546
+  },
+  {
+    "feuille": "LER et réponse",
+    "cellule": "B15",
+    "valeur": 0.09090909090909091,
+    "attendu": 0.09090909090909091
+  },
+  {
+    "feuille": "Phénologie",
+    "cellule": "B9",
+    "valeur": 16,
+    "attendu": 16
+  },
+  {
+    "feuille": "Phénologie",
+    "cellule": "B10",
+    "valeur": 13,
+    "attendu": 13
+  },
+  {
+    "feuille": "Phénologie",
+    "cellule": "B11",
+    "valeur": 8,
+    "attendu": 8
+  },
+  {
+    "feuille": "Phénologie",
+    "cellule": "B12",
+    "valeur": 21,
+    "attendu": 21
+  },
+  {
+    "feuille": "Phénologie",
+    "cellule": "B13",
+    "valeur": 0.38095238095238093,
+    "attendu": 0.38095238095238093
+  },
+  {
+    "feuille": "Coût et travail",
+    "cellule": "B14",
+    "valeur": 297.5,
+    "attendu": 297.5
+  },
+  {
+    "feuille": "Coût et travail",
+    "cellule": "B15",
+    "valeur": 3.3333333333333335,
+    "attendu": 3.3333333333333335
+  },
+  {
+    "feuille": "Compatibilité",
+    "cellule": "E5",
+    "valeur": 0.2,
+    "attendu": 0.2
+  },
+  {
+    "feuille": "Compatibilité",
+    "cellule": "F5",
+    "valeur": 0.175,
+    "attendu": 0.175
+  },
+  {
+    "feuille": "Compatibilité",
+    "cellule": "G5",
+    "valeur": 0.25,
+    "attendu": 0.25
+  },
+  {
+    "feuille": "Compatibilité",
+    "cellule": "H5",
+    "valeur": 0.25,
+    "attendu": 0.25
+  },
+  {
+    "feuille": "Compatibilité",
+    "cellule": "E6",
+    "valeur": 0.15,
+    "attendu": 0.15
+  },
+  {
+    "feuille": "Compatibilité",
+    "cellule": "F6",
+    "valeur": 0.2,
+    "attendu": 0.2
+  },
+  {
+    "feuille": "Compatibilité",
+    "cellule": "G6",
+    "valeur": 0.25,
+    "attendu": 0.25
+  },
+  {
+    "feuille": "Compatibilité",
+    "cellule": "H6",
+    "valeur": 0.25,
+    "attendu": 0.25
+  },
+  {
+    "feuille": "Compatibilité",
+    "cellule": "E7",
+    "valeur": 0.18000000000000002,
+    "attendu": 0.18000000000000002
+  },
+  {
+    "feuille": "Compatibilité",
+    "cellule": "F7",
+    "valeur": 0.13999999999999999,
+    "attendu": 0.13999999999999999
+  },
+  {
+    "feuille": "Compatibilité",
+    "cellule": "G7",
+    "valeur": 0.2,
+    "attendu": 0.2
+  },
+  {
+    "feuille": "Compatibilité",
+    "cellule": "H7",
+    "valeur": 0.2,
+    "attendu": 0.2
+  },
+  {
+    "feuille": "Compatibilité",
+    "cellule": "E8",
+    "valeur": 0.18000000000000002,
+    "attendu": 0.18000000000000002
+  },
+  {
+    "feuille": "Compatibilité",
+    "cellule": "F8",
+    "valeur": 0.12,
+    "attendu": 0.12
+  },
+  {
+    "feuille": "Compatibilité",
+    "cellule": "G8",
+    "valeur": 0.2,
+    "attendu": 0.2
+  },
+  {
+    "feuille": "Compatibilité",
+    "cellule": "H8",
+    "valeur": 0.2,
+    "attendu": 0.2
+  },
+  {
+    "feuille": "Compatibilité",
+    "cellule": "E9",
+    "valeur": 0,
+    "attendu": 0
+  },
+  {
+    "feuille": "Compatibilité",
+    "cellule": "F9",
+    "valeur": 0.08000000000000002,
+    "attendu": 0.08000000000000002
+  },
+  {
+    "feuille": "Compatibilité",
+    "cellule": "G9",
+    "valeur": 0,
+    "attendu": 0
+  },
+  {
+    "feuille": "Compatibilité",
+    "cellule": "H9",
+    "valeur": 0.1,
+    "attendu": 0.1
+  },
+  {
+    "feuille": "Compatibilité",
+    "cellule": "B12",
+    "valeur": 0.7888888888888891,
+    "attendu": 0.7888888888888889
+  },
+  {
+    "feuille": "Compatibilité",
+    "cellule": "B13",
+    "valeur": 0.9,
+    "attendu": 0.9
+  },
+  {
+    "feuille": "Compatibilité",
+    "cellule": "B14",
+    "valeur": 0.7100000000000002,
+    "attendu": 0.71
+  },
+  {
+    "feuille": "Compatibilité",
+    "cellule": "B15",
+    "valeur": 0.8100000000000002,
+    "attendu": 0.8099999999999999
+  },
+  {
+    "feuille": "Compatibilité",
+    "cellule": "C12",
+    "valeur": 0.7150000000000002,
+    "attendu": 0.715
+  },
+  {
+    "feuille": "Compatibilité",
+    "cellule": "C13",
+    "valeur": 1,
+    "attendu": 1
+  },
+  {
+    "feuille": "Compatibilité",
+    "cellule": "C14",
+    "valeur": 0.7150000000000002,
+    "attendu": 0.715
+  },
+  {
+    "feuille": "Compatibilité",
+    "cellule": "C15",
+    "valeur": 0.7150000000000003,
+    "attendu": 0.7149999999999999
+  },
+  {
+    "feuille": "Compatibilité",
+    "cellule": "B22",
+    "valeur": "admissible",
+    "attendu": "admissible"
+  },
+  {
+    "feuille": "Compatibilité",
+    "cellule": "C22",
+    "valeur": "admissible",
+    "attendu": "admissible"
+  },
+  {
+    "feuille": "Compatibilité",
+    "cellule": "B16",
+    "valeur": "indéterminé",
+    "attendu": "indéterminé"
+  }
+]

@@ -1,0 +1,163 @@
+[
+  {
+    "id": "REL08-001",
+    "sujet_id": "C08-002",
+    "relation": "est_distincte_de",
+    "objet_id": "C08-003",
+    "statut": "relation conceptuelle, conditionnelle si indiqué"
+  },
+  {
+    "id": "REL08-002",
+    "sujet_id": "C08-015",
+    "relation": "mobilise",
+    "objet_id": "C08-003",
+    "statut": "relation conceptuelle, conditionnelle si indiqué"
+  },
+  {
+    "id": "REL08-003",
+    "sujet_id": "C08-006",
+    "relation": "dépend_de",
+    "objet_id": "C08-004",
+    "statut": "relation conceptuelle, conditionnelle si indiqué"
+  },
+  {
+    "id": "REL08-004",
+    "sujet_id": "C08-011",
+    "relation": "peut_être_transmis_par",
+    "objet_id": "C08-013",
+    "statut": "relation conceptuelle, conditionnelle si indiqué"
+  },
+  {
+    "id": "REL08-005",
+    "sujet_id": "C08-021",
+    "relation": "participe_à",
+    "objet_id": "C08-023",
+    "statut": "relation conceptuelle, conditionnelle si indiqué"
+  },
+  {
+    "id": "REL08-006",
+    "sujet_id": "C08-022",
+    "relation": "participe_à",
+    "objet_id": "C08-024",
+    "statut": "relation conceptuelle, conditionnelle si indiqué"
+  },
+  {
+    "id": "REL08-007",
+    "sujet_id": "C08-023",
+    "relation": "interagit_avec",
+    "objet_id": "C08-024",
+    "statut": "relation conceptuelle, conditionnelle si indiqué"
+  },
+  {
+    "id": "REL08-008",
+    "sujet_id": "C08-025",
+    "relation": "participe_à",
+    "objet_id": "C08-020",
+    "statut": "relation conceptuelle, conditionnelle si indiqué"
+  },
+  {
+    "id": "REL08-009",
+    "sujet_id": "C08-029",
+    "relation": "participe_à",
+    "objet_id": "C08-027",
+    "statut": "relation conceptuelle, conditionnelle si indiqué"
+  },
+  {
+    "id": "REL08-010",
+    "sujet_id": "C08-032",
+    "relation": "participe_à",
+    "objet_id": "C08-027",
+    "statut": "relation conceptuelle, conditionnelle si indiqué"
+  },
+  {
+    "id": "REL08-011",
+    "sujet_id": "C08-030",
+    "relation": "peut_participer_à",
+    "objet_id": "C08-028",
+    "statut": "relation conceptuelle, conditionnelle si indiqué"
+  },
+  {
+    "id": "REL08-012",
+    "sujet_id": "C08-034",
+    "relation": "peut_induire",
+    "objet_id": "C08-020",
+    "statut": "relation conceptuelle, conditionnelle si indiqué"
+  },
+  {
+    "id": "REL08-013",
+    "sujet_id": "C08-037",
+    "relation": "utilise",
+    "objet_id": "C08-015",
+    "statut": "relation conceptuelle, conditionnelle si indiqué"
+  },
+  {
+    "id": "REL08-014",
+    "sujet_id": "C08-037",
+    "relation": "utilise",
+    "objet_id": "C08-043",
+    "statut": "relation conceptuelle, conditionnelle si indiqué"
+  },
+  {
+    "id": "REL08-015",
+    "sujet_id": "C08-039",
+    "relation": "intègre",
+    "objet_id": "C08-003",
+    "statut": "relation conceptuelle, conditionnelle si indiqué"
+  },
+  {
+    "id": "REL08-016",
+    "sujet_id": "C08-041",
+    "relation": "interagit_avec",
+    "objet_id": "C08-035",
+    "statut": "relation conceptuelle, conditionnelle si indiqué"
+  },
+  {
+    "id": "REL08-017",
+    "sujet_id": "C08-042",
+    "relation": "interagit_avec",
+    "objet_id": "C08-035",
+    "statut": "relation conceptuelle, conditionnelle si indiqué"
+  },
+  {
+    "id": "REL08-018",
+    "sujet_id": "C08-043",
+    "relation": "mobilise",
+    "objet_id": "C08-041",
+    "statut": "relation conceptuelle, conditionnelle si indiqué"
+  },
+  {
+    "id": "REL08-019",
+    "sujet_id": "C08-061",
+    "relation": "peut_soutenir",
+    "objet_id": "C08-059",
+    "statut": "relation conceptuelle, conditionnelle si indiqué"
+  },
+  {
+    "id": "REL08-020",
+    "sujet_id": "C08-062",
+    "relation": "contribue_à",
+    "objet_id": "C08-055",
+    "statut": "relation conceptuelle, conditionnelle si indiqué"
+  },
+  {
+    "id": "REL08-021",
+    "sujet_id": "C08-066",
+    "relation": "peut_mobiliser",
+    "objet_id": "C08-064",
+    "statut": "relation conceptuelle, conditionnelle si indiqué"
+  },
+  {
+    "id": "REL08-022",
+    "sujet_id": "C08-067",
+    "relation": "évalue",
+    "objet_id": "C08-066",
+    "statut": "relation conceptuelle, conditionnelle si indiqué"
+  },
+  {
+    "id": "REL08-023",
+    "sujet_id": "C08-068",
+    "relation": "utilise",
+    "objet_id": "C08-067",
+    "statut": "relation conceptuelle, conditionnelle si indiqué"
+  }
+]

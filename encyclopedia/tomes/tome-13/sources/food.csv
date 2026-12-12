@@ -1,0 +1,10 @@
+﻿culture,surface_m2,rendement_kg_m2,fraction_comestible_apres_pertes,kcal_kg,proteines_g_kg,lipides_g_kg,kg_utiles,kcal,proteines_g,lipides_g
+Pommes de terre,300,2,0.8,770,20,1,480.0,369600.0,9600.0,480.0
+Seigle,300,0.25,0.8,3300,100,20,60.0,198000.0,6000.0,1200.0
+Épeautre (grain vêtu),300,0.25,0.6,3400,140,25,45.0,153000.0,6300.0,1125.0
+Avoine (grain vêtu),200,0.25,0.6,3700,130,65,30.0,111000.0,3900.0,1950.0
+Sarrasin,200,0.12,0.7,3400,120,30,16.799999999999997,57119.99999999999,2015.9999999999995,503.9999999999999
+Légumineuses sèches,300,0.15,0.85,3400,230,20,38.25,130050.0,8797.5,765.0
+Légumes divers,400,1.5,0.8,350,15,2,480.0,168000.0,7200.0,960.0
+Tournesol (huile extraite),300,0.15,0.3,9000,0,1000,13.5,121500.0,0.0,13500.0
+Rotation sans récolte,200,0,0,0,0,0,0,0,0,0

@@ -1,0 +1,380 @@
+[
+  {
+    "id": "D08-01",
+    "titre": "Mildiou des solanacées",
+    "agent_ou_cause": "Phytophthora infestans (oomycète)",
+    "cultures": "Tomate, pomme de terre",
+    "symptomes": "Taches irrégulières brunâtres, progression rapide, parfois duvet clair en bordure sous feuille",
+    "differentiel": "Alternariose, brûlure, autres pourritures",
+    "confirmation": "Examiner bordure active par temps humide ; diagnostic laboratoire si doute",
+    "prevention": "Plants sains, ventilation, limiter mouillage foliaire, gérer repousses et résidus infectés selon contexte",
+    "suivi": "Relever nouvelles lésions et humidité ; isoler les foyers sans disperser les spores",
+    "sources": [
+      "R08-02"
+    ],
+    "statut": "Orientation documentaire ; diagnostic et seuil local à confirmer"
+  },
+  {
+    "id": "D08-02",
+    "titre": "Oïdium des cucurbitacées",
+    "agent_ou_cause": "Podosphaera xanthii et autres Erysiphales",
+    "cultures": "Courgette, concombre, courge",
+    "symptomes": "Feutrage poudreux blanc sur limbe, puis sénescence",
+    "differentiel": "Résidus de pulvérisation, mildiou, sénescence",
+    "confirmation": "Loupe puis microscopie si nécessaire",
+    "prevention": "Cultivar moins sensible, aération, densité adaptée ; retrait raisonné de feuilles fortement atteintes",
+    "suivi": "Noter pourcentage de surface touchée sur feuilles de même âge",
+    "sources": [
+      "R08-03",
+      "R08-04"
+    ],
+    "statut": "Orientation documentaire ; diagnostic et seuil local à confirmer"
+  },
+  {
+    "id": "D08-03",
+    "titre": "Mildiou des cucurbitacées",
+    "agent_ou_cause": "Pseudoperonospora cubensis",
+    "cultures": "Concombre, courge",
+    "symptomes": "Taches anguleuses jaunes limitées par nervures ; sporulation sombre en face inférieure selon conditions",
+    "differentiel": "Bactériose angulaire, carence, oïdium",
+    "confirmation": "Observer dessous des feuilles ; laboratoire",
+    "prevention": "Ventilation, irrigation sans mouillage prolongé, surveillance météo",
+    "suivi": "Cartographier extension aux nouvelles feuilles",
+    "sources": [
+      "R08-03"
+    ],
+    "statut": "Orientation documentaire ; diagnostic et seuil local à confirmer"
+  },
+  {
+    "id": "D08-04",
+    "titre": "Pourriture grise",
+    "agent_ou_cause": "Botrytis cinerea",
+    "cultures": "Tomate et nombreuses cultures",
+    "symptomes": "Pourriture sur tissus lésés ou sénescents, sporulation grise",
+    "differentiel": "Sclérotiniose, pourriture bactérienne",
+    "confirmation": "Observer spores et tissus ; confirmation si nécessaire",
+    "prevention": "Réduire condensation, éviter blessures, retirer tissus malades en limitant dispersion",
+    "suivi": "Suivre humidité nocturne, blessures et nouveaux foyers",
+    "sources": [
+      "R08-52"
+    ],
+    "statut": "Orientation documentaire ; diagnostic et seuil local à confirmer"
+  },
+  {
+    "id": "D08-05",
+    "titre": "Sclérotiniose",
+    "agent_ou_cause": "Sclerotinia spp.",
+    "cultures": "Laitue, haricot et autres hôtes",
+    "symptomes": "Pourriture humide, mycélium blanc, sclérotes noirs possibles",
+    "differentiel": "Botrytis, pourritures bactériennes",
+    "confirmation": "Rechercher sclérotes et confirmer agent",
+    "prevention": "Rotation avec non-hôtes selon espèce ; aération ; éviter dissémination des sclérotes",
+    "suivi": "Cartographier foyers pluriannuels",
+    "sources": [
+      "R08-53"
+    ],
+    "statut": "Orientation documentaire ; diagnostic et seuil local à confirmer"
+  },
+  {
+    "id": "D08-06",
+    "titre": "Alternariose de la tomate",
+    "agent_ou_cause": "Alternaria spp.",
+    "cultures": "Tomate",
+    "symptomes": "Taches nécrotiques parfois concentriques, souvent feuilles âgées",
+    "differentiel": "Mildiou, septoriose, sénescence",
+    "confirmation": "Microscopie ou analyse si symptômes non typiques",
+    "prevention": "Plants sains, limiter éclaboussures, rotation et gestion de résidus",
+    "suivi": "Photographier évolution sur feuilles repérées",
+    "sources": [
+      "R08-54"
+    ],
+    "statut": "Orientation documentaire ; diagnostic et seuil local à confirmer"
+  },
+  {
+    "id": "D08-07",
+    "titre": "Fonte des semis",
+    "agent_ou_cause": "Complexe Pythium, Rhizoctonia, Fusarium et autres",
+    "cultures": "Pépinières",
+    "symptomes": "Non-levée, étranglement ou pourriture au collet, plantules couchées",
+    "differentiel": "Excès d'eau, salinité, stress thermique",
+    "confirmation": "Examiner racines et collet ; analyse du substrat et agents",
+    "prevention": "Substrat sain, arrosage adapté, hygiène des contenants, éviter semis trop denses",
+    "suivi": "Comparer pertes par lot et plateau",
+    "sources": [
+      "R08-01",
+      "R08-06"
+    ],
+    "statut": "Orientation documentaire ; diagnostic et seuil local à confirmer"
+  },
+  {
+    "id": "D08-08",
+    "titre": "Flétrissement vasculaire",
+    "agent_ou_cause": "Fusarium ou Verticillium, autres causes",
+    "cultures": "Tomate, aubergine",
+    "symptomes": "Flétrissement progressif parfois unilatéral ; brunissement vasculaire possible",
+    "differentiel": "Sécheresse, asphyxie, bactériose, nématodes",
+    "confirmation": "Coupe prudente et analyse ; pas d'identification par brunissement seul",
+    "prevention": "Cultivars ou porte-greffes adaptés, hygiène et gestion des hôtes",
+    "suivi": "Suivre mortalité par zone et historique de rotation",
+    "sources": [
+      "R08-01",
+      "R08-06"
+    ],
+    "statut": "Orientation documentaire ; diagnostic et seuil local à confirmer"
+  },
+  {
+    "id": "D08-09",
+    "titre": "Hernie du chou",
+    "agent_ou_cause": "Plasmodiophora brassicae (protiste)",
+    "cultures": "Brassicacées",
+    "symptomes": "Racines déformées en masses, flétrissement diurne",
+    "differentiel": "Galles de nématodes, défaut de drainage",
+    "confirmation": "Examiner racines ; laboratoire en cas de doute",
+    "prevention": "Limiter transfert de terre, rotation longue adaptée, drainage et pH raisonné selon analyse",
+    "suivi": "Suivre foyers sur plusieurs années ; ne pas supposer disparition rapide",
+    "sources": [
+      "R08-05",
+      "R08-58"
+    ],
+    "statut": "Orientation documentaire ; diagnostic et seuil local à confirmer"
+  },
+  {
+    "id": "D08-10",
+    "titre": "Bactériose foliaire",
+    "agent_ou_cause": "Pseudomonas, Xanthomonas et autres",
+    "cultures": "Tomate, autres légumes",
+    "symptomes": "Taches parfois huileuses, halo, nécrose ; symptômes non spécifiques",
+    "differentiel": "Champignons, phytotoxicité, carence",
+    "confirmation": "Isolation ou test moléculaire par laboratoire",
+    "prevention": "Semences et plants sains, éviter manipulation humide, désinfecter matériel selon protocole",
+    "suivi": "Tracer lots et extension ; confirmer avant choix d'action",
+    "sources": [
+      "R08-01",
+      "R08-06"
+    ],
+    "statut": "Orientation documentaire ; diagnostic et seuil local à confirmer"
+  },
+  {
+    "id": "D08-11",
+    "titre": "Chancre bactérien suspect",
+    "agent_ou_cause": "Clavibacter michiganensis et autres",
+    "cultures": "Tomate",
+    "symptomes": "Flétrissement, lésions vasculaires, parfois taches sur fruits",
+    "differentiel": "Fusariose, blessures, autres bactéries",
+    "confirmation": "Contacter service compétent ; test de laboratoire",
+    "prevention": "Isoler le lot, hygiène stricte ; éviter greffage et circulation de plants suspects",
+    "suivi": "Vérifier statut réglementaire selon matériel et organisme ; pas de transfert non conseillé",
+    "sources": [
+      "R08-06",
+      "R08-08",
+      "R08-09"
+    ],
+    "statut": "Orientation documentaire ; diagnostic et seuil local à confirmer"
+  },
+  {
+    "id": "D08-12",
+    "titre": "Virus TYLCV suspect",
+    "agent_ou_cause": "Tomato yellow leaf curl virus",
+    "cultures": "Tomate",
+    "symptomes": "Enroulement, jaunissement, nanisme, baisse de croissance",
+    "differentiel": "Carence, stress hydrique, herbicide, autres virus",
+    "confirmation": "Test viral et identification des aleurodes",
+    "prevention": "Plants sains, filet adapté, gérer vecteurs et plantes hôtes ; aucune guérison virale curative démontrée",
+    "suivi": "Tracer lots, observer jeunes feuilles et vecteurs ; vérifier statut",
+    "sources": [
+      "R08-07",
+      "R08-08",
+      "R08-09"
+    ],
+    "statut": "Orientation documentaire ; diagnostic et seuil local à confirmer"
+  },
+  {
+    "id": "D08-13",
+    "titre": "Mosaïques virales",
+    "agent_ou_cause": "Virus divers, dont CMV et potyvirus selon culture",
+    "cultures": "Cucurbitacées, solanacées",
+    "symptomes": "Mosaïque, déformation, croissance irrégulière",
+    "differentiel": "Nutrition, herbicide, viroses multiples",
+    "confirmation": "Analyse virologique ; symptôme insuffisant",
+    "prevention": "Plants sains ; réduire transmission mécanique ou vectorielle selon virus",
+    "suivi": "Tracer dates d'apparition, lots et distribution",
+    "sources": [
+      "R08-03",
+      "R08-06"
+    ],
+    "statut": "Orientation documentaire ; diagnostic et seuil local à confirmer"
+  },
+  {
+    "id": "D08-14",
+    "titre": "Galles racinaires",
+    "agent_ou_cause": "Meloidogyne spp.",
+    "cultures": "Tomate et cultures sensibles",
+    "symptomes": "Galles, racines altérées, faible vigueur par plages",
+    "differentiel": "Hernie, nodosités symbiotiques, autres stress",
+    "confirmation": "Examen des racines et analyse nématologique ; déterminer espèce",
+    "prevention": "Plants et substrats sains ; rotation déterminée par gamme d'hôtes réelle",
+    "suivi": "Mesurer incidence et rendement ; éviter transport de terre",
+    "sources": [
+      "R08-55"
+    ],
+    "statut": "Orientation documentaire ; diagnostic et seuil local à confirmer"
+  },
+  {
+    "id": "D08-15",
+    "titre": "Pucerons",
+    "agent_ou_cause": "Aphididae",
+    "cultures": "Nombreuses cultures",
+    "symptomes": "Colonies, exuvies, miellat, déformation ; momies éventuelles",
+    "differentiel": "Aleurodes, psylles, stress",
+    "confirmation": "Loupe, identification de l'espèce et auxiliaires",
+    "prevention": "Surveillance des jeunes pousses, exclusion adaptée, conserver auxiliaires et limiter excès d'azote",
+    "suivi": "Compter individus par feuille et colonies parasitées ; surveiller risque viral",
+    "sources": [
+      "R08-56"
+    ],
+    "statut": "Orientation documentaire ; diagnostic et seuil local à confirmer"
+  },
+  {
+    "id": "D08-16",
+    "titre": "Aleurodes",
+    "agent_ou_cause": "Trialeurodes vaporariorum, Bemisia tabaci",
+    "cultures": "Tomate, concombre sous abri",
+    "symptomes": "Petits adultes blancs et stades immatures sous feuilles, miellat",
+    "differentiel": "Pucerons, cochenilles",
+    "confirmation": "Loupe, détermination de l'espèce si nécessaire",
+    "prevention": "Filets compatibles ventilation, plants contrôlés, auxiliaires adaptés",
+    "suivi": "Pièges standardisés et examen dessous de feuilles ; vérifier risques réglementés",
+    "sources": [
+      "R08-06",
+      "R08-07",
+      "R08-24"
+    ],
+    "statut": "Orientation documentaire ; diagnostic et seuil local à confirmer"
+  },
+  {
+    "id": "D08-17",
+    "titre": "Thrips",
+    "agent_ou_cause": "Thysanoptera",
+    "cultures": "Légumes et fleurs",
+    "symptomes": "Stries argentées, points fécaux, déformations",
+    "differentiel": "Acariens, brûlure, virose",
+    "confirmation": "Battage et loupe ; analyse si suspicion virale",
+    "prevention": "Contrôler plants, surveiller fleurs et abris, auxiliaires adaptés",
+    "suivi": "Compter captures par piège-jour et individus par fleur",
+    "sources": [
+      "R08-06",
+      "R08-09"
+    ],
+    "statut": "Orientation documentaire ; diagnostic et seuil local à confirmer"
+  },
+  {
+    "id": "D08-18",
+    "titre": "Acariens tétranyques",
+    "agent_ou_cause": "Tetranychus spp.",
+    "cultures": "Cultures sous abri et plein champ",
+    "symptomes": "Piqûres chlorotiques, bronzage, toiles en forte infestation",
+    "differentiel": "Thrips, carence, dessiccation",
+    "confirmation": "Loupe sur face inférieure ; distinguer acariens prédateurs",
+    "prevention": "Éviter stress hydrique, surveiller zones chaudes, prédateurs adaptés si usage autorisé",
+    "suivi": "Compter feuilles occupées et prédateurs",
+    "sources": [
+      "R08-03",
+      "R08-06",
+      "R08-24"
+    ],
+    "statut": "Orientation documentaire ; diagnostic et seuil local à confirmer"
+  },
+  {
+    "id": "D08-19",
+    "titre": "Chenilles des choux",
+    "agent_ou_cause": "Pieris, Plutella et autres",
+    "cultures": "Brassicacées",
+    "symptomes": "Trous, défoliation, frass, larves",
+    "differentiel": "Limaces, altises, dégâts mécaniques",
+    "confirmation": "Identifier œufs, larves et dégâts",
+    "prevention": "Filets avant ponte avec fermeture correcte ; inspection et préservation auxiliaires",
+    "suivi": "Compter larves vivantes et dommages selon stade",
+    "sources": [
+      "R08-58"
+    ],
+    "statut": "Orientation documentaire ; diagnostic et seuil local à confirmer"
+  },
+  {
+    "id": "D08-20",
+    "titre": "Altises",
+    "agent_ou_cause": "Phyllotreta spp. notamment",
+    "cultures": "Brassicacées",
+    "symptomes": "Petits trous multiples, jeunes plants fortement touchés",
+    "differentiel": "Limaces, autres coléoptères",
+    "confirmation": "Observer coléoptères sauteurs",
+    "prevention": "Filets adaptés et protection des levées, implantation vigoureuse",
+    "suivi": "Suivre pourcentage de plantules endommagées",
+    "sources": [
+      "R08-58"
+    ],
+    "statut": "Orientation documentaire ; diagnostic et seuil local à confirmer"
+  },
+  {
+    "id": "D08-21",
+    "titre": "Limaces et escargots",
+    "agent_ou_cause": "Gastéropodes",
+    "cultures": "Semis, laitues, jeunes plants",
+    "symptomes": "Morsures irrégulières, traces de mucus parfois",
+    "differentiel": "Chenilles, oiseaux, autres défoliateurs",
+    "confirmation": "Inspection nocturne et abris de suivi",
+    "prevention": "Gestion des abris à proximité des levées, arrosage adapté, protection physique",
+    "suivi": "Compter captures par abri et nuit sans assimiler à densité totale",
+    "sources": [
+      "R08-03",
+      "R08-58"
+    ],
+    "statut": "Orientation documentaire ; diagnostic et seuil local à confirmer"
+  },
+  {
+    "id": "D08-22",
+    "titre": "Nécrose apicale",
+    "agent_ou_cause": "Désordre physiologique lié à distribution locale du calcium",
+    "cultures": "Tomate, poivron",
+    "symptomes": "Lésion sèche et déprimée à extrémité florale",
+    "differentiel": "Pourritures infectieuses secondaires, brûlure",
+    "confirmation": "Vérifier irrigation, salinité et croissance ; analyse nutritionnelle",
+    "prevention": "Régulariser eau, préserver racines, corriger salinité ; ne pas chauler sans analyse",
+    "suivi": "Suivre nouveaux fruits ; les tissus nécrosés ne se réparent pas",
+    "sources": [
+      "R08-57"
+    ],
+    "statut": "Orientation documentaire ; diagnostic et seuil local à confirmer"
+  },
+  {
+    "id": "D08-23",
+    "titre": "Chlorose ferrique suspecte",
+    "agent_ou_cause": "Disponibilité du fer ou dysfonction racinaire",
+    "cultures": "Cultures sensibles",
+    "symptomes": "Jeunes feuilles chlorotiques entre nervures",
+    "differentiel": "Carence Mn, virus, asphyxie, autres stress",
+    "confirmation": "Analyse sol et tissu selon contexte ; pH, drainage, racines",
+    "prevention": "Corriger cause de faible disponibilité, drainage et choix de porte-greffe ; pas de dose universelle",
+    "suivi": "Comparer nouvelles feuilles après correction",
+    "sources": [
+      "R08-01",
+      "R08-06"
+    ],
+    "statut": "Orientation documentaire ; diagnostic et seuil local à confirmer"
+  },
+  {
+    "id": "D08-24",
+    "titre": "Brûlure ou phytotoxicité",
+    "agent_ou_cause": "Chaleur, lumière, produit, sel ou mélange",
+    "cultures": "Toutes cultures",
+    "symptomes": "Nécrose exposée, distribution liée aux passages ou événements météo",
+    "differentiel": "Maladies foliaires, déficit hydrique",
+    "confirmation": "Reconstituer chronologie des traitements et microclimat ; comparer zone témoin",
+    "prevention": "Arrêter exposition suspecte, corriger conditions, respecter conditions d'emploi",
+    "suivi": "Documenter lots, météo et évolution sur nouvelles feuilles",
+    "sources": [
+      "R08-01",
+      "R08-23"
+    ],
+    "statut": "Orientation documentaire ; diagnostic et seuil local à confirmer"
+  }
+]

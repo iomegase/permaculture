@@ -1,0 +1,3 @@
+## Fiche 7.B — Suivi de compostage
+
+Identifier les matériaux et calculer un C/N initial sur matière sèche. Peser l'eau et les ajouts. Définir un plan de mesure à plusieurs positions et profondeurs ; enregistrer température, humidité et observations aux mêmes emplacements. Lorsque les conditions de procédé requièrent un retournement ou une aération, noter date et action. Isoler les eaux souillées. Après maturation, évaluer stabilité, maturité, conformité chimique et sanitaire en fonction de l'usage. Ne jamais déclarer une hygiénisation sur la seule foi d'un thermomètre central. En cas d'incertitude, suspendre l'usage sur cultures alimentaires et demander un avis spécialisé.

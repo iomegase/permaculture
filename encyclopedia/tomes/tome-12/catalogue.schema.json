@@ -1,0 +1,227 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Catalogue candidate v1",
+  "type": "object",
+  "required": [
+    "category",
+    "scientific_name",
+    "label",
+    "family",
+    "habit",
+    "habitat_candidate",
+    "phenology_candidate",
+    "propagation_candidate",
+    "uses_candidate",
+    "risk_notes",
+    "priority_measurements",
+    "id",
+    "kingdom",
+    "synthetic",
+    "review_status",
+    "accepted_name",
+    "external_ids",
+    "cultivar",
+    "rootstock",
+    "traits",
+    "source_leads",
+    "engine_eligible",
+    "regulatory_status",
+    "interaction_status",
+    "source_scope"
+  ],
+  "properties": {
+    "category": {
+      "type": "string",
+      "minLength": 1
+    },
+    "scientific_name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "label": {
+      "type": "string",
+      "minLength": 1
+    },
+    "family": {
+      "type": "string",
+      "minLength": 1
+    },
+    "habit": {
+      "type": "string",
+      "minLength": 1
+    },
+    "habitat_candidate": {
+      "type": "string",
+      "minLength": 1
+    },
+    "phenology_candidate": {
+      "type": "string",
+      "minLength": 1
+    },
+    "propagation_candidate": {
+      "type": "string",
+      "minLength": 1
+    },
+    "uses_candidate": {
+      "type": "string",
+      "minLength": 1
+    },
+    "risk_notes": {
+      "type": "string",
+      "minLength": 1
+    },
+    "priority_measurements": {
+      "type": "string",
+      "minLength": 1
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^P12-[0-9]{4}$"
+    },
+    "kingdom": {
+      "enum": [
+        "Plantae",
+        "Fungi"
+      ]
+    },
+    "synthetic": {
+      "const": false
+    },
+    "review_status": {
+      "const": "candidate_editorial"
+    },
+    "accepted_name": {
+      "type": [
+        "null",
+        "string"
+      ]
+    },
+    "external_ids": {
+      "type": "object"
+    },
+    "cultivar": {
+      "type": [
+        "null",
+        "string"
+      ]
+    },
+    "rootstock": {
+      "type": [
+        "null",
+        "string"
+      ]
+    },
+    "traits": {
+      "type": "object",
+      "required": [
+        "ph",
+        "light",
+        "water",
+        "height_m",
+        "spread_m",
+        "minimum_temperature_c",
+        "yield_kg_m2_cycle"
+      ],
+      "properties": {
+        "ph": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "light": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "water": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "height_m": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "spread_m": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "minimum_temperature_c": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "yield_kg_m2_cycle": {
+          "type": [
+            "number",
+            "null"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "source_leads": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "S12-01",
+          "S12-02",
+          "S12-03",
+          "S12-04",
+          "S12-05",
+          "S12-06",
+          "S12-07",
+          "S12-08",
+          "S12-09",
+          "S12-10",
+          "S12-11",
+          "S12-12",
+          "S12-13",
+          "S12-14",
+          "S12-15",
+          "S12-16",
+          "S12-17",
+          "S12-18",
+          "S12-19",
+          "S12-20",
+          "S12-21",
+          "S12-22",
+          "S12-23",
+          "S12-24",
+          "S12-25",
+          "S12-26",
+          "S12-27",
+          "S12-28",
+          "S12-29",
+          "S12-30"
+        ]
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "engine_eligible": {
+      "const": false
+    },
+    "regulatory_status": {
+      "type": [
+        "null",
+        "string"
+      ]
+    },
+    "interaction_status": {
+      "const": "not_assessed"
+    },
+    "source_scope": {
+      "const": "group_leads_not_field_verification"
+    }
+  },
+  "additionalProperties": false
+}

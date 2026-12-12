@@ -1,0 +1,43 @@
+plan_id,x_m,y_m,rayon_m,groupe
+AF-PLAN-A,5,9,2.25,fruitier à définir
+AF-PLAN-A,15,9,2.25,fruitier à définir
+AF-PLAN-A,25,9,2.25,fruitier à définir
+AF-PLAN-A,5,16,2.25,fruitier à définir
+AF-PLAN-A,15,16,2.25,fruitier à définir
+AF-PLAN-A,25,16,2.25,fruitier à définir
+AF-PLAN-B,10,32,6,châtaignier
+AF-PLAN-B,25,32,6,châtaignier
+AF-PLAN-B,40,32,6,châtaignier
+AF-PLAN-B,5,18,,noisetier
+AF-PLAN-B,13,18,,noisetier
+AF-PLAN-B,21,18,,noisetier
+AF-PLAN-B,29,18,,noisetier
+AF-PLAN-B,37,18,,noisetier
+AF-PLAN-B,45,18,,noisetier
+AF-PLAN-C,20,10,,arbre à définir
+AF-PLAN-C,20,20,,arbre à définir
+AF-PLAN-C,20,30,,arbre à définir
+AF-PLAN-C,20,40,,arbre à définir
+AF-PLAN-C,20,50,,arbre à définir
+AF-PLAN-C,20,60,,arbre à définir
+AF-PLAN-C,20,70,,arbre à définir
+AF-PLAN-C,20,80,,arbre à définir
+AF-PLAN-C,20,90,,arbre à définir
+AF-PLAN-C,50,10,,arbre à définir
+AF-PLAN-C,50,20,,arbre à définir
+AF-PLAN-C,50,30,,arbre à définir
+AF-PLAN-C,50,40,,arbre à définir
+AF-PLAN-C,50,50,,arbre à définir
+AF-PLAN-C,50,60,,arbre à définir
+AF-PLAN-C,50,70,,arbre à définir
+AF-PLAN-C,50,80,,arbre à définir
+AF-PLAN-C,50,90,,arbre à définir
+AF-PLAN-C,80,10,,arbre à définir
+AF-PLAN-C,80,20,,arbre à définir
+AF-PLAN-C,80,30,,arbre à définir
+AF-PLAN-C,80,40,,arbre à définir
+AF-PLAN-C,80,50,,arbre à définir
+AF-PLAN-C,80,60,,arbre à définir
+AF-PLAN-C,80,70,,arbre à définir
+AF-PLAN-C,80,80,,arbre à définir
+AF-PLAN-C,80,90,,arbre à définir

@@ -1,0 +1,80 @@
+[
+  {
+    "id": "FCT-03-001",
+    "fonction": "Fixation biologique",
+    "exemple": "Trifolium repens, Alnus spp.",
+    "indicateur_limite": "N fixé (kg/ha), symbiote et contexte ; ne garantit pas transfert"
+  },
+  {
+    "id": "FCT-03-002",
+    "fonction": "Accumulation de nutriments",
+    "exemple": "Symphytum spp. pour biomasse à analyser",
+    "indicateur_limite": "g/kg MS × kg MS ; ne crée ni P ni K"
+  },
+  {
+    "id": "FCT-03-003",
+    "fonction": "Couvre-sol",
+    "exemple": "Fragaria vesca, trèfle blanc selon milieu",
+    "indicateur_limite": "Couverture %, biomasse adventices ; compétition et propagation possibles"
+  },
+  {
+    "id": "FCT-03-004",
+    "fonction": "Pionnière",
+    "exemple": "Betula spp. sur milieux compatibles",
+    "indicateur_limite": "Installation, survie, succession ; pas universel ni permanent"
+  },
+  {
+    "id": "FCT-03-005",
+    "fonction": "Nourricière",
+    "exemple": "Malus domestica, Phaseolus vulgaris",
+    "indicateur_limite": "Rendement comestible, partie et préparation ; toxicités spécifiques"
+  },
+  {
+    "id": "FCT-03-006",
+    "fonction": "Mellifère",
+    "exemple": "Phacelia tanacetifolia, selon floraison",
+    "indicateur_limite": "Nectar/pollen, fréquentation ; climat et calendrier"
+  },
+  {
+    "id": "FCT-03-007",
+    "fonction": "Insectaire",
+    "exemple": "Fagopyrum esculentum comme ressource florale",
+    "indicateur_limite": "Visites d'auxiliaires, dégâts de cible ; peut attirer d'autres insectes"
+  },
+  {
+    "id": "FCT-03-008",
+    "fonction": "Bio-indicatrice",
+    "exemple": "Taxon associé à un gradient de milieu",
+    "indicateur_limite": "Indice calibré, abondance ; association non diagnostic causal"
+  },
+  {
+    "id": "FCT-03-009",
+    "fonction": "Dépolluante",
+    "exemple": "Taxons testés pour un contaminant précis",
+    "indicateur_limite": "Flux extrait, fraction biodisponible ; biomasse contaminée à gérer"
+  },
+  {
+    "id": "FCT-03-010",
+    "fonction": "Médicinale",
+    "exemple": "Calendula officinalis, exemple de catégorie d'usage",
+    "indicateur_limite": "Organe, indication, preuve et sécurité distinctes ; pas prescription"
+  },
+  {
+    "id": "FCT-03-011",
+    "fonction": "Répulsive",
+    "exemple": "Tagetes patula contre aleurode sous serre [V24]",
+    "indicateur_limite": "Réponse du ravageur et rendement ; dépend de l'espèce cible"
+  },
+  {
+    "id": "FCT-03-012",
+    "fonction": "Piège",
+    "exemple": "Taxon à déterminer selon ravageur [V23]",
+    "indicateur_limite": "Préférence, mouvement, dommages ; risque de réservoir"
+  },
+  {
+    "id": "FCT-03-013",
+    "fonction": "Support",
+    "exemple": "Tige ou arbre porteur d'une grimpante",
+    "indicateur_limite": "Charge, ombrage, récolte ; coût mécanique et compétition"
+  }
+]

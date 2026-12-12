@@ -1,0 +1,35 @@
+- **Bio-indication végétale (SOL-032)** — Inférence écologique fondée sur la distribution ou l'abondance de plantes indicatrices. (chapitre 2.10).
+- **Biodisponibilité (SOL-020)** — Fraction d'un élément susceptible d'être acquise par un organisme dans des conditions données. (chapitre 2.06).
+- **Bioturbation (SOL-030)** — Redistribution physique du sol par les organismes vivants. (chapitre 2.09).
+- **Capacité au champ (SOL-009)** — Teneur en eau après drainage d'une partie de l'eau gravitaire, selon une définition opérationnelle. (chapitre 2.03).
+- **Capacité d'échange cationique (SOL-012)** — Quantité de charges positives échangeables qu'un sol peut retenir selon une méthode donnée. (chapitre 2.04).
+- **Carence minérale (SOL-021)** — Insuffisance d'un élément essentiel limitant une fonction ou la croissance. (chapitre 2.06).
+- **Compaction (SOL-008)** — Réduction du volume poreux sous l'effet de contraintes mécaniques. (chapitre 2.02).
+- **Conductivité électrique (SOL-015)** — Aptitude d'une solution à conduire le courant électrique, liée aux ions dissous. (chapitre 2.04).
+- **Culture de couverture (SOL-035)** — Culture implantée principalement pour protéger ou améliorer des fonctions du système entre ou avec les cultures de production. (chapitre 2.11).
+- **Dénitrification (SOL-024)** — Réduction respiratoire d'oxydes d'azote vers des produits gazeux. (chapitre 2.07).
+- **Exsudation racinaire (SOL-027)** — Libération de composés par les racines vivantes dans leur environnement. (chapitre 2.08).
+- **Fixation biologique de l'azote (SOL-022)** — Réduction du diazote atmosphérique en ammoniac par des microorganismes diazotrophes. (chapitre 2.07).
+- **Horizon pédologique (SOL-003)** — Couche identifiée à partir de propriétés morphologiques et analytiques distinctes. (chapitre 2.01).
+- **Lessivage de solutés (SOL-034)** — Transport de substances dissoutes sous la zone étudiée par l'eau drainante. (chapitre 2.11).
+- **Masse volumique apparente sèche (SOL-006)** — Masse sèche de sol rapportée au volume total occupé. (chapitre 2.02).
+- **Matière organique du sol (SOL-016)** — Ensemble des constituants organiques du sol, dont les fractions particulaires et associées aux minéraux. (chapitre 2.05).
+- **Microbiome du sol (SOL-025)** — Communauté microbienne et, selon la définition, ses génomes et son environnement fonctionnel. (chapitre 2.08).
+- **Minéralisation (SOL-017)** — Transformation de constituants organiques en formes minérales par des processus biologiques ou chimiques. (chapitre 2.05).
+- **Mycorhize (SOL-028)** — Association symbiotique entre un champignon et les organes souterrains d'une plante. (chapitre 2.08).
+- **Nitrification (SOL-023)** — Oxydation biologique de l'ammoniac ou ammonium vers le nitrite et le nitrate. (chapitre 2.07).
+- **pH (SOL-013)** — Opposé du logarithme décimal de l'activité des ions hydrogène. (chapitre 2.04).
+- **Point de flétrissement permanent (SOL-010)** — Teneur en eau associée conventionnellement à un potentiel matriciel voisin de −1 500 kPa. (chapitre 2.03).
+- **Porosité (SOL-007)** — Fraction du volume total occupée par les vides. (chapitre 2.02).
+- **Pouvoir tampon (SOL-014)** — Résistance du milieu à une variation de pH après apport acide ou basique. (chapitre 2.04).
+- **Pédogenèse (SOL-002)** — Ensemble des processus formant et différenciant un sol au cours du temps. (chapitre 2.01).
+- **Rapport C/N (SOL-018)** — Rapport massique du carbone à l'azote d'un matériau. (chapitre 2.05).
+- **Rhizosphère (SOL-026)** — Volume de sol influencé par la présence et les activités d'une racine. (chapitre 2.08).
+- **Réseau trophique du sol (SOL-029)** — Ensemble des relations alimentaires entre organismes du sol et leurs ressources. (chapitre 2.09).
+- **Réserve utile (SOL-011)** — Quantité d'eau comprise entre les teneurs en eau retenues aux bornes de disponibilité, sur une profondeur donnée. (chapitre 2.03).
+- **Sol (SOL-001)** — Milieu poreux organisé, constitué de phases minérale, organique, liquide et gazeuse, habité par des organismes. (chapitre 2.01).
+- **Stock de carbone organique (SOL-019)** — Masse de carbone organique par unité de surface et profondeur définies. (chapitre 2.05).
+- **Structure (SOL-005)** — Organisation spatiale des particules, agrégats et pores. (chapitre 2.02).
+- **Texture (SOL-004)** — Distribution massique des tailles de particules minérales de la terre fine. (chapitre 2.02).
+- **Échantillon composite (SOL-031)** — Mélange de prélèvements élémentaires représentant une zone et une profondeur définies. (chapitre 2.10).
+- **Érosion hydrique (SOL-033)** — Détachement et transport de particules du sol par les précipitations et écoulements. (chapitre 2.11).

@@ -1,0 +1,30 @@
+S12-01|Royal Botanic Gardens, Kew|Plants of the World Online : présentation du référentiel|https://powo.science.kew.org/about|Taxonomie des plantes vasculaires, cadre WCVP; aucune résolution individuelle exécutée
+S12-02|World Flora Online|Download data|https://www.worldfloraonline.org/downloadData|Téléchargement de référentiel taxonomique
+S12-03|GBIF|Species Matching|https://www.gbif.org/tool/35eY57p7P4ifcF5RF6SKRZ/species-matching|Réconciliation des noms, pas validation agronomique
+S12-04|TDWG|Darwin Core List of Terms|https://dwc.tdwg.org/list/|Interopérabilité taxons, événements et observations
+S12-05|Kattge et al. (2020)|TRY plant trait database – enhanced coverage and open access|https://doi.org/10.1111/gcb.14904|Article de référence sur les mesures de traits, notice consultée
+S12-06|Tichý et al. (2023)|Ellenberg-type indicator values for European vascular plant species|https://doi.org/10.1111/jvs.13168|Indicateurs harmonisés, 8 908 espèces; ne sont pas des tolérances absolues
+S12-07|FloraVeg.EU|Download|https://www.floraveg.eu/download/|Accès aux données écologiques européennes
+S12-08|NC State Extension|Extension Gardener Plant Toolbox|https://plants.ces.ncsu.edu/|Point d'accès horticole, contexte nord-américain; notices individuelles non extraites
+S12-09|RHS|Fruit trees: choosing the best|https://www.rhs.org.uk/fruit/fruit-trees/choosing-the-best|Principes de pollinisation et choix des fruitiers
+S12-10|RHS|Rootstocks for fruit|https://www.rhs.org.uk/fruit/fruit-trees/rootstocks|Repères de tailles par porte-greffe
+S12-11|University of Minnesota Extension|Gardening in Minnesota|https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota|Guides cultures et petits fruits, climat continental nord-américain
+S12-12|RHS|Grow your own fruit, vegetables & herbs|https://www.rhs.org.uk/advice/grow-your-own|Portail de guides horticoles
+S12-13|GEVES|Catalogue officiel des espèces et variétés de plantes cultivées en France|https://www.geves.fr/catalogue/|Identité variétale et information réglementaire, vérifier inscription réelle
+S12-14|SARE (2007)|Managing Cover Crops Profitably: Legume Cover Crops|https://www.sare.org/publications/managing-cover-crops-profitably/legume-cover-crops/|Gestion et fonctions des légumineuses; contexte américain
+S12-15|SARE (2007)|Managing Cover Crops Profitably: Nonlegume Cover Crops|https://www.sare.org/publications/managing-cover-crops-profitably/nonlegume-cover-crops/|Céréales et couverts non légumineux
+S12-16|RHS|Plants for Pollinators|https://www.rhs.org.uk/science/research/plants-for-pollinators/|Ressources florales et choix horticoles, pas preuve de bénéfice par paire
+S12-17|RHS|Choosing Pond Plants|https://www.rhs.org.uk/ponds/pond-plants|Strates aquatiques et choix de plantes
+S12-18|RHS|Aquatic Weeds|https://www.rhs.org.uk/weeds/aquatic-weeds|Vigueur et risques de propagation en bassin
+S12-19|Commission européenne|Invasive alien species|https://environment.ec.europa.eu/topics/nature-and-biodiversity/invasive-alien-species_en|Cadre réglementaire UE, listes évolutives
+S12-20|ANSES|Compléments alimentaires à base de plantes : meilleure information|https://www.anses.fr/fr/actualite/complements-alimentaires-base-plantes-meilleure-information-consommateurs|Précautions et interactions médicinales
+S12-21|EMA|European Union monographs and list entries|https://www.ema.europa.eu/en/human-regulatory-overview/herbal-medicinal-products/european-union-monographs-list-entries|Monographies par substance et préparation
+S12-22|ANSES|Gare aux confusions entre colchique et ail des ours|https://www.anses.fr/fr/article/gare-aux-confusions-entre-colchique-ail-ours|Risque de confusion potentiellement mortelle
+S12-23|ANSES|Attention aux courges amères|https://www.anses.fr/fr/actualite/attention-aux-courges-ameres|Risque cucurbitacines
+S12-24|ANSES|Marrons et châtaignes : éviter les confusions|https://www.anses.fr/fr/actualite/marrons-chataignes-comment-eviter-confusions|Confusion châtaigne et marron d'Inde
+S12-25|Cornell Small Farms|Methods of Commercial Mushroom Cultivation|https://smallfarms.cornell.edu/resources/methods-of-commercial-mushroom-cultivation-in-the-northeastern-united-states/|Méthodes de culture fongique, conditions à adapter
+S12-26|Cornell Small Farms|Mycology 101|https://smallfarms.cornell.edu/resources/specialty-mushroom-cultivation/mycology-101-2/|Saprotrophie et mycorhizes, distinction des modes trophiques
+S12-27|ANSES|Cueillette des champignons : attention aux intoxications|https://www.anses.fr/fr/content/cueillette-des-champignons-attention-aux-intoxications|Risques alimentaires et identification
+S12-28|EMA|Hyperici herba|https://www.ema.europa.eu/en/medicines/herbal/hyperici-herba-0|Accès aux monographies et précautions sur le millepertuis
+S12-29|TRY|Plant Trait Database|https://www.try-db.org/|Portail de données et conditions de réutilisation
+S12-30|ANSES|Confusion entre plantes toxiques et plantes comestibles|https://www.anses.fr/fr/article/confusion-entre-plantes-toxiques-plantes-comestibles|Toxicovigilance et précautions de cueillette

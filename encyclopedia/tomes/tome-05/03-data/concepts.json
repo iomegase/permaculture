@@ -1,0 +1,693 @@
+[
+  {
+    "id": "AF-05-001",
+    "libelle": "Agroforesterie",
+    "chapitres": "5.01",
+    "definition": "Association intentionnelle de ligneux et d’une production agricole sur une unité de gestion.",
+    "sources": [
+      "R05-01",
+      "R05-02"
+    ],
+    "statut": "documenté dans ce volume"
+  },
+  {
+    "id": "AF-05-002",
+    "libelle": "Sylvoarable",
+    "chapitres": "5.01, 5.09",
+    "definition": "Système associant arbres et cultures.",
+    "sources": [
+      "R05-01",
+      "R05-24",
+      "R05-25"
+    ],
+    "statut": "documenté dans ce volume"
+  },
+  {
+    "id": "AF-05-003",
+    "libelle": "Sylvopastoralisme",
+    "chapitres": "5.01",
+    "definition": "Système associant arbres, ressources fourragères et animaux.",
+    "sources": [
+      "R05-01"
+    ],
+    "statut": "documenté dans ce volume"
+  },
+  {
+    "id": "AF-05-004",
+    "libelle": "Jardin-forêt",
+    "chapitres": "5.01, 5.12",
+    "definition": "Polyculture arborée pluristratifiée à vocation alimentaire et souvent multifonctionnelle.",
+    "sources": [
+      "R05-03",
+      "R05-04",
+      "R05-05"
+    ],
+    "statut": "documenté dans ce volume"
+  },
+  {
+    "id": "AF-05-005",
+    "libelle": "Culture sous couvert",
+    "chapitres": "5.01, 5.11",
+    "definition": "Production adaptée à un couvert boisé existant ou géré.",
+    "sources": [
+      "R05-01",
+      "R05-27",
+      "R05-28"
+    ],
+    "statut": "documenté dans ce volume"
+  },
+  {
+    "id": "AF-05-006",
+    "libelle": "Complémentarité des ressources",
+    "chapitres": "5.01, 5.05",
+    "definition": "Exploitation de ressources qui ne seraient pas captées par la composante seule.",
+    "sources": [
+      "R05-02",
+      "R05-09"
+    ],
+    "statut": "documenté dans ce volume"
+  },
+  {
+    "id": "AF-05-007",
+    "libelle": "Productivité primaire brute",
+    "chapitres": "5.02",
+    "definition": "Flux total de carbone assimilé par photosynthèse.",
+    "sources": [],
+    "statut": "documenté dans ce volume"
+  },
+  {
+    "id": "AF-05-008",
+    "libelle": "Productivité primaire nette",
+    "chapitres": "5.02",
+    "definition": "Assimilation brute moins respiration autotrophe.",
+    "sources": [],
+    "statut": "documenté dans ce volume"
+  },
+  {
+    "id": "AF-05-009",
+    "libelle": "Respiration hétérotrophe",
+    "chapitres": "5.02",
+    "definition": "Flux respiratoire des organismes hétérotrophes.",
+    "sources": [],
+    "statut": "documenté dans ce volume"
+  },
+  {
+    "id": "AF-05-010",
+    "libelle": "Succession écologique",
+    "chapitres": "5.02, 5.13",
+    "definition": "Transformation temporelle d’une communauté après établissement ou perturbation.",
+    "sources": [
+      "R05-06",
+      "R05-07"
+    ],
+    "statut": "documenté dans ce volume"
+  },
+  {
+    "id": "AF-05-011",
+    "libelle": "Facilitation",
+    "chapitres": "5.02",
+    "definition": "Effet favorable d’un organisme sur les conditions de développement d’un autre.",
+    "sources": [
+      "R05-06",
+      "R05-07"
+    ],
+    "statut": "documenté dans ce volume"
+  },
+  {
+    "id": "AF-05-012",
+    "libelle": "Tolérance",
+    "chapitres": "5.02",
+    "definition": "Capacité d’une espèce à persister ou croître sous certaines contraintes.",
+    "sources": [
+      "R05-06",
+      "R05-07"
+    ],
+    "statut": "documenté dans ce volume"
+  },
+  {
+    "id": "AF-05-013",
+    "libelle": "Inhibition",
+    "chapitres": "5.02",
+    "definition": "Effet réduisant l’installation ou la croissance d’autres organismes.",
+    "sources": [
+      "R05-06",
+      "R05-07"
+    ],
+    "statut": "documenté dans ce volume"
+  },
+  {
+    "id": "AF-05-014",
+    "libelle": "Trouée",
+    "chapitres": "5.02, 5.10",
+    "definition": "Ouverture locale du couvert forestier.",
+    "sources": [
+      "R05-06",
+      "R05-07"
+    ],
+    "statut": "documenté dans ce volume"
+  },
+  {
+    "id": "AF-05-015",
+    "libelle": "Stratification verticale",
+    "chapitres": "5.03",
+    "definition": "Distribution des composantes végétales selon la hauteur et le port.",
+    "sources": [
+      "R05-03",
+      "R05-04"
+    ],
+    "statut": "documenté dans ce volume"
+  },
+  {
+    "id": "AF-05-016",
+    "libelle": "Canopée",
+    "chapitres": "5.03",
+    "definition": "Couche supérieure des houppiers.",
+    "sources": [
+      "R05-03",
+      "R05-04"
+    ],
+    "statut": "documenté dans ce volume"
+  },
+  {
+    "id": "AF-05-017",
+    "libelle": "Sous-canopée",
+    "chapitres": "5.03",
+    "definition": "Couvert ligneux de hauteur inférieure à la canopée dominante.",
+    "sources": [
+      "R05-03",
+      "R05-04"
+    ],
+    "statut": "documenté dans ce volume"
+  },
+  {
+    "id": "AF-05-018",
+    "libelle": "Arbustes",
+    "chapitres": "5.03, 5.08",
+    "definition": "Ligneux de port généralement bas et ramifié.",
+    "sources": [
+      "R05-19",
+      "R05-21"
+    ],
+    "statut": "documenté dans ce volume"
+  },
+  {
+    "id": "AF-05-019",
+    "libelle": "Herbacées",
+    "chapitres": "5.03, 5.08",
+    "definition": "Végétaux dont les tiges aériennes ne sont généralement pas ligneuses.",
+    "sources": [],
+    "statut": "documenté dans ce volume"
+  },
+  {
+    "id": "AF-05-020",
+    "libelle": "Couvre-sol",
+    "chapitres": "5.03, 5.08",
+    "definition": "Végétation recouvrant la surface du sol, avec fonction et concurrence possibles.",
+    "sources": [],
+    "statut": "documenté dans ce volume"
+  },
+  {
+    "id": "AF-05-021",
+    "libelle": "Organes souterrains",
+    "chapitres": "5.03, 5.08",
+    "definition": "Racines, rhizomes, tubercules ou bulbes occupant le sol.",
+    "sources": [],
+    "statut": "documenté dans ce volume"
+  },
+  {
+    "id": "AF-05-022",
+    "libelle": "Grimpantes",
+    "chapitres": "5.03, 5.08",
+    "definition": "Plantes exploitant un support pour leur croissance verticale.",
+    "sources": [
+      "R05-20"
+    ],
+    "statut": "documenté dans ce volume"
+  },
+  {
+    "id": "AF-05-023",
+    "libelle": "Rhizosphère",
+    "chapitres": "5.03, 5.05",
+    "definition": "Zone de sol influencée par les racines.",
+    "sources": [
+      "R05-09"
+    ],
+    "statut": "documenté dans ce volume"
+  },
+  {
+    "id": "AF-05-024",
+    "libelle": "Houppier",
+    "chapitres": "5.03, 5.07",
+    "definition": "Ensemble des branches et du feuillage d’un arbre.",
+    "sources": [
+      "R05-14"
+    ],
+    "statut": "documenté dans ce volume"
+  },
+  {
+    "id": "AF-05-025",
+    "libelle": "Projection de couronne",
+    "chapitres": "5.03, 5.07",
+    "definition": "Surface de la projection horizontale du houppier.",
+    "sources": [],
+    "statut": "documenté dans ce volume"
+  },
+  {
+    "id": "AF-05-026",
+    "libelle": "LAI",
+    "chapitres": "5.03, 5.04",
+    "definition": "Indice de surface foliaire, m² de feuilles par m² de sol selon convention.",
+    "sources": [
+      "R05-08"
+    ],
+    "statut": "documenté dans ce volume"
+  },
+  {
+    "id": "AF-05-027",
+    "libelle": "PAR",
+    "chapitres": "5.04",
+    "definition": "Rayonnement photosynthétiquement actif, conventionnellement 400–700 nm.",
+    "sources": [
+      "R05-08"
+    ],
+    "statut": "documenté dans ce volume"
+  },
+  {
+    "id": "AF-05-028",
+    "libelle": "PPFD",
+    "chapitres": "5.04",
+    "definition": "Flux de photons PAR par surface et temps.",
+    "sources": [
+      "R05-08"
+    ],
+    "statut": "documenté dans ce volume"
+  },
+  {
+    "id": "AF-05-029",
+    "libelle": "DLI",
+    "chapitres": "5.04",
+    "definition": "Intégrale journalière du PPFD, mol m⁻² j⁻¹.",
+    "sources": [],
+    "statut": "documenté dans ce volume"
+  },
+  {
+    "id": "AF-05-030",
+    "libelle": "Coefficient d’extinction",
+    "chapitres": "5.04",
+    "definition": "Paramètre de l’atténuation de la lumière par un couvert.",
+    "sources": [
+      "R05-08"
+    ],
+    "statut": "documenté dans ce volume"
+  },
+  {
+    "id": "AF-05-031",
+    "libelle": "Ombre portée",
+    "chapitres": "5.04",
+    "definition": "Zone géométrique masquée au rayonnement direct par un obstacle.",
+    "sources": [],
+    "statut": "documenté dans ce volume"
+  },
+  {
+    "id": "AF-05-032",
+    "libelle": "Point de compensation lumineuse",
+    "chapitres": "5.04",
+    "definition": "Éclairement auquel assimilation nette et respiration s’équilibrent.",
+    "sources": [
+      "R05-08"
+    ],
+    "statut": "documenté dans ce volume"
+  },
+  {
+    "id": "AF-05-033",
+    "libelle": "Interception",
+    "chapitres": "5.05",
+    "definition": "Part de la pluie retenue temporairement par la végétation.",
+    "sources": [],
+    "statut": "documenté dans ce volume"
+  },
+  {
+    "id": "AF-05-034",
+    "libelle": "Compétition racinaire",
+    "chapitres": "5.05",
+    "definition": "Partage de ressources limitantes par des systèmes racinaires.",
+    "sources": [
+      "R05-02",
+      "R05-09",
+      "R05-10"
+    ],
+    "statut": "documenté dans ce volume"
+  },
+  {
+    "id": "AF-05-035",
+    "libelle": "Redistribution hydraulique",
+    "chapitres": "5.05",
+    "definition": "Transfert passif d’eau entre horizons via des racines.",
+    "sources": [
+      "R05-02",
+      "R05-09"
+    ],
+    "statut": "documenté dans ce volume"
+  },
+  {
+    "id": "AF-05-036",
+    "libelle": "Plasticité racinaire",
+    "chapitres": "5.05",
+    "definition": "Modification de la distribution ou du fonctionnement des racines en réponse à l’environnement.",
+    "sources": [
+      "R05-09"
+    ],
+    "statut": "documenté dans ce volume"
+  },
+  {
+    "id": "AF-05-037",
+    "libelle": "Biomasse sèche",
+    "chapitres": "5.06",
+    "definition": "Masse de matière après retrait de l’eau selon méthode définie.",
+    "sources": [
+      "R05-11"
+    ],
+    "statut": "documenté dans ce volume"
+  },
+  {
+    "id": "AF-05-038",
+    "libelle": "Allométrie",
+    "chapitres": "5.06",
+    "definition": "Relation entre dimensions mesurées et autre grandeur biologique.",
+    "sources": [
+      "R05-11"
+    ],
+    "statut": "documenté dans ce volume"
+  },
+  {
+    "id": "AF-05-039",
+    "libelle": "DHP",
+    "chapitres": "5.06",
+    "definition": "Diamètre du tronc à hauteur conventionnelle de 1,30 m.",
+    "sources": [
+      "R05-11"
+    ],
+    "statut": "documenté dans ce volume"
+  },
+  {
+    "id": "AF-05-040",
+    "libelle": "Surface terrière",
+    "chapitres": "5.06",
+    "definition": "Aire de section du tronc, souvent rapportée à la surface du peuplement.",
+    "sources": [
+      "R05-11"
+    ],
+    "statut": "documenté dans ce volume"
+  },
+  {
+    "id": "AF-05-041",
+    "libelle": "Stock de carbone organique",
+    "chapitres": "5.06",
+    "definition": "Masse de carbone organique dans un compartiment et volume définis.",
+    "sources": [
+      "R05-12",
+      "R05-13"
+    ],
+    "statut": "documenté dans ce volume"
+  },
+  {
+    "id": "AF-05-042",
+    "libelle": "Litière",
+    "chapitres": "5.02, 5.06",
+    "definition": "Résidus végétaux et autres débris organiques à la surface du sol.",
+    "sources": [
+      "R05-12",
+      "R05-13"
+    ],
+    "statut": "documenté dans ce volume"
+  },
+  {
+    "id": "AF-05-043",
+    "libelle": "Densité théorique",
+    "chapitres": "5.07",
+    "definition": "Nombre de points par hectare dans un maillage régulier sans bordure.",
+    "sources": [],
+    "statut": "documenté dans ce volume"
+  },
+  {
+    "id": "AF-05-044",
+    "libelle": "Densité réelle",
+    "chapitres": "5.07, 5.12",
+    "definition": "Nombre de points effectivement plantés par surface brute.",
+    "sources": [],
+    "statut": "documenté dans ce volume"
+  },
+  {
+    "id": "AF-05-045",
+    "libelle": "Emprise",
+    "chapitres": "5.07, 5.12",
+    "definition": "Surface occupée par une structure ou fonction.",
+    "sources": [],
+    "statut": "documenté dans ce volume"
+  },
+  {
+    "id": "AF-05-046",
+    "libelle": "Porte-greffe",
+    "chapitres": "5.08",
+    "definition": "Partie d’un plant greffé portant le système racinaire.",
+    "sources": [
+      "R05-14"
+    ],
+    "statut": "documenté dans ce volume"
+  },
+  {
+    "id": "AF-05-047",
+    "libelle": "Cultivar",
+    "chapitres": "5.08",
+    "definition": "Variété cultivée identifiée par ses caractères et mode de multiplication.",
+    "sources": [
+      "R05-14",
+      "R05-15"
+    ],
+    "statut": "documenté dans ce volume"
+  },
+  {
+    "id": "AF-05-048",
+    "libelle": "Pollinisateur compatible",
+    "chapitres": "5.08",
+    "definition": "Cultivar ou individu fournissant un pollen compatible au moment requis.",
+    "sources": [
+      "R05-14",
+      "R05-15"
+    ],
+    "statut": "documenté dans ce volume"
+  },
+  {
+    "id": "AF-05-049",
+    "libelle": "Collet",
+    "chapitres": "5.08",
+    "definition": "Zone de transition entre racines et partie aérienne à la base du tronc.",
+    "sources": [
+      "R05-16"
+    ],
+    "statut": "documenté dans ce volume"
+  },
+  {
+    "id": "AF-05-050",
+    "libelle": "Paillage",
+    "chapitres": "5.06, 5.08",
+    "definition": "Couverture de surface par un matériau, distincte du couvert vivant.",
+    "sources": [
+      "R05-17"
+    ],
+    "statut": "documenté dans ce volume"
+  },
+  {
+    "id": "AF-05-051",
+    "libelle": "Haie multifonctionnelle",
+    "chapitres": "5.09",
+    "definition": "Élément linéaire ligneux assurant plusieurs fonctions selon la gestion.",
+    "sources": [
+      "R05-22",
+      "R05-35"
+    ],
+    "statut": "documenté dans ce volume"
+  },
+  {
+    "id": "AF-05-052",
+    "libelle": "Porosité optique",
+    "chapitres": "5.09",
+    "definition": "Fraction de vide observée dans la projection frontale d’un brise-vent.",
+    "sources": [
+      "R05-23"
+    ],
+    "statut": "documenté dans ce volume"
+  },
+  {
+    "id": "AF-05-053",
+    "libelle": "Culture en allées",
+    "chapitres": "5.09, 5.12",
+    "definition": "Production agricole située entre bandes de ligneux.",
+    "sources": [
+      "R05-24",
+      "R05-25",
+      "R05-26"
+    ],
+    "statut": "documenté dans ce volume"
+  },
+  {
+    "id": "AF-05-054",
+    "libelle": "Éclaircie",
+    "chapitres": "5.10",
+    "definition": "Réduction sélective de densité d’un peuplement.",
+    "sources": [],
+    "statut": "documenté dans ce volume"
+  },
+  {
+    "id": "AF-05-055",
+    "libelle": "Taille de formation",
+    "chapitres": "5.10",
+    "definition": "Intervention guidant l’architecture des jeunes arbres.",
+    "sources": [
+      "R05-14"
+    ],
+    "statut": "documenté dans ce volume"
+  },
+  {
+    "id": "AF-05-056",
+    "libelle": "Bois mort",
+    "chapitres": "5.10, 5.15",
+    "definition": "Compartiment ligneux non vivant, notamment habitat et substrat de décomposition.",
+    "sources": [],
+    "statut": "documenté dans ce volume"
+  },
+  {
+    "id": "AF-05-057",
+    "libelle": "Saprotrophie",
+    "chapitres": "5.11",
+    "definition": "Nutrition à partir de matière organique morte.",
+    "sources": [
+      "R05-27",
+      "R05-28"
+    ],
+    "statut": "documenté dans ce volume"
+  },
+  {
+    "id": "AF-05-058",
+    "libelle": "Mycélium",
+    "chapitres": "5.11",
+    "definition": "Réseau d’hyphes constituant le corps végétatif de nombreux champignons.",
+    "sources": [
+      "R05-27",
+      "R05-28"
+    ],
+    "statut": "documenté dans ce volume"
+  },
+  {
+    "id": "AF-05-059",
+    "libelle": "Inoculum",
+    "chapitres": "5.11",
+    "definition": "Matériel biologique introduit pour initier une culture ou association.",
+    "sources": [
+      "R05-27",
+      "R05-28"
+    ],
+    "statut": "documenté dans ce volume"
+  },
+  {
+    "id": "AF-05-060",
+    "libelle": "Shiitake",
+    "chapitres": "5.11",
+    "definition": "Lentinula edodes, champignon saprotrophe cultivable sur substrat approprié.",
+    "sources": [
+      "R05-27",
+      "R05-28"
+    ],
+    "statut": "documenté dans ce volume"
+  },
+  {
+    "id": "AF-05-061",
+    "libelle": "Survie de cohorte",
+    "chapitres": "5.13, 5.16",
+    "definition": "Proportion d’individus initiaux encore vivants à une date donnée.",
+    "sources": [],
+    "statut": "documenté dans ce volume"
+  },
+  {
+    "id": "AF-05-062",
+    "libelle": "Rendement utilisable",
+    "chapitres": "5.14",
+    "definition": "Masse récoltée restant après pertes et parties non utilisables selon convention.",
+    "sources": [
+      "R05-30"
+    ],
+    "statut": "documenté dans ce volume"
+  },
+  {
+    "id": "AF-05-063",
+    "libelle": "LER",
+    "chapitres": "5.14",
+    "definition": "Rapport d’équivalence des surfaces nécessaires à des productions comparables.",
+    "sources": [
+      "R05-31"
+    ],
+    "statut": "documenté dans ce volume"
+  },
+  {
+    "id": "AF-05-064",
+    "libelle": "Productivité du travail",
+    "chapitres": "5.14",
+    "definition": "Quantité produite rapportée au temps de travail.",
+    "sources": [],
+    "statut": "documenté dans ce volume"
+  },
+  {
+    "id": "AF-05-065",
+    "libelle": "Richesse spécifique",
+    "chapitres": "5.15",
+    "definition": "Nombre d’espèces détectées avec un effort défini.",
+    "sources": [
+      "R05-32",
+      "R05-33"
+    ],
+    "statut": "documenté dans ce volume"
+  },
+  {
+    "id": "AF-05-066",
+    "libelle": "Indice de Shannon",
+    "chapitres": "5.15",
+    "definition": "Indice d’entropie de la distribution des abondances relatives.",
+    "sources": [],
+    "statut": "documenté dans ce volume"
+  },
+  {
+    "id": "AF-05-067",
+    "libelle": "Service écosystémique",
+    "chapitres": "5.15",
+    "definition": "Contribution d’un écosystème au bien-être humain, selon cadre d’évaluation.",
+    "sources": [
+      "R05-32",
+      "R05-34",
+      "R05-35"
+    ],
+    "statut": "documenté dans ce volume"
+  },
+  {
+    "id": "AF-05-068",
+    "libelle": "Témoin agronomique",
+    "chapitres": "5.15, 5.16",
+    "definition": "Situation de référence comparable permettant d’interpréter un effet.",
+    "sources": [
+      "R05-25",
+      "R05-33"
+    ],
+    "statut": "documenté dans ce volume"
+  },
+  {
+    "id": "AF-05-069",
+    "libelle": "Gestion adaptative",
+    "chapitres": "5.16",
+    "definition": "Cycle d’observation, décision, action et réévaluation.",
+    "sources": [
+      "R05-03",
+      "R05-04",
+      "R05-36"
+    ],
+    "statut": "documenté dans ce volume"
+  }
+]

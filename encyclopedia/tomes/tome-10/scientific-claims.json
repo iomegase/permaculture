@@ -1,0 +1,106 @@
+[
+  {
+    "id": "SCL10-C01",
+    "assertion": "Référence populationnelle protéines adultes en bonne santé : 0,83 g/kg/j.",
+    "source_ids": [
+      "S10-04"
+    ],
+    "niveau": "A",
+    "chapter": "10.03",
+    "verification": "notice/extrait ; pas de revue systématique"
+  },
+  {
+    "id": "SCL10-C02",
+    "assertion": "Référence EFSA glucides : 45–60 % de l’énergie ; fibres 25 g/j adulte.",
+    "source_ids": [
+      "S10-05"
+    ],
+    "niveau": "A",
+    "chapter": "10.04",
+    "verification": "notice/extrait ; pas de revue systématique"
+  },
+  {
+    "id": "SCL10-C03",
+    "assertion": "Les résultats de diversification sont hétérogènes selon stratégies et contextes.",
+    "source_ids": [
+      "S10-21",
+      "S10-22"
+    ],
+    "niveau": "A",
+    "chapter": "10.08",
+    "verification": "notice/extrait ; pas de revue systématique"
+  },
+  {
+    "id": "SCL10-C04",
+    "assertion": "Les aliments peu acides exigent des procédés de conservation validés à pression.",
+    "source_ids": [
+      "S10-10",
+      "S10-11",
+      "S10-13"
+    ],
+    "niveau": "A",
+    "chapter": "10.14",
+    "verification": "notice/extrait ; pas de revue systématique"
+  },
+  {
+    "id": "SCL10-C05",
+    "assertion": "La sécurité de la fermentation dépend du respect des proportions d’une recette validée.",
+    "source_ids": [
+      "S10-15"
+    ],
+    "niveau": "A",
+    "chapter": "10.13",
+    "verification": "notice/extrait ; pas de revue systématique"
+  },
+  {
+    "id": "SCL10-C06",
+    "assertion": "ETc = Kc × ET0 dans le cadre FAO-56 sous conditions standard.",
+    "source_ids": [
+      "S10-20"
+    ],
+    "niveau": "A",
+    "chapter": "10.17",
+    "verification": "notice/extrait ; pas de revue systématique"
+  },
+  {
+    "id": "SCL10-C07",
+    "assertion": "PVGIS permet de calculer des productions photovoltaïques selon le lieu.",
+    "source_ids": [
+      "S10-25"
+    ],
+    "niveau": "A",
+    "chapter": "10.18",
+    "verification": "notice/extrait ; pas de revue systématique"
+  },
+  {
+    "id": "SCL10-C08",
+    "assertion": "Une forte productivité de surface ne garantit pas une bonne efficience en travail et intrants.",
+    "source_ids": [
+      "S10-30"
+    ],
+    "niveau": "B",
+    "chapter": "10.25",
+    "verification": "notice/extrait ; pas de revue systématique"
+  },
+  {
+    "id": "SCL10-C09",
+    "assertion": "Le circuit court ne signifie pas nécessairement proximité géographique.",
+    "source_ids": [
+      "S10-31"
+    ],
+    "niveau": "Droit / définition",
+    "chapter": "10.29",
+    "verification": "notice/extrait ; pas de revue systématique"
+  },
+  {
+    "id": "SCL10-C10",
+    "assertion": "Les règles de commercialisation des semences dépendent du produit et de la destination.",
+    "source_ids": [
+      "S10-32",
+      "S10-33"
+    ],
+    "niveau": "Droit",
+    "chapter": "10.30",
+    "verification": "notice/extrait ; pas de revue systématique"
+  }
+]

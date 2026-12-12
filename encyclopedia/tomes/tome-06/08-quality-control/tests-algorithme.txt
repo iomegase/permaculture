@@ -1,0 +1,13 @@
+test_comparison (test_compatibilite.Test.test_comparison) ... ok
+test_filter (test_compatibilite.Test.test_filter) ... ok
+test_geometry (test_compatibilite.Test.test_geometry) ... ok
+test_missing (test_compatibilite.Test.test_missing) ... ok
+test_overlap (test_compatibilite.Test.test_overlap) ... ok
+test_partial (test_compatibilite.Test.test_partial) ... ok
+test_validation (test_compatibilite.Test.test_validation) ... ok
+test_zero (test_compatibilite.Test.test_zero) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.000s
+
+OK

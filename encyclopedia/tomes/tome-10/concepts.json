@@ -1,0 +1,335 @@
+[
+  {
+    "id": "C10-01",
+    "name": "Besoins nutritionnels humains",
+    "chapter": "10.01",
+    "definition_context": "L’autonomie ne désigne pas nécessairement l’autarcie. Un système peut produire l’essentiel de ses légumes, rester importateur d’énergie et acheter des micronutriments indispensables. Définir le périmètre : ménage, ferme, atelier, territoire ; l’année de référence ; les flux comptabilisés ; et le niveau de service recherché. Une couverture énergétique élevée ne garantit pas une alimentation équilibrée. La disponibilité d’aliments ne garantit pas leur consommation effective.",
+    "source_ids": [
+      "S10-01",
+      "S10-02",
+      "S10-03"
+    ]
+  },
+  {
+    "id": "C10-02",
+    "name": "Besoins caloriques",
+    "chapter": "10.02",
+    "definition_context": "Le métabolisme de repos, la thermogenèse et l’activité physique déterminent la dépense énergétique. Le travail de récolte, la saison, le mode de déplacement et le gabarit influencent la demande. Les besoins ne se déduisent pas d’une moyenne universelle. Pour planifier, établir des scénarios plutôt que prescrire une ration. Utiliser une référence individualisée si une décision nutritionnelle est en jeu.",
+    "source_ids": [
+      "S10-01",
+      "S10-03"
+    ]
+  },
+  {
+    "id": "C10-03",
+    "name": "Production de protéines",
+    "chapter": "10.03",
+    "definition_context": "Les protéines apportent des acides aminés indispensables. La référence ANSES de 0,83 g/kg/j concerne les adultes en bonne santé ; des situations spécifiques exigent des repères distincts. La qualité protéique dépend du profil en acides aminés et de la digestibilité. Les céréales et légumineuses apportent des profils complémentaires ; une diversité alimentaire sur la journée importe davantage que l'association obligatoire dans chaque assiette. Les légumineuses sèches ont une teneur élevée par kg sec, à ne pas confondre avec leur teneur par kg cuit.",
+    "source_ids": [
+      "S10-02",
+      "S10-03",
+      "S10-04",
+      "S10-21"
+    ]
+  },
+  {
+    "id": "C10-04",
+    "name": "Production de glucides",
+    "chapter": "10.04",
+    "definition_context": "Les cultures amidonnières constituent des réserves énergétiques : céréales, pommes de terre, légumineuses, certaines racines. Le poids frais des légumes ne représente pas leur contribution calorique. Les glucides disponibles, les sucres et les fibres sont des indicateurs distincts. L’EFSA situe la plage de référence des glucides à 45–60 % de l’énergie et propose 25 g/j de fibres comme apport adéquat pour la fonction intestinale adulte ; ces repères sont populationnels.",
+    "source_ids": [
+      "S10-01",
+      "S10-02",
+      "S10-05"
+    ]
+  },
+  {
+    "id": "C10-05",
+    "name": "Production de lipides",
+    "chapter": "10.05",
+    "definition_context": "Les lipides fournissent de l’énergie, des acides gras essentiels et facilitent l’absorption des vitamines liposolubles. L’autonomie lipidique est souvent un verrou : les légumes feuillus, tubercules et fruits ordinaires en contiennent peu. Les oléagineux annuels (tournesol, colza, lin) et les fruits à coque (noisettes, noix) diffèrent par leurs exigences, leur vitesse d’entrée en production et leur composition en acides gras. Les huiles ne sont pas interchangeables du point de vue nutritionnel ou culinaire.",
+    "source_ids": [
+      "S10-01",
+      "S10-02",
+      "S10-06"
+    ]
+  },
+  {
+    "id": "C10-06",
+    "name": "Production de vitamines et minéraux",
+    "chapter": "10.06",
+    "definition_context": "Le bilan des micronutriments utilise des unités distinctes (mg ou µg) et des références adaptées. La vitamine C provient notamment des fruits et légumes ; les caroténoïdes précurseurs de vitamine A se trouvent dans de nombreux végétaux colorés ; les légumineuses et feuilles apportent des folates. Le fer végétal non héminique présente une absorption variable, modulée notamment par phytates et vitamine C. Le calcium, l’iode, le zinc, le sélénium et la vitamine D exigent une attention particulière. La vitamine B12 ne peut pas être garantie par les végétaux non enrichis ni par la fermentation spontanée.",
+    "source_ids": [
+      "S10-01",
+      "S10-02",
+      "S10-03"
+    ]
+  },
+  {
+    "id": "C10-07",
+    "name": "Dimensionnement des surfaces cultivées",
+    "chapter": "10.07",
+    "definition_context": "Partir des quantités souhaitées et de la productivité nette. Le rendement doit être exprimé par surface cultivée, par cycle et par année. Distinguer planches, allées, rotations, infrastructures, haies et zones improductives. Une succession de deux cultures sur une planche additionne deux récoltes, pas deux surfaces foncières. Le calcul de surface doit intégrer l’occupation réelle de la planche dans le temps, les périodes de préparation, l’accès et les contraintes de rotation.",
+    "source_ids": [
+      "S10-02",
+      "S10-07",
+      "S10-08"
+    ]
+  },
+  {
+    "id": "C10-08",
+    "name": "Estimation des rendements",
+    "chapter": "10.08",
+    "definition_context": "Un rendement prévisionnel est une distribution conditionnée par le climat, le sol, les pratiques et le stade de développement. Un rendement brut diffère du rendement commercialisable, du rendement comestible et du rendement réellement consommé. Définir la méthode avant la récolte : surface mesurée, dates, lots, tare, produit frais ou sec, refus. Les observations répétées doivent inclure les récoltes nulles et les parcelles abandonnées.",
+    "source_ids": [
+      "S10-07",
+      "S10-08",
+      "S10-09",
+      "S10-21",
+      "S10-22"
+    ]
+  },
+  {
+    "id": "C10-09",
+    "name": "Autonomie alimentaire annuelle",
+    "chapter": "10.09",
+    "definition_context": "La disponibilité annuelle doit être distinguée de la continuité d’approvisionnement. Une récolte d’été peut suffire en quantité mais manquer en février faute de stockage. Un bilan mensuel relie récolte, achat, stock d’ouverture, consommation, vente et pertes. Le stock de clôture ne doit pas devenir négatif : le déficit doit être affiché comme demande non satisfaite ou achat de secours. Les réserves peuvent être séparées par produit, lot et année. Les stocks d’huile, de légumineuses et de céréales stabilisent l’énergie, tandis que les cultures d’hiver et les produits conservés contribuent à la diversité.",
+    "source_ids": [
+      "S10-01",
+      "S10-02",
+      "S10-09"
+    ]
+  },
+  {
+    "id": "C10-10",
+    "name": "Conservation des aliments",
+    "chapter": "10.10",
+    "definition_context": "La conservation agit sur le développement des microorganismes, les enzymes, l’oxydation ou l’activité de l’eau. Le froid ralentit de nombreux processus sans stériliser. La congélation exige une chaîne électrique fiable ; le séchage diminue l’eau disponible ; l’acidification et la fermentation maîtrisée changent les conditions de croissance ; le traitement thermique doit correspondre au produit et au risque. Chaque technique a des limites et les méthodes ne sont pas substituables sans validation.",
+    "source_ids": [
+      "S10-09",
+      "S10-10",
+      "S10-11",
+      "S10-12",
+      "S10-13"
+    ]
+  },
+  {
+    "id": "C10-11",
+    "name": "Séchage",
+    "chapter": "10.11",
+    "definition_context": "Le séchage repose sur les échanges thermiques et le transfert de vapeur d’eau depuis la surface du produit. Le potentiel de séchage dépend de la température, de l’humidité relative et de la circulation d’air ; la géométrie des morceaux et les résistances internes gouvernent la durée. L’ensoleillement seul ne garantit pas la sécurité : rosée nocturne, insectes, poussières, hétérogénéité et condensation peuvent compromettre un lot.",
+    "source_ids": [
+      "S10-12",
+      "S10-14"
+    ]
+  },
+  {
+    "id": "C10-12",
+    "name": "Déshydratation",
+    "chapter": "10.12",
+    "definition_context": "Un déshydrateur régule l’air chaud et la ventilation. Le coût électrique dépend du temps de fonctionnement, de la puissance instantanée, du taux de remplissage et de la régulation. L’énergie théorique nécessaire à l’évaporation est un minimum thermodynamique : elle ne comprend ni chauffage de l’air, ni convection, ni pertes par les parois. La consommation réelle doit être mesurée au compteur et rapportée à la quantité d’eau retirée ainsi qu’à la masse vendable.",
+    "source_ids": [
+      "S10-12",
+      "S10-14"
+    ]
+  },
+  {
+    "id": "C10-13",
+    "name": "Lactofermentation",
+    "chapter": "10.13",
+    "definition_context": "Les bactéries lactiques transforment certains glucides en acides organiques. La baisse de pH, les conditions d’oxygénation, la température, le sel et la flore initiale déterminent la trajectoire de fermentation. La fermentation ne rend pas tous les aliments sûrs, et une recette validée pour le chou ne s’applique pas à une autre matrice par simple substitution. Le sel peut être une composante de sécurité du procédé, pas uniquement un assaisonnement. Une mesure de pH doit être interprétée selon le procédé, la matrice et la calibration de l’instrument.",
+    "source_ids": [
+      "S10-11",
+      "S10-15",
+      "S10-16"
+    ]
+  },
+  {
+    "id": "C10-14",
+    "name": "Stérilisation",
+    "chapter": "10.14",
+    "definition_context": "Le botulisme est une intoxication grave associée à la toxine de Clostridium botulinum. Les spores peuvent survivre à un traitement insuffisant ; les aliments peu acides en milieu anaérobie sont particulièrement sensibles. Un bocal bien fermé, une odeur normale ou un goût normal ne constituent pas une preuve de sécurité. La pasteurisation et la stérilisation commerciale ne sont pas équivalentes. Les conserves maison de légumes peu acides, viandes et poissons exigent des procédés validés à pression, spécifiques à l’aliment, au récipient, à l’altitude et à l’appareil. Un bain-marie à ébullition n’est pas un substitut à ces procédés.",
+    "source_ids": [
+      "S10-10",
+      "S10-11",
+      "S10-13",
+      "S10-16"
+    ]
+  },
+  {
+    "id": "C10-15",
+    "name": "Stockage hivernal",
+    "chapter": "10.15",
+    "definition_context": "Le stockage vise à conserver une réserve utilisable jusqu’au prochain cycle. Les légumes-racines, tubercules, pommes, courges, grains secs et huiles ont des besoins divergents : température, humidité relative, ventilation, sensibilité au gel, à l’éthylène et à la lumière. Une cave unique peut créer des compromis défavorables. Les produits émetteurs d’éthylène doivent être séparés des produits sensibles lorsque cela est pertinent ; les grains secs nécessitent une protection contre l’humidité et les ravageurs.",
+    "source_ids": [
+      "S10-09",
+      "S10-12",
+      "S10-17"
+    ]
+  },
+  {
+    "id": "C10-16",
+    "name": "Production de bois de chauffage",
+    "chapter": "10.16",
+    "definition_context": "Le pouvoir calorifique inférieur (PCI) dépend notamment de la teneur en eau du combustible. La chaleur utile résulte du PCI de livraison, de la masse brûlée et du rendement saisonnier de l’appareil. Le rendement nominal ne décrit pas nécessairement les usages réels (allumage, charges partielles, tirage et entretien). La combustion de bois humide augmente les pertes et peut accroître les émissions. Le volume apparent de bûches ne doit pas être converti en masse par un facteur universel : essence, longueur et empilement modifient la densité apparente.",
+    "source_ids": [
+      "S10-18",
+      "S10-19"
+    ]
+  },
+  {
+    "id": "C10-17",
+    "name": "Autonomie en eau",
+    "chapter": "10.17",
+    "definition_context": "L’eau potable, l’eau d’irrigation et l’eau technique ne sont pas interchangeables. La qualité requise dépend de l’usage, notamment en cas de contact avec les aliments. Une source apparemment claire peut être contaminée par des microorganismes ou des substances chimiques. La protection du captage, la surveillance et les traitements adaptés doivent être conçus à partir de risques réels. La récupération pluviale ne constitue pas une autorisation de la boire. Les usages, réseaux séparés, prélèvements et restrictions sont encadrés par les règles applicables.",
+    "source_ids": [
+      "S10-20",
+      "S10-23",
+      "S10-24"
+    ]
+  },
+  {
+    "id": "C10-18",
+    "name": "Autonomie énergétique",
+    "chapter": "10.18",
+    "definition_context": "Distinguer chaleur, électricité, carburants et énergie incorporée. Un excédent électrique d’été ne compense pas physiquement une panne d’hiver sans réseau, stockage ou autre source. L’autoconsommation photovoltaïque est la part de la production utilisée sur place ; l’autosuffisance électrique est la part de la demande couverte par cette production. Les deux taux ont des dénominateurs différents. Un modèle hors réseau doit respecter simultanément énergie, puissance, capacité de stockage, courant de démarrage, vieillissement et sécurité électrique.",
+    "source_ids": [
+      "S10-25",
+      "S10-18"
+    ]
+  },
+  {
+    "id": "C10-19",
+    "name": "Analyse des flux entrants et sortants",
+    "chapter": "10.19",
+    "definition_context": "La ferme est un système ouvert. Les entrants sont notamment eau, semences, fertilisants, aliments, combustible, matériel, travail et capitaux ; les sortants comprennent produits, déchets, émissions, eaux, nutriments et services. Le bilan doit distinguer flux, stock, transfert interne et échange externe. Un compost produit sur place est un transfert : ne pas le compter comme apport externe à l’échelle de la ferme. L’azote fixé biologiquement, les dépôts atmosphériques et les variations de stock du sol exigent des conventions explicites.",
+    "source_ids": [
+      "S10-07",
+      "S10-09",
+      "S10-21",
+      "S10-22"
+    ]
+  },
+  {
+    "id": "C10-20",
+    "name": "Modèles chiffrés pour différentes tailles de foyers et différents niveaux d’autonomie",
+    "chapter": "10.20",
+    "definition_context": "Les cas de l’annexe A utilisent un équivalent adulte fictif de 2 200 kcal/j. Le panier est un modèle de production simplifié, non un menu. Il comprend grain, légumineuses, tubercules, huile pressée, légumes, fruits et noix. Chaque ligne décrit la masse brute à la récolte, la fraction consommable, la transformation et l’énergie obtenue. Les teneurs sont volontairement arrondies et simulées ; le modèle ne prétend pas reproduire une extraction Ciqual. Les besoins nutritionnels complets restent à examiner.",
+    "source_ids": [
+      "S10-01",
+      "S10-02",
+      "S10-07",
+      "S10-20",
+      "S10-25"
+    ]
+  },
+  {
+    "id": "C10-21",
+    "name": "Investissements initiaux",
+    "chapter": "10.21",
+    "definition_context": "Une installation productive immobilise des ressources : foncier ou droit d’usage, eau, clôtures, préparation, tunnels, bâtiments, stockage, matériel, accès et études. Distinguer investissement durable, charge courante, stock initial et besoin de trésorerie. Un outil bon marché peut être coûteux en entretien ou en travail ; une machine performante peut être sous-utilisée. Comparer achat, location, mutualisation, prestation et construction en intégrant capacité, risque, délai et sécurité.",
+    "source_ids": [
+      "S10-26",
+      "S10-27"
+    ]
+  },
+  {
+    "id": "C10-22",
+    "name": "Coûts d’exploitation",
+    "chapter": "10.22",
+    "definition_context": "Séparer coûts variables (semences, emballages, consommables, énergie liée au volume, commissions) et coûts fixes sur la période (loyer, assurances, abonnements, part du matériel). Certains coûts sont semi-variables : une deuxième chambre froide ou un salarié crée un palier. Le travail familial non payé peut ne pas apparaître dans les comptes mais doit être valorisé pour évaluer la viabilité réelle. L’autoconsommation peut réduire les achats sans générer de chiffre d’affaires encaissé.",
+    "source_ids": [
+      "S10-26",
+      "S10-28"
+    ]
+  },
+  {
+    "id": "C10-23",
+    "name": "Temps de travail",
+    "chapter": "10.23",
+    "definition_context": "La production intensive implique planification, préparation, irrigation, semis, désherbage, récolte, lavage, conditionnement, vente, administration et entretien. Les heures de travail indirect et de déplacement sont souvent sous-estimées. Les cultures très diversifiées augmentent parfois les coûts de coordination, même lorsqu’elles réduisent certains risques agronomiques. Le travail doit être suivi par tâche et semaine. Un total annuel acceptable peut masquer des pointes saisonnières incompatibles avec la santé ou la disponibilité des travailleurs.",
+    "source_ids": [
+      "S10-27",
+      "S10-29"
+    ]
+  },
+  {
+    "id": "C10-24",
+    "name": "Rendements",
+    "chapter": "10.24",
+    "definition_context": "Le rendement économique dépend à la fois du rendement biologique, du taux de valorisation, du prix effectivement obtenu et du coût marginal des volumes. Les produits de deuxième choix peuvent être autoconsommés, donnés, transformés ou non valorisables ; une valeur de vente hypothétique ne doit pas être enregistrée comme recette. Le calibre, la maturité, les défauts et la date de livraison conditionnent le taux commercialisable. Une récolte importante au moment d’une saturation de débouché peut avoir une faible valeur marginale.",
+    "source_ids": [
+      "S10-07",
+      "S10-08",
+      "S10-26",
+      "S10-28"
+    ]
+  },
+  {
+    "id": "C10-25",
+    "name": "Productivité",
+    "chapter": "10.25",
+    "definition_context": "La productivité peut être mesurée par kg/m², kcal/m², euros de valeur ajoutée/h, litres d’eau/kg, énergie consommée/kg ou marge par euro investi. Les ratios répondent à des questions différentes et ne peuvent pas être fusionnés sans choix normatif explicite. Une culture aqueuse peut afficher un rendement massique élevé et peu d’énergie alimentaire. Une culture très rémunératrice peut n’apporter presque aucune calorie. Les services écologiques non marchands, la biodiversité et la qualité du travail doivent rester visibles dans un tableau de bord.",
+    "source_ids": [
+      "S10-21",
+      "S10-22",
+      "S10-27",
+      "S10-29",
+      "S10-30"
+    ]
+  },
+  {
+    "id": "C10-26",
+    "name": "Rentabilité",
+    "chapter": "10.26",
+    "definition_context": "Le chiffre d’affaires est la valeur des ventes, non le revenu disponible. Une marge sur coûts variables positive contribue aux charges fixes ; le résultat économique doit également intégrer amortissements et travail valorisé. La trésorerie suit les entrées et sorties réelles, avec dates de paiement et remboursement des emprunts. Une ferme rentable sur le papier peut manquer de liquidités en début de saison. Le budget doit distinguer l’autofinancement, les emprunts, les subventions, la rémunération du foyer et les impôts.",
+    "source_ids": [
+      "S10-26",
+      "S10-27",
+      "S10-28"
+    ]
+  },
+  {
+    "id": "C10-27",
+    "name": "Valorisation des productions",
+    "chapter": "10.27",
+    "definition_context": "Valoriser signifie trouver un usage effectif : consommation, vente, stockage, transformation, don ou alimentation animale adaptée. Le prix de vente observé n’est pas la seule valeur : un produit consommé remplace éventuellement un achat. La valeur de remplacement doit correspondre à un produit réellement comparable que le ménage aurait acheté, et être séparée des recettes. Les externalités écologiques et sociales ne doivent pas être converties en euros sans méthode documentée.",
+    "source_ids": [
+      "S10-26",
+      "S10-28"
+    ]
+  },
+  {
+    "id": "C10-28",
+    "name": "Transformation alimentaire",
+    "chapter": "10.28",
+    "definition_context": "Un atelier de transformation convertit des matières premières saines en produits ayant des usages, durées de conservation et prix distincts. L’évaluation doit considérer rendement du procédé, ingrédients, énergie, emballage, eau, travail, analyses, maintenance et amortissement. La transformation mobilise des compétences et peut déplacer le goulot d’étranglement de la production vers la mise en marché ou la conformité sanitaire. Les produits invendus sains ne sont pas automatiquement aptes à tout procédé.",
+    "source_ids": [
+      "S10-10",
+      "S10-11",
+      "S10-13",
+      "S10-16",
+      "S10-26"
+    ]
+  },
+  {
+    "id": "C10-29",
+    "name": "Circuits courts",
+    "chapter": "10.29",
+    "definition_context": "En France, le circuit court est caractérisé par la vente directe ou la présence d’au plus un intermédiaire ; la proximité géographique est une autre dimension. La vente à la ferme, marché, paniers, restauration, magasin de producteurs ou commerce spécialisé diffèrent en volumes, prix, temps commercial, fréquence et exigences logistiques. Le circuit court n’assure pas une marge supérieure si le temps de vente, les kilomètres, le conditionnement ou les invendus absorbent l’écart de prix.",
+    "source_ids": [
+      "S10-28",
+      "S10-31"
+    ]
+  },
+  {
+    "id": "C10-30",
+    "name": "Production de plants et de semences",
+    "chapter": "10.30",
+    "definition_context": "La pépinière et les semences peuvent soutenir l’autonomie de la ferme ou constituer une activité marchande. Leurs cycles diffèrent : production de plants en plaques, acclimatation, vente saisonnière ; production de semences avec isolement, sélection, maturation, nettoyage, contrôle et stockage. Le taux de germination, les pertes de repiquage, la qualité sanitaire, la conformité variétale et la capacité de vente déterminent le nombre d’unités commercialisables. Les plantes mères et lots doivent être identifiés. Le tome 9 détaille la biologie et les méthodes de multiplication.",
+    "source_ids": [
+      "S10-32",
+      "S10-33"
+    ]
+  }
+]

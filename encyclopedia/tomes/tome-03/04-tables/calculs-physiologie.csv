@@ -1,0 +1,12 @@
+﻿modele,parametres,formule_excel,resultat,unite,nature
+Assimilation nette,Amax=24; PPFD=100; K=300; Rd=1.2,=C2*E2/(E2+G2)-I2,4.8,µmol CO₂/m²/s,"calcul illustratif, paramètres fictifs"
+Intégrale lumineuse,PPFD=350; heures=12,=C3*E3*3600/1000000,15.12,mol/m²/j,"calcul illustratif, paramètres fictifs"
+Transmission,k=0.55; LAI=3,=100*EXP(-C4*E4),19.20499086207541,%,"calcul illustratif, paramètres fictifs"
+Croissance relative,M initiale (g)=5; M finale (g)=12; jours=14,=LN(E5/C5)/G5,0.06253348123956427,1/j,"calcul illustratif, paramètres fictifs"
+VPD de l'air,Temp. °C=25; HR (fraction)=0.5,=0.6108*EXP(17.27*C6/(C6+237.3))*(1-E6),1.5838888587534237,kPa,"calcul illustratif, paramètres fictifs"
+Irrigation brute,ET0 (mm/j)=5; Kc=0.8; Surface (m²)=200; Efficacité=0.85,=C7*E7*G7/I7,941.1764705882354,L/j,"calcul illustratif, paramètres fictifs"
+Export N,Récolte (kg/ha)=20000; Part MS=0.15; N / MS=0.02,=C8*E8*G8,60,kg N/ha,"calcul illustratif, paramètres fictifs"
+LER,A mélange=3.6; A pur=6; B mélange=1.8; B pur=3,=C9/E9+G9/I9,1.2,ratio,"calcul illustratif, paramètres fictifs"
+Fixation N aérien,MS (kg/ha)=3000; N / MS=0.028; Ndfa=0.65,=C10*E10*G10,54.6,kg N/ha,"calcul illustratif, paramètres fictifs"
+Demi-vie,Temps (j)=9; Demi-vie (j)=3,=100*EXP(-LN(2)*C11/E11),12.500000000000004,% restant,"calcul illustratif, paramètres fictifs"
+Phytoextraction,MS (kg/ha)=3000; mg/kg MS=100,=C12*E12/1000000,0.3,kg/ha,"calcul illustratif, paramètres fictifs"

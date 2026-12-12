@@ -1,0 +1,1638 @@
+[
+  {
+    "id": "T06-001",
+    "taxon_label": "Malus domestica",
+    "nom_fr": "Pommier",
+    "strate": "arbre",
+    "lumiere": "soleil",
+    "eau": "frais",
+    "sol": "drainé",
+    "architecture_racinaire_qualitative": "racines dépendantes du porte-greffe",
+    "hauteur_scenario_m": 4.0,
+    "largeur_scenario_m": 4.5,
+    "espacement_scenario_m": 5.0,
+    "floraison_indicative_mois": [
+      4,
+      5
+    ],
+    "recolte_indicative_mois": [
+      8,
+      9,
+      10
+    ],
+    "fonctions_candidates": "fruits, fleurs",
+    "risques": "compatibilité pollinique, tavelure, alternance",
+    "source_ids": [
+      "R06-08",
+      "R06-09"
+    ],
+    "statut": "profil de conception indicatif, non mesure",
+    "ph_min": null,
+    "ph_max": null,
+    "rusticite_min_c": null,
+    "profondeur_racinaire_m": null,
+    "vitesse_croissance_mesuree": null,
+    "mycorhize_observee": null,
+    "besoins_nutritionnels_quantifies": null,
+    "biomasse_mesuree": null
+  },
+  {
+    "id": "T06-002",
+    "taxon_label": "Pyrus communis",
+    "nom_fr": "Poirier",
+    "strate": "arbre",
+    "lumiere": "soleil",
+    "eau": "frais",
+    "sol": "drainé, profond",
+    "architecture_racinaire_qualitative": "porte-greffe et ancrage variables",
+    "hauteur_scenario_m": 4.5,
+    "largeur_scenario_m": 4.5,
+    "espacement_scenario_m": 5.0,
+    "floraison_indicative_mois": [
+      4,
+      5
+    ],
+    "recolte_indicative_mois": [
+      8,
+      9,
+      10,
+      11
+    ],
+    "fonctions_candidates": "fruits, fleurs",
+    "risques": "feu bactérien, incompatibilité greffe, pollinisation",
+    "source_ids": [
+      "R06-08",
+      "R06-42"
+    ],
+    "statut": "profil de conception indicatif, non mesure",
+    "ph_min": null,
+    "ph_max": null,
+    "rusticite_min_c": null,
+    "profondeur_racinaire_m": null,
+    "vitesse_croissance_mesuree": null,
+    "mycorhize_observee": null,
+    "besoins_nutritionnels_quantifies": null,
+    "biomasse_mesuree": null
+  },
+  {
+    "id": "T06-003",
+    "taxon_label": "Prunus domestica",
+    "nom_fr": "Prunier",
+    "strate": "arbre",
+    "lumiere": "soleil",
+    "eau": "frais",
+    "sol": "drainé",
+    "architecture_racinaire_qualitative": "drageons possibles selon porte-greffe",
+    "hauteur_scenario_m": 4.5,
+    "largeur_scenario_m": 5.0,
+    "espacement_scenario_m": 5.5,
+    "floraison_indicative_mois": [
+      3,
+      4
+    ],
+    "recolte_indicative_mois": [
+      7,
+      8,
+      9
+    ],
+    "fonctions_candidates": "fruits, fleurs",
+    "risques": "drageons, moniliose, pollinisation",
+    "source_ids": [
+      "R06-08",
+      "R06-09",
+      "R06-29",
+      "R06-35"
+    ],
+    "statut": "profil de conception indicatif, non mesure",
+    "ph_min": null,
+    "ph_max": null,
+    "rusticite_min_c": null,
+    "profondeur_racinaire_m": null,
+    "vitesse_croissance_mesuree": null,
+    "mycorhize_observee": null,
+    "besoins_nutritionnels_quantifies": null,
+    "biomasse_mesuree": null
+  },
+  {
+    "id": "T06-004",
+    "taxon_label": "Prunus avium",
+    "nom_fr": "Cerisier doux",
+    "strate": "arbre",
+    "lumiere": "soleil",
+    "eau": "frais",
+    "sol": "drainé, profond",
+    "architecture_racinaire_qualitative": "porte-greffe déterminant",
+    "hauteur_scenario_m": 6.0,
+    "largeur_scenario_m": 6.0,
+    "espacement_scenario_m": 7.0,
+    "floraison_indicative_mois": [
+      3,
+      4
+    ],
+    "recolte_indicative_mois": [
+      5,
+      6,
+      7
+    ],
+    "fonctions_candidates": "fruits, fleurs",
+    "risques": "oiseaux, éclatement, pollinisation",
+    "source_ids": [
+      "R06-08",
+      "R06-32"
+    ],
+    "statut": "profil de conception indicatif, non mesure",
+    "ph_min": null,
+    "ph_max": null,
+    "rusticite_min_c": null,
+    "profondeur_racinaire_m": null,
+    "vitesse_croissance_mesuree": null,
+    "mycorhize_observee": null,
+    "besoins_nutritionnels_quantifies": null,
+    "biomasse_mesuree": null
+  },
+  {
+    "id": "T06-005",
+    "taxon_label": "Cydonia oblonga",
+    "nom_fr": "Cognassier",
+    "strate": "arbre",
+    "lumiere": "soleil",
+    "eau": "frais",
+    "sol": "drainé",
+    "architecture_racinaire_qualitative": "ligneux, racines à mesurer",
+    "hauteur_scenario_m": 3.5,
+    "largeur_scenario_m": 3.5,
+    "espacement_scenario_m": 4.5,
+    "floraison_indicative_mois": [
+      4,
+      5
+    ],
+    "recolte_indicative_mois": [
+      9,
+      10,
+      11
+    ],
+    "fonctions_candidates": "fruits à transformer, fleurs",
+    "risques": "feu bactérien, chlorose en sol calcaire",
+    "source_ids": [
+      "R06-08",
+      "R06-09"
+    ],
+    "statut": "profil de conception indicatif, non mesure",
+    "ph_min": null,
+    "ph_max": null,
+    "rusticite_min_c": null,
+    "profondeur_racinaire_m": null,
+    "vitesse_croissance_mesuree": null,
+    "mycorhize_observee": null,
+    "besoins_nutritionnels_quantifies": null,
+    "biomasse_mesuree": null
+  },
+  {
+    "id": "T06-006",
+    "taxon_label": "Mespilus germanica",
+    "nom_fr": "Néflier commun",
+    "strate": "arbre",
+    "lumiere": "soleil ou mi-ombre",
+    "eau": "frais",
+    "sol": "drainé",
+    "architecture_racinaire_qualitative": "ligneux, étalement variable",
+    "hauteur_scenario_m": 3.5,
+    "largeur_scenario_m": 3.5,
+    "espacement_scenario_m": 4.5,
+    "floraison_indicative_mois": [
+      5,
+      6
+    ],
+    "recolte_indicative_mois": [
+      10,
+      11
+    ],
+    "fonctions_candidates": "fruits après blettissement adapté",
+    "risques": "identité taxonomique et maturité",
+    "source_ids": [
+      "R06-14"
+    ],
+    "statut": "profil de conception indicatif, non mesure",
+    "ph_min": null,
+    "ph_max": null,
+    "rusticite_min_c": null,
+    "profondeur_racinaire_m": null,
+    "vitesse_croissance_mesuree": null,
+    "mycorhize_observee": null,
+    "besoins_nutritionnels_quantifies": null,
+    "biomasse_mesuree": null
+  },
+  {
+    "id": "T06-007",
+    "taxon_label": "Prunus persica",
+    "nom_fr": "Pêcher",
+    "strate": "arbre",
+    "lumiere": "soleil",
+    "eau": "frais",
+    "sol": "drainé, chaud",
+    "architecture_racinaire_qualitative": "porte-greffe, racines variables",
+    "hauteur_scenario_m": 3.5,
+    "largeur_scenario_m": 3.5,
+    "espacement_scenario_m": 4.5,
+    "floraison_indicative_mois": [
+      3,
+      4
+    ],
+    "recolte_indicative_mois": [
+      7,
+      8,
+      9
+    ],
+    "fonctions_candidates": "fruits, fleurs",
+    "risques": "gel floral, cloque, chaleur insuffisante",
+    "source_ids": [
+      "R06-29",
+      "R06-30"
+    ],
+    "statut": "profil de conception indicatif, non mesure",
+    "ph_min": null,
+    "ph_max": null,
+    "rusticite_min_c": null,
+    "profondeur_racinaire_m": null,
+    "vitesse_croissance_mesuree": null,
+    "mycorhize_observee": null,
+    "besoins_nutritionnels_quantifies": null,
+    "biomasse_mesuree": null
+  },
+  {
+    "id": "T06-008",
+    "taxon_label": "Prunus armeniaca",
+    "nom_fr": "Abricotier",
+    "strate": "arbre",
+    "lumiere": "soleil",
+    "eau": "frais",
+    "sol": "drainé, chaud",
+    "architecture_racinaire_qualitative": "porte-greffe, racines variables",
+    "hauteur_scenario_m": 4.0,
+    "largeur_scenario_m": 4.5,
+    "espacement_scenario_m": 5.0,
+    "floraison_indicative_mois": [
+      3,
+      4
+    ],
+    "recolte_indicative_mois": [
+      6,
+      7,
+      8
+    ],
+    "fonctions_candidates": "fruits, fleurs",
+    "risques": "gel de floraison, chancre",
+    "source_ids": [
+      "R06-29",
+      "R06-31"
+    ],
+    "statut": "profil de conception indicatif, non mesure",
+    "ph_min": null,
+    "ph_max": null,
+    "rusticite_min_c": null,
+    "profondeur_racinaire_m": null,
+    "vitesse_croissance_mesuree": null,
+    "mycorhize_observee": null,
+    "besoins_nutritionnels_quantifies": null,
+    "biomasse_mesuree": null
+  },
+  {
+    "id": "T06-009",
+    "taxon_label": "Corylus avellana",
+    "nom_fr": "Noisetier",
+    "strate": "arbuste haut",
+    "lumiere": "soleil ou mi-ombre",
+    "eau": "frais",
+    "sol": "drainé",
+    "architecture_racinaire_qualitative": "cépée, rejets basaux",
+    "hauteur_scenario_m": 4.0,
+    "largeur_scenario_m": 4.0,
+    "espacement_scenario_m": 5.0,
+    "floraison_indicative_mois": [
+      1,
+      2,
+      3
+    ],
+    "recolte_indicative_mois": [
+      9,
+      10
+    ],
+    "fonctions_candidates": "noisettes, litière",
+    "risques": "compatibilité pollinique, balanin",
+    "source_ids": [
+      "R06-14"
+    ],
+    "statut": "profil de conception indicatif, non mesure",
+    "ph_min": null,
+    "ph_max": null,
+    "rusticite_min_c": null,
+    "profondeur_racinaire_m": null,
+    "vitesse_croissance_mesuree": null,
+    "mycorhize_observee": null,
+    "besoins_nutritionnels_quantifies": null,
+    "biomasse_mesuree": null
+  },
+  {
+    "id": "T06-010",
+    "taxon_label": "Castanea sativa",
+    "nom_fr": "Châtaignier",
+    "strate": "arbre",
+    "lumiere": "soleil",
+    "eau": "frais",
+    "sol": "acide, drainé, profond",
+    "architecture_racinaire_qualitative": "grand volume racinaire, ectomycorhizes à confirmer localement",
+    "hauteur_scenario_m": 12.0,
+    "largeur_scenario_m": 12.0,
+    "espacement_scenario_m": 13.0,
+    "floraison_indicative_mois": [
+      6,
+      7
+    ],
+    "recolte_indicative_mois": [
+      9,
+      10,
+      11
+    ],
+    "fonctions_candidates": "châtaignes, biomasse",
+    "risques": "encre, chancre, pollinisation, calcaire",
+    "source_ids": [
+      "R06-36",
+      "R06-05"
+    ],
+    "statut": "profil de conception indicatif, non mesure",
+    "ph_min": null,
+    "ph_max": null,
+    "rusticite_min_c": null,
+    "profondeur_racinaire_m": null,
+    "vitesse_croissance_mesuree": null,
+    "mycorhize_observee": null,
+    "besoins_nutritionnels_quantifies": null,
+    "biomasse_mesuree": null
+  },
+  {
+    "id": "T06-011",
+    "taxon_label": "Juglans regia",
+    "nom_fr": "Noyer commun",
+    "strate": "arbre",
+    "lumiere": "soleil",
+    "eau": "frais",
+    "sol": "drainé, profond",
+    "architecture_racinaire_qualitative": "grand volume racinaire",
+    "hauteur_scenario_m": 12.0,
+    "largeur_scenario_m": 13.0,
+    "espacement_scenario_m": 14.0,
+    "floraison_indicative_mois": [
+      4,
+      5
+    ],
+    "recolte_indicative_mois": [
+      9,
+      10
+    ],
+    "fonctions_candidates": "noix, litière",
+    "risques": "ombre, compétition, juglone à évaluer",
+    "source_ids": [
+      "R06-17",
+      "R06-18",
+      "R06-37"
+    ],
+    "statut": "profil de conception indicatif, non mesure",
+    "ph_min": null,
+    "ph_max": null,
+    "rusticite_min_c": null,
+    "profondeur_racinaire_m": null,
+    "vitesse_croissance_mesuree": null,
+    "mycorhize_observee": null,
+    "besoins_nutritionnels_quantifies": null,
+    "biomasse_mesuree": null
+  },
+  {
+    "id": "T06-012",
+    "taxon_label": "Morus alba",
+    "nom_fr": "Mûrier blanc",
+    "strate": "arbre",
+    "lumiere": "soleil",
+    "eau": "modéré",
+    "sol": "drainé",
+    "architecture_racinaire_qualitative": "ligneux, couronne étalée",
+    "hauteur_scenario_m": 6.0,
+    "largeur_scenario_m": 6.0,
+    "espacement_scenario_m": 7.0,
+    "floraison_indicative_mois": [
+      4,
+      5
+    ],
+    "recolte_indicative_mois": [
+      6,
+      7,
+      8
+    ],
+    "fonctions_candidates": "fruits selon cultivar, ombre",
+    "risques": "semis spontanés, fruits tachants",
+    "source_ids": [
+      "R06-14"
+    ],
+    "statut": "profil de conception indicatif, non mesure",
+    "ph_min": null,
+    "ph_max": null,
+    "rusticite_min_c": null,
+    "profondeur_racinaire_m": null,
+    "vitesse_croissance_mesuree": null,
+    "mycorhize_observee": null,
+    "besoins_nutritionnels_quantifies": null,
+    "biomasse_mesuree": null
+  },
+  {
+    "id": "T06-013",
+    "taxon_label": "Sambucus nigra",
+    "nom_fr": "Sureau noir",
+    "strate": "arbuste haut",
+    "lumiere": "soleil ou mi-ombre",
+    "eau": "frais",
+    "sol": "drainé, fertile",
+    "architecture_racinaire_qualitative": "cépée vigoureuse",
+    "hauteur_scenario_m": 4.0,
+    "largeur_scenario_m": 4.0,
+    "espacement_scenario_m": 5.0,
+    "floraison_indicative_mois": [
+      5,
+      6
+    ],
+    "recolte_indicative_mois": [
+      8,
+      9
+    ],
+    "fonctions_candidates": "fleurs, fruits pour transformation adaptée",
+    "risques": "organes non alimentaires, dissémination",
+    "source_ids": [
+      "R06-14",
+      "R06-48"
+    ],
+    "statut": "profil de conception indicatif, non mesure",
+    "ph_min": null,
+    "ph_max": null,
+    "rusticite_min_c": null,
+    "profondeur_racinaire_m": null,
+    "vitesse_croissance_mesuree": null,
+    "mycorhize_observee": null,
+    "besoins_nutritionnels_quantifies": null,
+    "biomasse_mesuree": null
+  },
+  {
+    "id": "T06-014",
+    "taxon_label": "Aronia melanocarpa",
+    "nom_fr": "Aronia noir",
+    "strate": "arbuste",
+    "lumiere": "soleil ou mi-ombre",
+    "eau": "frais",
+    "sol": "drainé",
+    "architecture_racinaire_qualitative": "cépée, expansion variable",
+    "hauteur_scenario_m": 1.8,
+    "largeur_scenario_m": 1.8,
+    "espacement_scenario_m": 2.4,
+    "floraison_indicative_mois": [
+      5,
+      6
+    ],
+    "recolte_indicative_mois": [
+      8,
+      9,
+      10
+    ],
+    "fonctions_candidates": "fruits transformables, fleurs",
+    "risques": "astringence, oiseaux",
+    "source_ids": [
+      "R06-14"
+    ],
+    "statut": "profil de conception indicatif, non mesure",
+    "ph_min": null,
+    "ph_max": null,
+    "rusticite_min_c": null,
+    "profondeur_racinaire_m": null,
+    "vitesse_croissance_mesuree": null,
+    "mycorhize_observee": null,
+    "besoins_nutritionnels_quantifies": null,
+    "biomasse_mesuree": null
+  },
+  {
+    "id": "T06-015",
+    "taxon_label": "Vaccinium corymbosum",
+    "nom_fr": "Myrtillier cultivé",
+    "strate": "arbuste",
+    "lumiere": "soleil",
+    "eau": "frais",
+    "sol": "acide, drainé",
+    "architecture_racinaire_qualitative": "racines fines superficielles, éricacé",
+    "hauteur_scenario_m": 1.6,
+    "largeur_scenario_m": 1.3,
+    "espacement_scenario_m": 1.6,
+    "floraison_indicative_mois": [
+      4,
+      5
+    ],
+    "recolte_indicative_mois": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "fonctions_candidates": "fruits, fleurs",
+    "risques": "chlorose, sécheresse, pH inadapté",
+    "source_ids": [
+      "R06-12",
+      "R06-05"
+    ],
+    "statut": "profil de conception indicatif, non mesure",
+    "ph_min": 4.5,
+    "ph_max": 5.5,
+    "rusticite_min_c": null,
+    "profondeur_racinaire_m": null,
+    "vitesse_croissance_mesuree": null,
+    "mycorhize_observee": null,
+    "besoins_nutritionnels_quantifies": null,
+    "biomasse_mesuree": null
+  },
+  {
+    "id": "T06-016",
+    "taxon_label": "Ribes nigrum",
+    "nom_fr": "Cassissier",
+    "strate": "arbuste",
+    "lumiere": "soleil ou mi-ombre",
+    "eau": "frais",
+    "sol": "drainé, humifère",
+    "architecture_racinaire_qualitative": "racines fines, bois renouvelé",
+    "hauteur_scenario_m": 1.5,
+    "largeur_scenario_m": 1.4,
+    "espacement_scenario_m": 1.7,
+    "floraison_indicative_mois": [
+      4,
+      5
+    ],
+    "recolte_indicative_mois": [
+      6,
+      7,
+      8
+    ],
+    "fonctions_candidates": "fruits, fleurs",
+    "risques": "maladies foliaires, chaleur",
+    "source_ids": [
+      "R06-10",
+      "R06-11"
+    ],
+    "statut": "profil de conception indicatif, non mesure",
+    "ph_min": 5.5,
+    "ph_max": 7.0,
+    "rusticite_min_c": null,
+    "profondeur_racinaire_m": null,
+    "vitesse_croissance_mesuree": null,
+    "mycorhize_observee": null,
+    "besoins_nutritionnels_quantifies": null,
+    "biomasse_mesuree": null
+  },
+  {
+    "id": "T06-017",
+    "taxon_label": "Ribes rubrum",
+    "nom_fr": "Groseillier rouge",
+    "strate": "arbuste",
+    "lumiere": "soleil ou mi-ombre",
+    "eau": "frais",
+    "sol": "drainé",
+    "architecture_racinaire_qualitative": "ligneux bas, racines fines",
+    "hauteur_scenario_m": 1.5,
+    "largeur_scenario_m": 1.3,
+    "espacement_scenario_m": 1.6,
+    "floraison_indicative_mois": [
+      4,
+      5
+    ],
+    "recolte_indicative_mois": [
+      6,
+      7,
+      8
+    ],
+    "fonctions_candidates": "fruits, fleurs",
+    "risques": "oiseaux, maladies communes aux Ribes",
+    "source_ids": [
+      "R06-10",
+      "R06-11"
+    ],
+    "statut": "profil de conception indicatif, non mesure",
+    "ph_min": 5.5,
+    "ph_max": 7.0,
+    "rusticite_min_c": null,
+    "profondeur_racinaire_m": null,
+    "vitesse_croissance_mesuree": null,
+    "mycorhize_observee": null,
+    "besoins_nutritionnels_quantifies": null,
+    "biomasse_mesuree": null
+  },
+  {
+    "id": "T06-018",
+    "taxon_label": "Ribes uva-crispa",
+    "nom_fr": "Groseillier à maquereau",
+    "strate": "arbuste",
+    "lumiere": "soleil ou mi-ombre",
+    "eau": "frais",
+    "sol": "drainé",
+    "architecture_racinaire_qualitative": "ligneux bas",
+    "hauteur_scenario_m": 1.3,
+    "largeur_scenario_m": 1.3,
+    "espacement_scenario_m": 1.6,
+    "floraison_indicative_mois": [
+      4,
+      5
+    ],
+    "recolte_indicative_mois": [
+      6,
+      7,
+      8
+    ],
+    "fonctions_candidates": "fruits, fleurs",
+    "risques": "épines, oïdium",
+    "source_ids": [
+      "R06-10",
+      "R06-11"
+    ],
+    "statut": "profil de conception indicatif, non mesure",
+    "ph_min": 5.5,
+    "ph_max": 7.0,
+    "rusticite_min_c": null,
+    "profondeur_racinaire_m": null,
+    "vitesse_croissance_mesuree": null,
+    "mycorhize_observee": null,
+    "besoins_nutritionnels_quantifies": null,
+    "biomasse_mesuree": null
+  },
+  {
+    "id": "T06-019",
+    "taxon_label": "Rubus idaeus",
+    "nom_fr": "Framboisier",
+    "strate": "arbuste à cannes",
+    "lumiere": "soleil ou mi-ombre",
+    "eau": "frais",
+    "sol": "drainé",
+    "architecture_racinaire_qualitative": "drageons, cannes bisannuelles ou remontantes",
+    "hauteur_scenario_m": 1.7,
+    "largeur_scenario_m": 0.6,
+    "espacement_scenario_m": 0.6,
+    "floraison_indicative_mois": [
+      5,
+      6,
+      7,
+      8
+    ],
+    "recolte_indicative_mois": [
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "fonctions_candidates": "fruits",
+    "risques": "expansion, pourriture, taille par type",
+    "source_ids": [
+      "R06-13"
+    ],
+    "statut": "profil de conception indicatif, non mesure",
+    "ph_min": null,
+    "ph_max": null,
+    "rusticite_min_c": null,
+    "profondeur_racinaire_m": null,
+    "vitesse_croissance_mesuree": null,
+    "mycorhize_observee": null,
+    "besoins_nutritionnels_quantifies": null,
+    "biomasse_mesuree": null
+  },
+  {
+    "id": "T06-020",
+    "taxon_label": "Rubus fruticosus agg.",
+    "nom_fr": "Ronce fruitière (agrégat)",
+    "strate": "liane sarmenteuse",
+    "lumiere": "soleil",
+    "eau": "frais",
+    "sol": "drainé",
+    "architecture_racinaire_qualitative": "cannes palissées, marcottage",
+    "hauteur_scenario_m": 2.0,
+    "largeur_scenario_m": 2.0,
+    "espacement_scenario_m": 2.0,
+    "floraison_indicative_mois": [
+      5,
+      6,
+      7,
+      8
+    ],
+    "recolte_indicative_mois": [
+      7,
+      8,
+      9,
+      10
+    ],
+    "fonctions_candidates": "fruits",
+    "risques": "cultivar à préciser, épines, marcottage",
+    "source_ids": [
+      "R06-14"
+    ],
+    "statut": "profil de conception indicatif, non mesure",
+    "ph_min": null,
+    "ph_max": null,
+    "rusticite_min_c": null,
+    "profondeur_racinaire_m": null,
+    "vitesse_croissance_mesuree": null,
+    "mycorhize_observee": null,
+    "besoins_nutritionnels_quantifies": null,
+    "biomasse_mesuree": null
+  },
+  {
+    "id": "T06-021",
+    "taxon_label": "Vitis vinifera",
+    "nom_fr": "Vigne",
+    "strate": "grimpante",
+    "lumiere": "soleil",
+    "eau": "modéré",
+    "sol": "drainé, chaud",
+    "architecture_racinaire_qualitative": "porte-greffe et palissage",
+    "hauteur_scenario_m": 2.0,
+    "largeur_scenario_m": 2.0,
+    "espacement_scenario_m": 2.5,
+    "floraison_indicative_mois": [
+      5,
+      6
+    ],
+    "recolte_indicative_mois": [
+      8,
+      9,
+      10
+    ],
+    "fonctions_candidates": "raisins",
+    "risques": "mildiou, oïdium, vigueur",
+    "source_ids": [
+      "R06-28"
+    ],
+    "statut": "profil de conception indicatif, non mesure",
+    "ph_min": null,
+    "ph_max": null,
+    "rusticite_min_c": null,
+    "profondeur_racinaire_m": null,
+    "vitesse_croissance_mesuree": null,
+    "mycorhize_observee": null,
+    "besoins_nutritionnels_quantifies": null,
+    "biomasse_mesuree": null
+  },
+  {
+    "id": "T06-022",
+    "taxon_label": "Actinidia arguta",
+    "nom_fr": "Kiwi rustique",
+    "strate": "grimpante",
+    "lumiere": "soleil ou mi-ombre",
+    "eau": "frais",
+    "sol": "drainé, humifère",
+    "architecture_racinaire_qualitative": "liane puissante sur support indépendant",
+    "hauteur_scenario_m": 3.0,
+    "largeur_scenario_m": 3.0,
+    "espacement_scenario_m": 4.0,
+    "floraison_indicative_mois": [
+      5,
+      6
+    ],
+    "recolte_indicative_mois": [
+      9,
+      10
+    ],
+    "fonctions_candidates": "fruits",
+    "risques": "gel des pousses, sexe, charge du support",
+    "source_ids": [
+      "R06-15"
+    ],
+    "statut": "profil de conception indicatif, non mesure",
+    "ph_min": null,
+    "ph_max": null,
+    "rusticite_min_c": null,
+    "profondeur_racinaire_m": null,
+    "vitesse_croissance_mesuree": null,
+    "mycorhize_observee": null,
+    "besoins_nutritionnels_quantifies": null,
+    "biomasse_mesuree": null
+  },
+  {
+    "id": "T06-023",
+    "taxon_label": "Ficus carica",
+    "nom_fr": "Figuier",
+    "strate": "arbre",
+    "lumiere": "soleil",
+    "eau": "modéré",
+    "sol": "drainé, chaud",
+    "architecture_racinaire_qualitative": "rejets et couronne étalée",
+    "hauteur_scenario_m": 4.0,
+    "largeur_scenario_m": 5.0,
+    "espacement_scenario_m": 6.0,
+    "floraison_indicative_mois": null,
+    "recolte_indicative_mois": [
+      8,
+      9,
+      10
+    ],
+    "fonctions_candidates": "figues, ombre",
+    "risques": "gel, cultivar fructifiant sans pollinisation si nécessaire",
+    "source_ids": [
+      "R06-16"
+    ],
+    "statut": "profil de conception indicatif, non mesure",
+    "ph_min": null,
+    "ph_max": null,
+    "rusticite_min_c": null,
+    "profondeur_racinaire_m": null,
+    "vitesse_croissance_mesuree": null,
+    "mycorhize_observee": null,
+    "besoins_nutritionnels_quantifies": null,
+    "biomasse_mesuree": null
+  },
+  {
+    "id": "T06-024",
+    "taxon_label": "Hippophae rhamnoides",
+    "nom_fr": "Argousier",
+    "strate": "arbuste haut",
+    "lumiere": "soleil",
+    "eau": "modéré",
+    "sol": "drainé",
+    "architecture_racinaire_qualitative": "drageons, symbiose actinorhizienne potentielle",
+    "hauteur_scenario_m": 3.5,
+    "largeur_scenario_m": 3.0,
+    "espacement_scenario_m": 4.0,
+    "floraison_indicative_mois": [
+      3,
+      4
+    ],
+    "recolte_indicative_mois": [
+      8,
+      9,
+      10
+    ],
+    "fonctions_candidates": "fruits femelles, fixation N2 potentielle",
+    "risques": "dioïque, épineux, expansion",
+    "source_ids": [
+      "R06-27",
+      "R06-19",
+      "R06-49"
+    ],
+    "statut": "profil de conception indicatif, non mesure",
+    "ph_min": null,
+    "ph_max": null,
+    "rusticite_min_c": null,
+    "profondeur_racinaire_m": null,
+    "vitesse_croissance_mesuree": null,
+    "mycorhize_observee": null,
+    "besoins_nutritionnels_quantifies": null,
+    "biomasse_mesuree": null
+  },
+  {
+    "id": "T06-025",
+    "taxon_label": "Amelanchier alnifolia",
+    "nom_fr": "Amélanchier à feuilles d'aulne",
+    "strate": "arbuste haut",
+    "lumiere": "soleil ou mi-ombre",
+    "eau": "frais",
+    "sol": "drainé",
+    "architecture_racinaire_qualitative": "cépée, rejets possibles",
+    "hauteur_scenario_m": 3.5,
+    "largeur_scenario_m": 3.0,
+    "espacement_scenario_m": 4.0,
+    "floraison_indicative_mois": [
+      4,
+      5
+    ],
+    "recolte_indicative_mois": [
+      6,
+      7
+    ],
+    "fonctions_candidates": "fruits, fleurs",
+    "risques": "oiseaux, identité et cultivar",
+    "source_ids": [
+      "R06-14"
+    ],
+    "statut": "profil de conception indicatif, non mesure",
+    "ph_min": null,
+    "ph_max": null,
+    "rusticite_min_c": null,
+    "profondeur_racinaire_m": null,
+    "vitesse_croissance_mesuree": null,
+    "mycorhize_observee": null,
+    "besoins_nutritionnels_quantifies": null,
+    "biomasse_mesuree": null
+  },
+  {
+    "id": "T06-026",
+    "taxon_label": "Asparagus officinalis",
+    "nom_fr": "Asperge",
+    "strate": "herbacée haute",
+    "lumiere": "soleil",
+    "eau": "modéré",
+    "sol": "drainé, profond",
+    "architecture_racinaire_qualitative": "griffes, réserves souterraines",
+    "hauteur_scenario_m": 1.6,
+    "largeur_scenario_m": 0.5,
+    "espacement_scenario_m": 0.5,
+    "floraison_indicative_mois": [
+      6,
+      7,
+      8
+    ],
+    "recolte_indicative_mois": [
+      4,
+      5,
+      6
+    ],
+    "fonctions_candidates": "turions",
+    "risques": "ne pas épuiser les réserves, lit dédié",
+    "source_ids": [
+      "R06-23"
+    ],
+    "statut": "profil de conception indicatif, non mesure",
+    "ph_min": null,
+    "ph_max": null,
+    "rusticite_min_c": null,
+    "profondeur_racinaire_m": null,
+    "vitesse_croissance_mesuree": null,
+    "mycorhize_observee": null,
+    "besoins_nutritionnels_quantifies": null,
+    "biomasse_mesuree": null
+  },
+  {
+    "id": "T06-027",
+    "taxon_label": "Rheum rhabarbarum",
+    "nom_fr": "Rhubarbe",
+    "strate": "herbacée haute",
+    "lumiere": "soleil ou mi-ombre",
+    "eau": "frais",
+    "sol": "fertile, drainé",
+    "architecture_racinaire_qualitative": "rhizome, grande rosette",
+    "hauteur_scenario_m": 1.0,
+    "largeur_scenario_m": 1.4,
+    "espacement_scenario_m": 1.5,
+    "floraison_indicative_mois": [
+      5,
+      6
+    ],
+    "recolte_indicative_mois": [
+      4,
+      5,
+      6
+    ],
+    "fonctions_candidates": "pétioles uniquement",
+    "risques": "feuilles toxiques, ombrage",
+    "source_ids": [
+      "R06-24"
+    ],
+    "statut": "profil de conception indicatif, non mesure",
+    "ph_min": null,
+    "ph_max": null,
+    "rusticite_min_c": null,
+    "profondeur_racinaire_m": null,
+    "vitesse_croissance_mesuree": null,
+    "mycorhize_observee": null,
+    "besoins_nutritionnels_quantifies": null,
+    "biomasse_mesuree": null
+  },
+  {
+    "id": "T06-028",
+    "taxon_label": "Allium schoenoprasum",
+    "nom_fr": "Ciboulette",
+    "strate": "herbacée",
+    "lumiere": "soleil ou mi-ombre",
+    "eau": "frais",
+    "sol": "drainé",
+    "architecture_racinaire_qualitative": "touffes bulbeuses",
+    "hauteur_scenario_m": 0.35,
+    "largeur_scenario_m": 0.3,
+    "espacement_scenario_m": 0.35,
+    "floraison_indicative_mois": [
+      5,
+      6,
+      7
+    ],
+    "recolte_indicative_mois": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "fonctions_candidates": "feuilles, fleurs pour insectes",
+    "risques": "récolte des fleurs opposée à ressource florale",
+    "source_ids": [
+      "R06-25",
+      "R06-39"
+    ],
+    "statut": "profil de conception indicatif, non mesure",
+    "ph_min": null,
+    "ph_max": null,
+    "rusticite_min_c": null,
+    "profondeur_racinaire_m": null,
+    "vitesse_croissance_mesuree": null,
+    "mycorhize_observee": null,
+    "besoins_nutritionnels_quantifies": null,
+    "biomasse_mesuree": null
+  },
+  {
+    "id": "T06-029",
+    "taxon_label": "Allium ursinum",
+    "nom_fr": "Ail des ours",
+    "strate": "herbacée printanière",
+    "lumiere": "mi-ombre",
+    "eau": "frais",
+    "sol": "humifère",
+    "architecture_racinaire_qualitative": "bulbes et semis",
+    "hauteur_scenario_m": 0.3,
+    "largeur_scenario_m": 0.25,
+    "espacement_scenario_m": 0.3,
+    "floraison_indicative_mois": [
+      4,
+      5,
+      6
+    ],
+    "recolte_indicative_mois": [
+      3,
+      4,
+      5
+    ],
+    "fonctions_candidates": "feuilles si identification certaine",
+    "risques": "confusion mortelle avec colchique, expansion",
+    "source_ids": [
+      "R06-22"
+    ],
+    "statut": "profil de conception indicatif, non mesure",
+    "ph_min": null,
+    "ph_max": null,
+    "rusticite_min_c": null,
+    "profondeur_racinaire_m": null,
+    "vitesse_croissance_mesuree": null,
+    "mycorhize_observee": null,
+    "besoins_nutritionnels_quantifies": null,
+    "biomasse_mesuree": null
+  },
+  {
+    "id": "T06-030",
+    "taxon_label": "Achillea millefolium",
+    "nom_fr": "Achillée millefeuille",
+    "strate": "herbacée",
+    "lumiere": "soleil",
+    "eau": "modéré",
+    "sol": "drainé",
+    "architecture_racinaire_qualitative": "rhizomes, semis",
+    "hauteur_scenario_m": 0.65,
+    "largeur_scenario_m": 0.45,
+    "espacement_scenario_m": 0.5,
+    "floraison_indicative_mois": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "recolte_indicative_mois": null,
+    "fonctions_candidates": "fleurs, habitat potentiel",
+    "risques": "expansion, aucune protection spécifique garantie",
+    "source_ids": [
+      "R06-02",
+      "R06-21"
+    ],
+    "statut": "profil de conception indicatif, non mesure",
+    "ph_min": null,
+    "ph_max": null,
+    "rusticite_min_c": null,
+    "profondeur_racinaire_m": null,
+    "vitesse_croissance_mesuree": null,
+    "mycorhize_observee": null,
+    "besoins_nutritionnels_quantifies": null,
+    "biomasse_mesuree": null
+  },
+  {
+    "id": "T06-031",
+    "taxon_label": "Origanum vulgare",
+    "nom_fr": "Origan",
+    "strate": "herbacée",
+    "lumiere": "soleil",
+    "eau": "modéré",
+    "sol": "drainé",
+    "architecture_racinaire_qualitative": "touffe, semis",
+    "hauteur_scenario_m": 0.5,
+    "largeur_scenario_m": 0.45,
+    "espacement_scenario_m": 0.5,
+    "floraison_indicative_mois": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "recolte_indicative_mois": [
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "fonctions_candidates": "aromatique, fleurs",
+    "risques": "humidité hivernale, ombre",
+    "source_ids": [
+      "R06-25"
+    ],
+    "statut": "profil de conception indicatif, non mesure",
+    "ph_min": null,
+    "ph_max": null,
+    "rusticite_min_c": null,
+    "profondeur_racinaire_m": null,
+    "vitesse_croissance_mesuree": null,
+    "mycorhize_observee": null,
+    "besoins_nutritionnels_quantifies": null,
+    "biomasse_mesuree": null
+  },
+  {
+    "id": "T06-032",
+    "taxon_label": "Melissa officinalis",
+    "nom_fr": "Mélisse",
+    "strate": "herbacée",
+    "lumiere": "soleil ou mi-ombre",
+    "eau": "frais",
+    "sol": "drainé",
+    "architecture_racinaire_qualitative": "touffe, semis abondants",
+    "hauteur_scenario_m": 0.7,
+    "largeur_scenario_m": 0.65,
+    "espacement_scenario_m": 0.7,
+    "floraison_indicative_mois": [
+      6,
+      7,
+      8
+    ],
+    "recolte_indicative_mois": [
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "fonctions_candidates": "aromatique, fleurs",
+    "risques": "auto-ensemencement",
+    "source_ids": [
+      "R06-40"
+    ],
+    "statut": "profil de conception indicatif, non mesure",
+    "ph_min": null,
+    "ph_max": null,
+    "rusticite_min_c": null,
+    "profondeur_racinaire_m": null,
+    "vitesse_croissance_mesuree": null,
+    "mycorhize_observee": null,
+    "besoins_nutritionnels_quantifies": null,
+    "biomasse_mesuree": null
+  },
+  {
+    "id": "T06-033",
+    "taxon_label": "Thymus vulgaris",
+    "nom_fr": "Thym",
+    "strate": "couvre-sol bas",
+    "lumiere": "soleil",
+    "eau": "sec à modéré",
+    "sol": "drainé",
+    "architecture_racinaire_qualitative": "sous-arbrisseau, faible hauteur",
+    "hauteur_scenario_m": 0.25,
+    "largeur_scenario_m": 0.35,
+    "espacement_scenario_m": 0.4,
+    "floraison_indicative_mois": [
+      5,
+      6,
+      7
+    ],
+    "recolte_indicative_mois": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "fonctions_candidates": "aromatique, fleurs",
+    "risques": "excès d'eau et ombrage",
+    "source_ids": [
+      "R06-25"
+    ],
+    "statut": "profil de conception indicatif, non mesure",
+    "ph_min": null,
+    "ph_max": null,
+    "rusticite_min_c": null,
+    "profondeur_racinaire_m": null,
+    "vitesse_croissance_mesuree": null,
+    "mycorhize_observee": null,
+    "besoins_nutritionnels_quantifies": null,
+    "biomasse_mesuree": null
+  },
+  {
+    "id": "T06-034",
+    "taxon_label": "Lavandula angustifolia",
+    "nom_fr": "Lavande vraie",
+    "strate": "sous-arbrisseau",
+    "lumiere": "soleil",
+    "eau": "sec à modéré",
+    "sol": "drainé",
+    "architecture_racinaire_qualitative": "ligneux bas",
+    "hauteur_scenario_m": 0.65,
+    "largeur_scenario_m": 0.7,
+    "espacement_scenario_m": 0.8,
+    "floraison_indicative_mois": [
+      6,
+      7,
+      8
+    ],
+    "recolte_indicative_mois": [
+      6,
+      7,
+      8
+    ],
+    "fonctions_candidates": "fleurs, aromatique",
+    "risques": "humidité, taille dans vieux bois",
+    "source_ids": [
+      "R06-25"
+    ],
+    "statut": "profil de conception indicatif, non mesure",
+    "ph_min": null,
+    "ph_max": null,
+    "rusticite_min_c": null,
+    "profondeur_racinaire_m": null,
+    "vitesse_croissance_mesuree": null,
+    "mycorhize_observee": null,
+    "besoins_nutritionnels_quantifies": null,
+    "biomasse_mesuree": null
+  },
+  {
+    "id": "T06-035",
+    "taxon_label": "Salvia officinalis",
+    "nom_fr": "Sauge officinale",
+    "strate": "sous-arbrisseau",
+    "lumiere": "soleil",
+    "eau": "sec à modéré",
+    "sol": "drainé",
+    "architecture_racinaire_qualitative": "ligneux bas",
+    "hauteur_scenario_m": 0.6,
+    "largeur_scenario_m": 0.6,
+    "espacement_scenario_m": 0.7,
+    "floraison_indicative_mois": [
+      5,
+      6,
+      7
+    ],
+    "recolte_indicative_mois": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "fonctions_candidates": "aromatique, fleurs",
+    "risques": "humidité, aucun effet répulsif universel",
+    "source_ids": [
+      "R06-25"
+    ],
+    "statut": "profil de conception indicatif, non mesure",
+    "ph_min": null,
+    "ph_max": null,
+    "rusticite_min_c": null,
+    "profondeur_racinaire_m": null,
+    "vitesse_croissance_mesuree": null,
+    "mycorhize_observee": null,
+    "besoins_nutritionnels_quantifies": null,
+    "biomasse_mesuree": null
+  },
+  {
+    "id": "T06-036",
+    "taxon_label": "Rosa canina",
+    "nom_fr": "Églantier",
+    "strate": "arbuste",
+    "lumiere": "soleil ou mi-ombre",
+    "eau": "modéré",
+    "sol": "drainé",
+    "architecture_racinaire_qualitative": "rameaux arqués, épines",
+    "hauteur_scenario_m": 2.5,
+    "largeur_scenario_m": 2.0,
+    "espacement_scenario_m": 2.5,
+    "floraison_indicative_mois": [
+      5,
+      6
+    ],
+    "recolte_indicative_mois": [
+      9,
+      10,
+      11
+    ],
+    "fonctions_candidates": "fleurs, cynorrhodons préparés",
+    "risques": "épines, accès, dissémination",
+    "source_ids": [
+      "R06-21"
+    ],
+    "statut": "profil de conception indicatif, non mesure",
+    "ph_min": null,
+    "ph_max": null,
+    "rusticite_min_c": null,
+    "profondeur_racinaire_m": null,
+    "vitesse_croissance_mesuree": null,
+    "mycorhize_observee": null,
+    "besoins_nutritionnels_quantifies": null,
+    "biomasse_mesuree": null
+  },
+  {
+    "id": "T06-037",
+    "taxon_label": "Calluna vulgaris",
+    "nom_fr": "Callune",
+    "strate": "sous-arbrisseau",
+    "lumiere": "soleil",
+    "eau": "modéré",
+    "sol": "acide, drainé",
+    "architecture_racinaire_qualitative": "racines fines d'éricacée",
+    "hauteur_scenario_m": 0.35,
+    "largeur_scenario_m": 0.4,
+    "espacement_scenario_m": 0.45,
+    "floraison_indicative_mois": [
+      7,
+      8,
+      9,
+      10
+    ],
+    "recolte_indicative_mois": null,
+    "fonctions_candidates": "fleurs tardives, couvert",
+    "risques": "calcaire, ombre excessive",
+    "source_ids": [
+      "R06-05"
+    ],
+    "statut": "profil de conception indicatif, non mesure",
+    "ph_min": null,
+    "ph_max": null,
+    "rusticite_min_c": null,
+    "profondeur_racinaire_m": null,
+    "vitesse_croissance_mesuree": null,
+    "mycorhize_observee": null,
+    "besoins_nutritionnels_quantifies": null,
+    "biomasse_mesuree": null
+  },
+  {
+    "id": "T06-038",
+    "taxon_label": "Vaccinium myrtillus",
+    "nom_fr": "Myrtille sauvage",
+    "strate": "couvre-sol arbustif",
+    "lumiere": "mi-ombre ou soleil",
+    "eau": "frais",
+    "sol": "acide, humifère",
+    "architecture_racinaire_qualitative": "rhizomes superficiels",
+    "hauteur_scenario_m": 0.35,
+    "largeur_scenario_m": 0.4,
+    "espacement_scenario_m": 0.45,
+    "floraison_indicative_mois": [
+      4,
+      5,
+      6
+    ],
+    "recolte_indicative_mois": [
+      7,
+      8,
+      9
+    ],
+    "fonctions_candidates": "fruits, couvert",
+    "risques": "origine des plants, pH, sécheresse",
+    "source_ids": [
+      "R06-05",
+      "R06-14"
+    ],
+    "statut": "profil de conception indicatif, non mesure",
+    "ph_min": null,
+    "ph_max": null,
+    "rusticite_min_c": null,
+    "profondeur_racinaire_m": null,
+    "vitesse_croissance_mesuree": null,
+    "mycorhize_observee": null,
+    "besoins_nutritionnels_quantifies": null,
+    "biomasse_mesuree": null
+  },
+  {
+    "id": "T06-039",
+    "taxon_label": "Vaccinium vitis-idaea",
+    "nom_fr": "Airelle rouge",
+    "strate": "couvre-sol arbustif",
+    "lumiere": "soleil ou mi-ombre",
+    "eau": "frais",
+    "sol": "acide, drainé",
+    "architecture_racinaire_qualitative": "rhizomes superficiels",
+    "hauteur_scenario_m": 0.25,
+    "largeur_scenario_m": 0.35,
+    "espacement_scenario_m": 0.4,
+    "floraison_indicative_mois": [
+      5,
+      6
+    ],
+    "recolte_indicative_mois": [
+      8,
+      9,
+      10
+    ],
+    "fonctions_candidates": "fruits, couvert",
+    "risques": "calcaire, excès de fertilisation",
+    "source_ids": [
+      "R06-11",
+      "R06-14"
+    ],
+    "statut": "profil de conception indicatif, non mesure",
+    "ph_min": null,
+    "ph_max": null,
+    "rusticite_min_c": null,
+    "profondeur_racinaire_m": null,
+    "vitesse_croissance_mesuree": null,
+    "mycorhize_observee": null,
+    "besoins_nutritionnels_quantifies": null,
+    "biomasse_mesuree": null
+  },
+  {
+    "id": "T06-040",
+    "taxon_label": "Fragaria vesca",
+    "nom_fr": "Fraisier des bois",
+    "strate": "couvre-sol",
+    "lumiere": "mi-ombre ou soleil",
+    "eau": "frais",
+    "sol": "drainé, humifère",
+    "architecture_racinaire_qualitative": "stolons selon variété",
+    "hauteur_scenario_m": 0.2,
+    "largeur_scenario_m": 0.3,
+    "espacement_scenario_m": 0.35,
+    "floraison_indicative_mois": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "recolte_indicative_mois": [
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "fonctions_candidates": "fruits, couverture",
+    "risques": "concurrence, limaces, expansion",
+    "source_ids": [
+      "R06-34"
+    ],
+    "statut": "profil de conception indicatif, non mesure",
+    "ph_min": null,
+    "ph_max": null,
+    "rusticite_min_c": null,
+    "profondeur_racinaire_m": null,
+    "vitesse_croissance_mesuree": null,
+    "mycorhize_observee": null,
+    "besoins_nutritionnels_quantifies": null,
+    "biomasse_mesuree": null
+  },
+  {
+    "id": "T06-041",
+    "taxon_label": "Trifolium repens",
+    "nom_fr": "Trèfle blanc",
+    "strate": "couvre-sol",
+    "lumiere": "soleil ou mi-ombre",
+    "eau": "frais",
+    "sol": "drainé",
+    "architecture_racinaire_qualitative": "stolons, nodulation conditionnelle",
+    "hauteur_scenario_m": 0.2,
+    "largeur_scenario_m": 0.4,
+    "espacement_scenario_m": 0.4,
+    "floraison_indicative_mois": [
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "recolte_indicative_mois": null,
+    "fonctions_candidates": "couverture, fixation N2 conditionnelle",
+    "risques": "concurrence hydrique, extension",
+    "source_ids": [
+      "R06-19",
+      "R06-33"
+    ],
+    "statut": "profil de conception indicatif, non mesure",
+    "ph_min": null,
+    "ph_max": null,
+    "rusticite_min_c": null,
+    "profondeur_racinaire_m": null,
+    "vitesse_croissance_mesuree": null,
+    "mycorhize_observee": null,
+    "besoins_nutritionnels_quantifies": null,
+    "biomasse_mesuree": null
+  },
+  {
+    "id": "T06-042",
+    "taxon_label": "Festuca rubra",
+    "nom_fr": "Fétuque rouge",
+    "strate": "couvre-sol",
+    "lumiere": "soleil ou mi-ombre",
+    "eau": "modéré",
+    "sol": "drainé",
+    "architecture_racinaire_qualitative": "graminée, rhizomes selon sous-espèce",
+    "hauteur_scenario_m": 0.35,
+    "largeur_scenario_m": 0.25,
+    "espacement_scenario_m": 0.25,
+    "floraison_indicative_mois": [
+      5,
+      6,
+      7
+    ],
+    "recolte_indicative_mois": null,
+    "fonctions_candidates": "couverture, tenue du sol",
+    "risques": "concurrence eau et azote, aucun apport N2",
+    "source_ids": [
+      "R06-33"
+    ],
+    "statut": "profil de conception indicatif, non mesure",
+    "ph_min": null,
+    "ph_max": null,
+    "rusticite_min_c": null,
+    "profondeur_racinaire_m": null,
+    "vitesse_croissance_mesuree": null,
+    "mycorhize_observee": null,
+    "besoins_nutritionnels_quantifies": null,
+    "biomasse_mesuree": null
+  },
+  {
+    "id": "T06-043",
+    "taxon_label": "Mentha spicata",
+    "nom_fr": "Menthe verte",
+    "strate": "herbacée",
+    "lumiere": "soleil ou mi-ombre",
+    "eau": "frais",
+    "sol": "drainé",
+    "architecture_racinaire_qualitative": "rhizomes traçants",
+    "hauteur_scenario_m": 0.6,
+    "largeur_scenario_m": 0.5,
+    "espacement_scenario_m": 0.6,
+    "floraison_indicative_mois": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "recolte_indicative_mois": [
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "fonctions_candidates": "aromatique, fleurs",
+    "risques": "expansion ; pot indépendant",
+    "source_ids": [
+      "R06-26"
+    ],
+    "statut": "profil de conception indicatif, non mesure",
+    "ph_min": null,
+    "ph_max": null,
+    "rusticite_min_c": null,
+    "profondeur_racinaire_m": null,
+    "vitesse_croissance_mesuree": null,
+    "mycorhize_observee": null,
+    "besoins_nutritionnels_quantifies": null,
+    "biomasse_mesuree": null
+  },
+  {
+    "id": "T06-044",
+    "taxon_label": "Calendula officinalis",
+    "nom_fr": "Souci officinal",
+    "strate": "herbacée annuelle",
+    "lumiere": "soleil",
+    "eau": "modéré",
+    "sol": "drainé",
+    "architecture_racinaire_qualitative": "annuelle, semis spontanés",
+    "hauteur_scenario_m": 0.45,
+    "largeur_scenario_m": 0.3,
+    "espacement_scenario_m": 0.35,
+    "floraison_indicative_mois": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "recolte_indicative_mois": null,
+    "fonctions_candidates": "fleurs, diversité",
+    "risques": "renouvellement annuel, pas équivalent au Tagetes",
+    "source_ids": [
+      "R06-02",
+      "R06-21"
+    ],
+    "statut": "profil de conception indicatif, non mesure",
+    "ph_min": null,
+    "ph_max": null,
+    "rusticite_min_c": null,
+    "profondeur_racinaire_m": null,
+    "vitesse_croissance_mesuree": null,
+    "mycorhize_observee": null,
+    "besoins_nutritionnels_quantifies": null,
+    "biomasse_mesuree": null
+  }
+]

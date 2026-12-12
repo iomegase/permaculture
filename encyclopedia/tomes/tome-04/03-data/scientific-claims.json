@@ -1,0 +1,165 @@
+[
+  {
+    "id": "HYD-CLM-001",
+    "sujet": "Couverts et infiltration",
+    "affirmation": "Les couverts accroissent en moyenne l’infiltration dans la méta-analyse; pas de garantie locale.",
+    "niveau_preuve": "A",
+    "sources": [
+      "R04-14"
+    ],
+    "limites": "23 études, 81 comparaisons; sols et méthodes hétérogènes."
+  },
+  {
+    "id": "HYD-CLM-002",
+    "sujet": "Pérennes et infiltration",
+    "affirmation": "La moyenne est positive dans la synthèse; sensibilité à quelques expériences.",
+    "niveau_preuve": "A",
+    "sources": [
+      "R04-14"
+    ],
+    "limites": "8 expériences, 40 comparaisons."
+  },
+  {
+    "id": "HYD-CLM-003",
+    "sujet": "Non-travail",
+    "affirmation": "Effet moyen non significatif sur infiltration dans cette synthèse.",
+    "niveau_preuve": "A",
+    "sources": [
+      "R04-14"
+    ],
+    "limites": "207 comparaisons; résultat dépendant des conditions."
+  },
+  {
+    "id": "HYD-CLM-004",
+    "sujet": "ETo",
+    "affirmation": "Le modèle FAO de référence sépare termes énergétique et aérodynamique.",
+    "niveau_preuve": "modèle établi",
+    "sources": [
+      "R04-01"
+    ],
+    "limites": "Données météorologiques requises."
+  },
+  {
+    "id": "HYD-CLM-005",
+    "sujet": "RAW",
+    "affirmation": "RAW = p TAW; p dépend de la culture et de ETc.",
+    "niveau_preuve": "modèle établi",
+    "sources": [
+      "R04-01",
+      "R04-02"
+    ],
+    "limites": "Convention d’épuisement; seuil non physiologique universel."
+  },
+  {
+    "id": "HYD-CLM-006",
+    "sujet": "Kc",
+    "affirmation": "ETc = Kc ETo sous conditions standard.",
+    "niveau_preuve": "modèle établi",
+    "sources": [
+      "R04-01"
+    ],
+    "limites": "Ne pas transposer sans ajustement en serre."
+  },
+  {
+    "id": "HYD-CLM-007",
+    "sujet": "Ressource",
+    "affirmation": "Un pompage peut diminuer le débit de sources connectées.",
+    "niveau_preuve": "mécanisme établi",
+    "sources": [
+      "R04-09",
+      "R04-11"
+    ],
+    "limites": "Connexion hydrogéologique à démontrer."
+  },
+  {
+    "id": "HYD-CLM-008",
+    "sujet": "Brise-vent",
+    "affirmation": "Les effets de protection et de compétition varient avec géométrie et contexte.",
+    "niveau_preuve": "B/C",
+    "sources": [
+      "R04-07"
+    ],
+    "limites": "Revue nord-américaine, résumé."
+  },
+  {
+    "id": "HYD-CLM-009",
+    "sujet": "Rusticité",
+    "affirmation": "USDA 2023 utilise les minima annuels extrêmes moyens 1991–2020.",
+    "niveau_preuve": "définition",
+    "sources": [
+      "R04-08"
+    ],
+    "limites": "Carte limitée géographiquement; pas risque de gel tardif."
+  },
+  {
+    "id": "HYD-CLM-010",
+    "sujet": "Keyline",
+    "affirmation": "Méthode historique de conception hydrique; gains universels non établis.",
+    "niveau_preuve": "D",
+    "sources": [
+      "R04-10"
+    ],
+    "limites": "Source historique, pas essai comparatif."
+  },
+  {
+    "id": "HYD-CLM-011",
+    "sujet": "Olla",
+    "affirmation": "La diffusion d’eau à travers céramique poreuse permet l’irrigation localisée.",
+    "niveau_preuve": "C",
+    "sources": [
+      "R04-20",
+      "R04-34"
+    ],
+    "limites": "Économie comparée non quantifiée ici."
+  },
+  {
+    "id": "HYD-CLM-012",
+    "sujet": "Uniformité",
+    "affirmation": "DUlq exprime le débit moyen du quart inférieur rapporté au débit moyen total.",
+    "niveau_preuve": "méthode établie",
+    "sources": [
+      "R04-19"
+    ],
+    "limites": "Échantillonnage représentatif requis."
+  },
+  {
+    "id": "HYD-CLM-013",
+    "sujet": "SAR",
+    "affirmation": "Interpréter SAR conjointement avec salinité pour le risque d’infiltration.",
+    "niveau_preuve": "B",
+    "sources": [
+      "R04-16"
+    ],
+    "limites": "Sol et minéralogie déterminants."
+  },
+  {
+    "id": "HYD-CLM-014",
+    "sujet": "Drainage",
+    "affirmation": "Le drainage peut contrôler engorgement et salinité, avec externalités sur eaux.",
+    "niveau_preuve": "B",
+    "sources": [
+      "R04-24"
+    ],
+    "limites": "Contexte local déterminant."
+  },
+  {
+    "id": "HYD-CLM-015",
+    "sujet": "Sécheresse",
+    "affirmation": "Le GIEC identifie des risques européens combinant chaleur et sécheresse.",
+    "niveau_preuve": "A",
+    "sources": [
+      "R04-25"
+    ],
+    "limites": "Synthèse régionale, non prévision locale."
+  },
+  {
+    "id": "HYD-CLM-016",
+    "sujet": "Protection des zones humides",
+    "affirmation": "Le fonctionnement hydrologique et écologique des zones humides doit être préservé.",
+    "niveau_preuve": "synthèse institutionnelle",
+    "sources": [
+      "R04-21"
+    ],
+    "limites": "Hydropériode et fonctions propres au milieu."
+  }
+]

@@ -1,0 +1,21 @@
+﻿jour,pluie_mm,stock_debut_m3,entrees_m3,demande_m3,servi_m3,debordement_m3,deficit_m3,stock_fin_m3,residu_m3,type
+1,0,12,0.5,2,2,0,0,10.5,0.0,simulation fictive
+2,0,10.5,0.5,2,2,0,0,9.0,0.0,simulation fictive
+3,20,9.0,2.42,2,2,0,0,9.42,0.0,simulation fictive
+4,0,9.42,0.5,2,2,0,0,7.92,0.0,simulation fictive
+5,0,7.92,0.5,2,2,0,0,6.42,0.0,simulation fictive
+6,0,6.42,0.5,2,2,0,0,4.92,0.0,simulation fictive
+7,0,4.92,0.5,2,2,0,0,3.42,0.0,simulation fictive
+8,35,3.42,3.86,2,2,0,0,5.279999999999999,0.0,simulation fictive
+9,0,5.279999999999999,0.5,2,2,0,0,3.7799999999999994,0.0,simulation fictive
+10,0,3.7799999999999994,0.5,2,2,0,0,2.2799999999999994,0.0,simulation fictive
+11,0,2.2799999999999994,0.5,2,2,0,0,0.7799999999999994,0.0,simulation fictive
+12,0,0.7799999999999994,0.5,2,1.2799999999999994,0,0.7200000000000006,0.0,0.0,simulation fictive
+13,0,0.0,0.5,2,0.5,0,1.5,0.0,0.0,simulation fictive
+14,0,0.0,0.5,2,0.5,0,1.5,0.0,0.0,simulation fictive
+15,0,0.0,0.5,2,0.5,0,1.5,0.0,0.0,simulation fictive
+16,0,0.0,0.5,2,0.5,0,1.5,0.0,0.0,simulation fictive
+17,10,0.0,1.46,2,1.46,0,0.54,0.0,0.0,simulation fictive
+18,0,0.0,0.5,2,0.5,0,1.5,0.0,0.0,simulation fictive
+19,0,0.0,0.5,2,0.5,0,1.5,0.0,0.0,simulation fictive
+20,0,0.0,0.5,2,0.5,0,1.5,0.0,0.0,simulation fictive

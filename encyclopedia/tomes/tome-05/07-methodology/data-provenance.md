@@ -1,0 +1,2 @@
+# Provenance et réutilisation
+Les synthèses originales, figures, tableaux de calcul et plans sont générés pour ce volume. Les statistiques agrégées reprises sont attribuées à leur source; aucun jeu brut externe n’est inclus. La licence de chaque publication doit être vérifiée auprès de son éditeur avant réutilisation. La notice R05-25 signale CC BY 4.0. Les liens ne confèrent pas un droit de redistribution des publications. Les chiffres des scénarios, les coordonnées de plans et les paramètres des modèles sont des hypothèses originales, pas des mesures.

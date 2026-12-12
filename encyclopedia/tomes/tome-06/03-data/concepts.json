@@ -1,0 +1,338 @@
+[
+  {
+    "id": "C06-001",
+    "libelle": "Guilde végétale",
+    "definition": "Assemblage de conception de plantes, espaces et interventions autour d'objectifs.",
+    "chapitre": "6.01"
+  },
+  {
+    "id": "C06-002",
+    "libelle": "Trait de réponse",
+    "definition": "Caractéristique influençant la réaction au milieu.",
+    "chapitre": "6.03"
+  },
+  {
+    "id": "C06-003",
+    "libelle": "Trait d'effet",
+    "definition": "Caractéristique influençant les processus écologiques.",
+    "chapitre": "6.03"
+  },
+  {
+    "id": "C06-004",
+    "libelle": "Admissibilité",
+    "definition": "Respect des contraintes essentielles avant notation.",
+    "chapitre": "6.02"
+  },
+  {
+    "id": "C06-005",
+    "libelle": "Hydrozone",
+    "definition": "Secteur géré avec une stratégie d'eau cohérente.",
+    "chapitre": "6.05"
+  },
+  {
+    "id": "C06-006",
+    "libelle": "Filtre dur",
+    "definition": "Contrainte non compensable par un score favorable.",
+    "chapitre": "6.09"
+  },
+  {
+    "id": "C06-007",
+    "libelle": "Phénologie",
+    "definition": "Calendrier des événements biologiques saisonniers.",
+    "chapitre": "6.03"
+  },
+  {
+    "id": "C06-008",
+    "libelle": "Cultivar",
+    "definition": "Variété cultivée identifiée, distincte du taxon générique.",
+    "chapitre": "6.03"
+  },
+  {
+    "id": "C06-009",
+    "libelle": "Porte-greffe",
+    "definition": "Partie racinaire d'une plante greffée influençant vigueur et adaptation.",
+    "chapitre": "6.03"
+  },
+  {
+    "id": "C06-010",
+    "libelle": "Rusticité",
+    "definition": "Aptitude à résister aux conditions froides, selon stade et durée.",
+    "chapitre": "6.02"
+  },
+  {
+    "id": "C06-011",
+    "libelle": "Gel floral",
+    "definition": "Température dommageable au stade de reproduction.",
+    "chapitre": "6.02"
+  },
+  {
+    "id": "C06-012",
+    "libelle": "DLI",
+    "definition": "Intégrale journalière de photons photosynthétiquement actifs.",
+    "chapitre": "6.04"
+  },
+  {
+    "id": "C06-013",
+    "libelle": "PAR",
+    "definition": "Rayonnement photosynthétiquement actif.",
+    "chapitre": "6.04"
+  },
+  {
+    "id": "C06-014",
+    "libelle": "Projection de couronne",
+    "definition": "Surface horizontale théorique occupée par le houppier.",
+    "chapitre": "6.04"
+  },
+  {
+    "id": "C06-015",
+    "libelle": "Jeu de couronnes",
+    "definition": "Distance entre centres moins somme des rayons.",
+    "chapitre": "6.04"
+  },
+  {
+    "id": "C06-016",
+    "libelle": "LAI",
+    "definition": "Indice de surface foliaire, surface de feuilles par surface au sol.",
+    "chapitre": "6.04"
+  },
+  {
+    "id": "C06-017",
+    "libelle": "Transmittance",
+    "definition": "Rapport de lumière reçue sous couvert à celle en zone dégagée.",
+    "chapitre": "6.04"
+  },
+  {
+    "id": "C06-018",
+    "libelle": "Architecture racinaire",
+    "definition": "Distribution spatiale et morphologique des racines.",
+    "chapitre": "6.05"
+  },
+  {
+    "id": "C06-019",
+    "libelle": "Recouvrement racinaire",
+    "definition": "Indice de similitude des fractions de racines par couche.",
+    "chapitre": "6.05"
+  },
+  {
+    "id": "C06-020",
+    "libelle": "Réserve utile",
+    "definition": "Eau du sol mobilisable dans le profil exploitable.",
+    "chapitre": "6.05"
+  },
+  {
+    "id": "C06-021",
+    "libelle": "Évapotranspiration",
+    "definition": "Somme des flux d'évaporation et de transpiration.",
+    "chapitre": "6.05"
+  },
+  {
+    "id": "C06-022",
+    "libelle": "Paillis",
+    "definition": "Couverture non vivante ou matière déposée sur le sol.",
+    "chapitre": "6.05"
+  },
+  {
+    "id": "C06-023",
+    "libelle": "Couvert vivant",
+    "definition": "Végétation cultivée ou spontanée couvrant le sol.",
+    "chapitre": "6.05"
+  },
+  {
+    "id": "C06-024",
+    "libelle": "Allélopathie",
+    "definition": "Effet médié par des substances libérées par un organisme.",
+    "chapitre": "6.06"
+  },
+  {
+    "id": "C06-025",
+    "libelle": "Juglone",
+    "definition": "Composé associé à des noyers ; effet paysager dépendant du contexte.",
+    "chapitre": "6.06"
+  },
+  {
+    "id": "C06-026",
+    "libelle": "Demi-vie",
+    "definition": "Durée de diminution de moitié dans un modèle de dégradation.",
+    "chapitre": "6.06"
+  },
+  {
+    "id": "C06-027",
+    "libelle": "Ndfa",
+    "definition": "Fraction de l'azote végétal dérivée de l'atmosphère.",
+    "chapitre": "6.06"
+  },
+  {
+    "id": "C06-028",
+    "libelle": "Nodulation",
+    "definition": "Formation de nodules en association symbiotique.",
+    "chapitre": "6.06"
+  },
+  {
+    "id": "C06-029",
+    "libelle": "Mycorhize",
+    "definition": "Association entre champignon et racine.",
+    "chapitre": "6.06"
+  },
+  {
+    "id": "C06-030",
+    "libelle": "Réseau mycorhizien commun",
+    "definition": "Hyphes fongiques connectant plusieurs plantes.",
+    "chapitre": "6.06"
+  },
+  {
+    "id": "C06-031",
+    "libelle": "Ressource florale",
+    "definition": "Nectar ou pollen potentiellement disponible aux visiteurs.",
+    "chapitre": "6.07"
+  },
+  {
+    "id": "C06-032",
+    "libelle": "Nouaison",
+    "definition": "Formation de jeunes fruits après la phase florale.",
+    "chapitre": "6.07"
+  },
+  {
+    "id": "C06-033",
+    "libelle": "Dioécie",
+    "definition": "Séparation des fonctions sexuelles sur individus distincts.",
+    "chapitre": "6.07"
+  },
+  {
+    "id": "C06-034",
+    "libelle": "Parthénocarpie",
+    "definition": "Développement du fruit sans fécondation.",
+    "chapitre": "6.07"
+  },
+  {
+    "id": "C06-035",
+    "libelle": "Pollinisation compatible",
+    "definition": "Transfert de pollen capable d'aboutir à la fécondation du cultivar.",
+    "chapitre": "6.07"
+  },
+  {
+    "id": "C06-036",
+    "libelle": "Ravageur",
+    "definition": "Organisme entraînant des dommages aux cultures.",
+    "chapitre": "6.07"
+  },
+  {
+    "id": "C06-037",
+    "libelle": "Auxiliaire",
+    "definition": "Organisme contribuant à la régulation ou à un service utile.",
+    "chapitre": "6.07"
+  },
+  {
+    "id": "C06-038",
+    "libelle": "LER",
+    "definition": "Rapport de surface équivalente, comparaison mélange/cultures pures.",
+    "chapitre": "6.08"
+  },
+  {
+    "id": "C06-039",
+    "libelle": "RR",
+    "definition": "Rapport de réponse traitement/témoin.",
+    "chapitre": "6.08"
+  },
+  {
+    "id": "C06-040",
+    "libelle": "RII",
+    "definition": "Indice relatif d'interaction, différence divisée par somme.",
+    "chapitre": "6.08"
+  },
+  {
+    "id": "C06-041",
+    "libelle": "Productivité du travail",
+    "definition": "Quantité produite ou valeur par durée de travail.",
+    "chapitre": "6.08"
+  },
+  {
+    "id": "C06-042",
+    "libelle": "Utilité",
+    "definition": "Score d'une préférence ou performance normalisée entre 0 et 1.",
+    "chapitre": "6.09"
+  },
+  {
+    "id": "C06-043",
+    "libelle": "Pondération",
+    "definition": "Importance choisie d'un critère dans une décision.",
+    "chapitre": "6.09"
+  },
+  {
+    "id": "C06-044",
+    "libelle": "Couverture documentaire",
+    "definition": "Part des poids correspondant aux critères renseignés.",
+    "chapitre": "6.09"
+  },
+  {
+    "id": "C06-045",
+    "libelle": "Intervalle de score",
+    "definition": "Bornes de l'utilité dues aux critères inconnus, non intervalle statistique.",
+    "chapitre": "6.09"
+  },
+  {
+    "id": "C06-046",
+    "libelle": "Pareto",
+    "definition": "Ensemble de variantes non dominées sur plusieurs objectifs.",
+    "chapitre": "6.09"
+  },
+  {
+    "id": "C06-047",
+    "libelle": "Interaction directionnelle",
+    "definition": "Effet d'un émetteur sur une cible et une variable définie.",
+    "chapitre": "6.09"
+  },
+  {
+    "id": "C06-048",
+    "libelle": "Pseudoréplication",
+    "definition": "Confusion entre sous-échantillons et unités expérimentales indépendantes.",
+    "chapitre": "6.10"
+  },
+  {
+    "id": "C06-049",
+    "libelle": "Bloc expérimental",
+    "definition": "Groupe d'unités comparables pour contrôler un gradient.",
+    "chapitre": "6.10"
+  },
+  {
+    "id": "C06-050",
+    "libelle": "Gestion adaptative",
+    "definition": "Révision des décisions selon observations et objectifs.",
+    "chapitre": "6.10"
+  },
+  {
+    "id": "C06-051",
+    "libelle": "Gabarit de scénario",
+    "definition": "Dimensions choisies pour le plan, non trait mesuré.",
+    "chapitre": "6.11"
+  },
+  {
+    "id": "C06-052",
+    "libelle": "Drageon",
+    "definition": "Pousse issue d'une racine ou structure souterraine.",
+    "chapitre": "6.11"
+  },
+  {
+    "id": "C06-053",
+    "libelle": "Stolon",
+    "definition": "Tige rampante permettant multiplication végétative.",
+    "chapitre": "6.11"
+  },
+  {
+    "id": "C06-054",
+    "libelle": "Palissage",
+    "definition": "Conduite sur une structure destinée à soutenir les rameaux.",
+    "chapitre": "6.11"
+  },
+  {
+    "id": "C06-055",
+    "libelle": "Matière sèche",
+    "definition": "Masse après élimination de l'eau selon méthode définie.",
+    "chapitre": "6.06"
+  },
+  {
+    "id": "C06-056",
+    "libelle": "Redondance fonctionnelle",
+    "definition": "Présence de plusieurs organismes contribuant à une fonction.",
+    "chapitre": "6.06"
+  }
+]

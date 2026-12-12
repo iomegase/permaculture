@@ -1,0 +1,146 @@
+[
+  {
+    "id": "AF-REL-001",
+    "source_id": "AF-05-004",
+    "relation": "type_de",
+    "target_id": "AF-05-001"
+  },
+  {
+    "id": "AF-REL-002",
+    "source_id": "AF-05-002",
+    "relation": "type_de",
+    "target_id": "AF-05-001"
+  },
+  {
+    "id": "AF-REL-003",
+    "source_id": "AF-05-003",
+    "relation": "type_de",
+    "target_id": "AF-05-001"
+  },
+  {
+    "id": "AF-REL-004",
+    "source_id": "AF-05-004",
+    "relation": "mobilise",
+    "target_id": "AF-05-015"
+  },
+  {
+    "id": "AF-REL-005",
+    "source_id": "AF-05-016",
+    "relation": "modifie",
+    "target_id": "AF-05-031"
+  },
+  {
+    "id": "AF-REL-006",
+    "source_id": "AF-05-026",
+    "relation": "influence",
+    "target_id": "AF-05-029"
+  },
+  {
+    "id": "AF-REL-007",
+    "source_id": "AF-05-030",
+    "relation": "module",
+    "target_id": "AF-05-029"
+  },
+  {
+    "id": "AF-REL-008",
+    "source_id": "AF-05-024",
+    "relation": "détermine",
+    "target_id": "AF-05-025"
+  },
+  {
+    "id": "AF-REL-009",
+    "source_id": "AF-05-025",
+    "relation": "contribue",
+    "target_id": "AF-05-045"
+  },
+  {
+    "id": "AF-REL-010",
+    "source_id": "AF-05-046",
+    "relation": "influence",
+    "target_id": "AF-05-024"
+  },
+  {
+    "id": "AF-REL-011",
+    "source_id": "AF-05-034",
+    "relation": "peut_induire",
+    "target_id": "AF-05-036"
+  },
+  {
+    "id": "AF-REL-012",
+    "source_id": "AF-05-042",
+    "relation": "contribue",
+    "target_id": "AF-05-041"
+  },
+  {
+    "id": "AF-REL-013",
+    "source_id": "AF-05-038",
+    "relation": "estime",
+    "target_id": "AF-05-037"
+  },
+  {
+    "id": "AF-REL-014",
+    "source_id": "AF-05-039",
+    "relation": "paramètre",
+    "target_id": "AF-05-040"
+  },
+  {
+    "id": "AF-REL-015",
+    "source_id": "AF-05-051",
+    "relation": "caractérisée_par",
+    "target_id": "AF-05-052"
+  },
+  {
+    "id": "AF-REL-016",
+    "source_id": "AF-05-014",
+    "relation": "modifie",
+    "target_id": "AF-05-029"
+  },
+  {
+    "id": "AF-REL-017",
+    "source_id": "AF-05-053",
+    "relation": "caractérisée_par",
+    "target_id": "AF-05-044"
+  },
+  {
+    "id": "AF-REL-018",
+    "source_id": "AF-05-060",
+    "relation": "mode_nutrition",
+    "target_id": "AF-05-057"
+  },
+  {
+    "id": "AF-REL-019",
+    "source_id": "AF-05-059",
+    "relation": "peut_contenir",
+    "target_id": "AF-05-058"
+  },
+  {
+    "id": "AF-REL-020",
+    "source_id": "AF-05-062",
+    "relation": "paramètre",
+    "target_id": "AF-05-064"
+  },
+  {
+    "id": "AF-REL-021",
+    "source_id": "AF-05-068",
+    "relation": "référence",
+    "target_id": "AF-05-063"
+  },
+  {
+    "id": "AF-REL-022",
+    "source_id": "AF-05-069",
+    "relation": "mesure",
+    "target_id": "AF-05-061"
+  },
+  {
+    "id": "AF-REL-023",
+    "source_id": "AF-05-069",
+    "relation": "mesure",
+    "target_id": "AF-05-029"
+  },
+  {
+    "id": "AF-REL-024",
+    "source_id": "AF-05-010",
+    "relation": "peut_suivre",
+    "target_id": "AF-05-014"
+  }
+]

@@ -1,0 +1,8 @@
+id,status,score,coverage,conservative,missing
+A,scored,1.0,1.0,1.0,
+B,scored,1.0,1.0,1.0,
+C,scored,1.0,1.0,1.0,
+D,scored,0.8833333333333333,1.0,0.8833333333333333,
+E,indeterminate,1.0,0.65,0.65,light
+F,scored,1.0,1.0,1.0,
+G,blocked,1.0,1.0,1.0,

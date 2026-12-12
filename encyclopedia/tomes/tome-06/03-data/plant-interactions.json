@@ -1,0 +1,97 @@
+[
+  {
+    "id": "E06-004",
+    "emetteur": "Tagetes patula",
+    "cible": "Trialeurodes vaporariorum",
+    "affirmation": "Répulsion via limonène sous serre, introduction précoce",
+    "niveau_preuve": "B",
+    "source_ids": [
+      "R06-04"
+    ],
+    "donnee": "non extrait",
+    "limite": "tomate sous serre ; pas extrapolation plein air",
+    "statut": "documenté dans le contexte de la source"
+  },
+  {
+    "id": "E06-005",
+    "emetteur": "Tagetes patula",
+    "cible": "Solanum lycopersicum",
+    "affirmation": "Protection indirecte contre aleurodes dans le dispositif",
+    "niveau_preuve": "B",
+    "source_ids": [
+      "R06-04"
+    ],
+    "donnee": "non extrait",
+    "limite": "effet tardif limité ; pas Calendula",
+    "statut": "documenté dans le contexte de la source"
+  },
+  {
+    "id": "E06-006",
+    "emetteur": "Céréales et légumineuses",
+    "cible": "Système associé",
+    "affirmation": "Complémentarité dans usage de l’azote",
+    "niveau_preuve": "B",
+    "source_ids": [
+      "R06-19",
+      "R06-20"
+    ],
+    "donnee": "non extrait",
+    "limite": "pas de transfert direct garanti",
+    "statut": "documenté dans le contexte de la source"
+  },
+  {
+    "id": "E06-007",
+    "emetteur": "Couvert vivant",
+    "cible": "Arbre fruitier",
+    "affirmation": "Concurrence possible pour eau et azote",
+    "niveau_preuve": "C",
+    "source_ids": [
+      "R06-33",
+      "R06-46"
+    ],
+    "donnee": "non extrait",
+    "limite": "dépend de l’âge et du couvert",
+    "statut": "documenté dans le contexte de la source"
+  },
+  {
+    "id": "E06-008",
+    "emetteur": "Juglans nigra",
+    "cible": "Plantes voisines",
+    "affirmation": "Prudence face à la juglone, preuves paysagères discutées",
+    "niveau_preuve": "D",
+    "source_ids": [
+      "R06-17",
+      "R06-18"
+    ],
+    "donnee": "non extrait",
+    "limite": "ne pas transférer à Juglans regia",
+    "statut": "documenté dans le contexte de la source"
+  },
+  {
+    "id": "E06-009",
+    "emetteur": "Réseau mycorhizien commun",
+    "cible": "Plantes connectées",
+    "affirmation": "Transfert net bénéfique non déductible de la connexion",
+    "niveau_preuve": "C",
+    "source_ids": [
+      "R06-05",
+      "R06-45"
+    ],
+    "donnee": "non extrait",
+    "limite": "contexte forestier ; effets à démontrer",
+    "statut": "documenté dans le contexte de la source"
+  },
+  {
+    "id": "E06-010",
+    "emetteur": "Compétition et rétroaction du sol",
+    "cible": "Espèces végétales étudiées",
+    "affirmation": "Effets souvent négatifs et contextuels",
+    "niveau_preuve": "A",
+    "source_ids": [
+      "R06-47"
+    ],
+    "donnee": "38 études, 150 espèces",
+    "limite": "pas d’évaluation de chaque paire du volume",
+    "statut": "documenté dans le contexte de la source"
+  }
+]

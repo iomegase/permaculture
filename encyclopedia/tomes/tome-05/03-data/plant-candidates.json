@@ -1,0 +1,262 @@
+[
+  {
+    "id": "AF-CAND-001",
+    "taxon": "Malus domestica",
+    "partie_valorisee": "Fruits",
+    "vigilance": "Porte-greffe et pollinisateur déterminants ; lumière et aération",
+    "dimension_adulte_m": null,
+    "rendement": null,
+    "statut": "candidat; cultivar et données locales à vérifier",
+    "source_ids": "R05-14 à R05-21 pour espèces couvertes par ces guides; autres : proposition de conception"
+  },
+  {
+    "id": "AF-CAND-002",
+    "taxon": "Pyrus communis",
+    "partie_valorisee": "Fruits",
+    "vigilance": "Compatibilité greffe, floraison et conduite",
+    "dimension_adulte_m": null,
+    "rendement": null,
+    "statut": "candidat; cultivar et données locales à vérifier",
+    "source_ids": "R05-14 à R05-21 pour espèces couvertes par ces guides; autres : proposition de conception"
+  },
+  {
+    "id": "AF-CAND-003",
+    "taxon": "Prunus domestica",
+    "partie_valorisee": "Fruits",
+    "vigilance": "Cultivar, humidité, sensibilité sanitaire",
+    "dimension_adulte_m": null,
+    "rendement": null,
+    "statut": "candidat; cultivar et données locales à vérifier",
+    "source_ids": "R05-14 à R05-21 pour espèces couvertes par ces guides; autres : proposition de conception"
+  },
+  {
+    "id": "AF-CAND-004",
+    "taxon": "Cydonia oblonga",
+    "partie_valorisee": "Fruits transformés",
+    "vigilance": "Évaluer froid, sol et maladie ; sélectionner cultivar",
+    "dimension_adulte_m": null,
+    "rendement": null,
+    "statut": "candidat; cultivar et données locales à vérifier",
+    "source_ids": "R05-14 à R05-21 pour espèces couvertes par ces guides; autres : proposition de conception"
+  },
+  {
+    "id": "AF-CAND-005",
+    "taxon": "Corylus avellana",
+    "partie_valorisee": "Amandes",
+    "vigilance": "Compatibilité pollinique, drageons et largeur adulte",
+    "dimension_adulte_m": null,
+    "rendement": null,
+    "statut": "candidat; cultivar et données locales à vérifier",
+    "source_ids": "R05-14 à R05-21 pour espèces couvertes par ces guides; autres : proposition de conception"
+  },
+  {
+    "id": "AF-CAND-006",
+    "taxon": "Castanea sativa",
+    "partie_valorisee": "Châtaignes",
+    "vigilance": "Grand développement, vérifier sol et drainage, maladies",
+    "dimension_adulte_m": null,
+    "rendement": null,
+    "statut": "candidat; cultivar et données locales à vérifier",
+    "source_ids": "R05-14 à R05-21 pour espèces couvertes par ces guides; autres : proposition de conception"
+  },
+  {
+    "id": "AF-CAND-007",
+    "taxon": "Juglans regia",
+    "partie_valorisee": "Noix",
+    "vigilance": "Grande couronne selon cultivar ; compétition à mesurer",
+    "dimension_adulte_m": null,
+    "rendement": null,
+    "statut": "candidat; cultivar et données locales à vérifier",
+    "source_ids": "R05-14 à R05-21 pour espèces couvertes par ces guides; autres : proposition de conception"
+  },
+  {
+    "id": "AF-CAND-008",
+    "taxon": "Ribes nigrum",
+    "partie_valorisee": "Fruits",
+    "vigilance": "Zone lumineuse ou ombre légère à tester ; renouveler le bois",
+    "dimension_adulte_m": null,
+    "rendement": null,
+    "statut": "candidat; cultivar et données locales à vérifier",
+    "source_ids": "R05-14 à R05-21 pour espèces couvertes par ces guides; autres : proposition de conception"
+  },
+  {
+    "id": "AF-CAND-009",
+    "taxon": "Ribes rubrum",
+    "partie_valorisee": "Fruits",
+    "vigilance": "Aération, accès pour la récolte",
+    "dimension_adulte_m": null,
+    "rendement": null,
+    "statut": "candidat; cultivar et données locales à vérifier",
+    "source_ids": "R05-14 à R05-21 pour espèces couvertes par ces guides; autres : proposition de conception"
+  },
+  {
+    "id": "AF-CAND-010",
+    "taxon": "Ribes uva-crispa",
+    "partie_valorisee": "Fruits",
+    "vigilance": "Épines de certaines variétés, oïdium",
+    "dimension_adulte_m": null,
+    "rendement": null,
+    "statut": "candidat; cultivar et données locales à vérifier",
+    "source_ids": "R05-14 à R05-21 pour espèces couvertes par ces guides; autres : proposition de conception"
+  },
+  {
+    "id": "AF-CAND-011",
+    "taxon": "Vaccinium corymbosum",
+    "partie_valorisee": "Fruits",
+    "vigilance": "Sol acide compatible, drainage, eau ; lumière suffisante",
+    "dimension_adulte_m": null,
+    "rendement": null,
+    "statut": "candidat; cultivar et données locales à vérifier",
+    "source_ids": "R05-14 à R05-21 pour espèces couvertes par ces guides; autres : proposition de conception"
+  },
+  {
+    "id": "AF-CAND-012",
+    "taxon": "Rubus idaeus",
+    "partie_valorisee": "Fruits",
+    "vigilance": "Drageons, support, taille selon type fructifère",
+    "dimension_adulte_m": null,
+    "rendement": null,
+    "statut": "candidat; cultivar et données locales à vérifier",
+    "source_ids": "R05-14 à R05-21 pour espèces couvertes par ces guides; autres : proposition de conception"
+  },
+  {
+    "id": "AF-CAND-013",
+    "taxon": "Fragaria × ananassa",
+    "partie_valorisee": "Fruits",
+    "vigilance": "Lumière suffisante, stolons et renouvellement",
+    "dimension_adulte_m": null,
+    "rendement": null,
+    "statut": "candidat; cultivar et données locales à vérifier",
+    "source_ids": "R05-14 à R05-21 pour espèces couvertes par ces guides; autres : proposition de conception"
+  },
+  {
+    "id": "AF-CAND-014",
+    "taxon": "Fragaria vesca",
+    "partie_valorisee": "Fruits",
+    "vigilance": "Lisières et lumière variable ; productivité à mesurer",
+    "dimension_adulte_m": null,
+    "rendement": null,
+    "statut": "candidat; cultivar et données locales à vérifier",
+    "source_ids": "R05-14 à R05-21 pour espèces couvertes par ces guides; autres : proposition de conception"
+  },
+  {
+    "id": "AF-CAND-015",
+    "taxon": "Asparagus officinalis",
+    "partie_valorisee": "Jeunes pousses",
+    "vigilance": "Bande ouverte, peu de concurrence, récolte raisonnée",
+    "dimension_adulte_m": null,
+    "rendement": null,
+    "statut": "candidat; cultivar et données locales à vérifier",
+    "source_ids": "R05-14 à R05-21 pour espèces couvertes par ces guides; autres : proposition de conception"
+  },
+  {
+    "id": "AF-CAND-016",
+    "taxon": "Rheum rhabarbarum",
+    "partie_valorisee": "Pétioles",
+    "vigilance": "Ne pas consommer les feuilles ; eau et place",
+    "dimension_adulte_m": null,
+    "rendement": null,
+    "statut": "candidat; cultivar et données locales à vérifier",
+    "source_ids": "R05-14 à R05-21 pour espèces couvertes par ces guides; autres : proposition de conception"
+  },
+  {
+    "id": "AF-CAND-017",
+    "taxon": "Allium schoenoprasum",
+    "partie_valorisee": "Feuilles, fleurs",
+    "vigilance": "Bordure accessible, lumière et renouvellement",
+    "dimension_adulte_m": null,
+    "rendement": null,
+    "statut": "candidat; cultivar et données locales à vérifier",
+    "source_ids": "R05-14 à R05-21 pour espèces couvertes par ces guides; autres : proposition de conception"
+  },
+  {
+    "id": "AF-CAND-018",
+    "taxon": "Allium fistulosum",
+    "partie_valorisee": "Feuilles",
+    "vigilance": "Bande de récolte, éviter concurrence immédiate",
+    "dimension_adulte_m": null,
+    "rendement": null,
+    "statut": "candidat; cultivar et données locales à vérifier",
+    "source_ids": "R05-14 à R05-21 pour espèces couvertes par ces guides; autres : proposition de conception"
+  },
+  {
+    "id": "AF-CAND-019",
+    "taxon": "Thymus vulgaris",
+    "partie_valorisee": "Feuilles",
+    "vigilance": "Plein soleil, drainage ; pas sous canopée dense",
+    "dimension_adulte_m": null,
+    "rendement": null,
+    "statut": "candidat; cultivar et données locales à vérifier",
+    "source_ids": "R05-14 à R05-21 pour espèces couvertes par ces guides; autres : proposition de conception"
+  },
+  {
+    "id": "AF-CAND-020",
+    "taxon": "Melissa officinalis",
+    "partie_valorisee": "Feuilles",
+    "vigilance": "Zone accessible, contrôler semis spontanés",
+    "dimension_adulte_m": null,
+    "rendement": null,
+    "statut": "candidat; cultivar et données locales à vérifier",
+    "source_ids": "R05-14 à R05-21 pour espèces couvertes par ces guides; autres : proposition de conception"
+  },
+  {
+    "id": "AF-CAND-021",
+    "taxon": "Mentha spicata",
+    "partie_valorisee": "Feuilles",
+    "vigilance": "Confinement des rhizomes, eau suffisante",
+    "dimension_adulte_m": null,
+    "rendement": null,
+    "statut": "candidat; cultivar et données locales à vérifier",
+    "source_ids": "R05-14 à R05-21 pour espèces couvertes par ces guides; autres : proposition de conception"
+  },
+  {
+    "id": "AF-CAND-022",
+    "taxon": "Trifolium repens",
+    "partie_valorisee": "Couverture / fourrage",
+    "vigilance": "Fixation symbiotique conditionnelle ; concurrence possible",
+    "dimension_adulte_m": null,
+    "rendement": null,
+    "statut": "candidat; cultivar et données locales à vérifier",
+    "source_ids": "R05-14 à R05-21 pour espèces couvertes par ces guides; autres : proposition de conception"
+  },
+  {
+    "id": "AF-CAND-023",
+    "taxon": "Helianthus tuberosus",
+    "partie_valorisee": "Tubercules",
+    "vigilance": "Contenir l'expansion, récolte perturbant le sol",
+    "dimension_adulte_m": null,
+    "rendement": null,
+    "statut": "candidat; cultivar et données locales à vérifier",
+    "source_ids": "R05-14 à R05-21 pour espèces couvertes par ces guides; autres : proposition de conception"
+  },
+  {
+    "id": "AF-CAND-024",
+    "taxon": "Vitis vinifera",
+    "partie_valorisee": "Fruits",
+    "vigilance": "Support indépendant, lumière, taille et maladies",
+    "dimension_adulte_m": null,
+    "rendement": null,
+    "statut": "candidat; cultivar et données locales à vérifier",
+    "source_ids": "R05-14 à R05-21 pour espèces couvertes par ces guides; autres : proposition de conception"
+  },
+  {
+    "id": "AF-CAND-025",
+    "taxon": "Actinidia arguta",
+    "partie_valorisee": "Fruits",
+    "vigilance": "Support robuste, pollinisation, vigueur",
+    "dimension_adulte_m": null,
+    "rendement": null,
+    "statut": "candidat; cultivar et données locales à vérifier",
+    "source_ids": "R05-14 à R05-21 pour espèces couvertes par ces guides; autres : proposition de conception"
+  },
+  {
+    "id": "AF-CAND-026",
+    "taxon": "Cornus mas",
+    "partie_valorisee": "Fruits mûrs",
+    "vigilance": "Arbuste ou petit arbre ; évaluer cultivar et récolte",
+    "dimension_adulte_m": null,
+    "rendement": null,
+    "statut": "candidat; cultivar et données locales à vérifier",
+    "source_ids": "R05-14 à R05-21 pour espèces couvertes par ces guides; autres : proposition de conception"
+  }
+]

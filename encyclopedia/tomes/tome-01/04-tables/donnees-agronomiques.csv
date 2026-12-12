@@ -1,0 +1,8 @@
+id,source_id,indicator,value,unit,uncertainty,uncertainty_type,method,population,geography,period,soil_type,climate,n,value_type,publication_year
+PC-T01-O001,F08,"Stock C, sites permaculturels",87,Mg C/ha,9,erreur standard,"moyenne prédite par modèle, sol 0–30 cm",9 sites appariés,Allemagne et Luxembourg,2019–2021,,,9,mesure agrégée modélisée,2024
+PC-T01-O002,F08,"Stock C, témoins",68,Mg C/ha,8,erreur standard,"moyenne prédite par modèle, sol 0–30 cm",témoins locaux appariés,Allemagne et Luxembourg,2019–2021,,,9,mesure agrégée modélisée,2024
+PC-T01-O003,F08,Masse volumique apparente — permaculture,1.08,g/cm³,0.05,erreur standard,"moyenne prédite par modèle, sol 10–30 cm",9 sites appariés,Allemagne et Luxembourg,2019–2021,,,9,mesure agrégée modélisée,2024
+PC-T01-O004,F08,Masse volumique apparente — témoin,1.36,g/cm³,0.05,erreur standard,"moyenne prédite par modèle, sol 10–30 cm",9 sites appariés,Allemagne et Luxembourg,2019–2021,,,9,mesure agrégée modélisée,2024
+PC-T01-O005,F08,Abondance des vers de terre — permaculture,153,individus/m²,57,erreur standard,moyenne prédite par modèle,9 sites appariés,Allemagne et Luxembourg,2019–2021,,,9,mesure agrégée modélisée,2024
+PC-T01-O006,F08,Abondance des vers de terre — témoin,51,individus/m²,21,erreur standard,moyenne prédite par modèle,9 sites appariés,Allemagne et Luxembourg,2019–2021,,,9,mesure agrégée modélisée,2024
+PC-T01-O007,F14,Écart de rendement biologique/conventionnel,-19.2,%,,"intervalle crédible 95 % : −22,9 à −15,5 %",méta-analyse ; estimation relative,comparaisons agronomiques synthétisées,multi-pays,,,,,estimation issue de méta-analyse,2015

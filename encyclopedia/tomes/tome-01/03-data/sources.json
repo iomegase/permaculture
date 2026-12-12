@@ -1,0 +1,316 @@
+[
+  {
+    "id": "F01",
+    "auteurs": "Ferguson & Lovell (2014)",
+    "titre": "Permaculture for agroecology: design, movement, practice, and worldview. A review",
+    "url": "https://doi.org/10.1007/s13593-013-0181-6",
+    "acces_limites": "Revue ; accès à la notice et extraits ; littérature anglophone et hétérogénéité des définitions",
+    "date_verification": "2026-12-10",
+    "licence": "Métadonnées et synthèse originale ; droits de réutilisation des contenus non audités.",
+    "verification_lot": "notice/extraits consultés dans ce lot"
+  },
+  {
+    "id": "F02",
+    "auteurs": "Permaculture Association",
+    "titre": "Principles",
+    "url": "https://www.permaculture.org.uk/knowledgebase/ethics",
+    "acces_limites": "Source historique et pédagogique ; pas une validation expérimentale",
+    "date_verification": "2026-12-10",
+    "licence": "Métadonnées et synthèse originale ; droits de réutilisation des contenus non audités.",
+    "verification_lot": "notice/extraits consultés dans ce lot"
+  },
+  {
+    "id": "F03",
+    "auteurs": "Krebs & Bach (2018)",
+    "titre": "Permaculture—Scientific Evidence of Principles for the Agroecological Design of Farming Systems",
+    "url": "https://doi.org/10.3390/su10093218",
+    "acces_limites": "Revue narrative ; pratiques et principes, pas validation de systèmes complets",
+    "date_verification": "2026-12-10",
+    "licence": "Métadonnées et synthèse originale ; droits de réutilisation des contenus non audités.",
+    "verification_lot": "notice/extraits consultés dans ce lot"
+  },
+  {
+    "id": "F04",
+    "auteurs": "Holling (1973)",
+    "titre": "Resilience and Stability of Ecological Systems",
+    "url": "https://doi.org/10.1146/annurev.es.04.110173.000245",
+    "acces_limites": "Article conceptuel ; notice et extraits",
+    "date_verification": "2026-12-10",
+    "licence": "Métadonnées et synthèse originale ; droits de réutilisation des contenus non audités.",
+    "verification_lot": "notice/extraits consultés dans ce lot"
+  },
+  {
+    "id": "F05",
+    "auteurs": "OpenStax (2018)",
+    "titre": "Biology 2e, 46.3 Biogeochemical Cycles",
+    "url": "https://openstax.org/books/biology-2e/pages/46-3-biogeochemical-cycles",
+    "acces_limites": "Manuel pédagogique ; mécanismes généraux",
+    "date_verification": "2026-12-10",
+    "licence": "Métadonnées et synthèse originale ; droits de réutilisation des contenus non audités.",
+    "verification_lot": "notice/extraits consultés dans ce lot"
+  },
+  {
+    "id": "F06",
+    "auteurs": "FAO",
+    "titre": "The 10 Elements of Agroecology",
+    "url": "https://www.fao.org/agroecology/in-action/detail/the-10-elements-of-agroecology-enabling-transitions-to-sustainable-agriculture-and-food-systems/en",
+    "acces_limites": "Cadre institutionnel, non essai expérimental",
+    "date_verification": "2026-12-10",
+    "licence": "Métadonnées et synthèse originale ; droits de réutilisation des contenus non audités.",
+    "verification_lot": "notice/extraits consultés dans ce lot"
+  },
+  {
+    "id": "F07",
+    "auteurs": "Tamburini et al. (2020)",
+    "titre": "Agricultural diversification promotes multiple ecosystem services without compromising yield",
+    "url": "https://doi.org/10.1126/sciadv.aba1715",
+    "acces_limites": "Méta-analyse de second ordre ; résultats agrégés, systèmes hétérogènes ; résumé et extraits consultés",
+    "date_verification": "2026-12-10",
+    "licence": "Métadonnées et synthèse originale ; droits de réutilisation des contenus non audités.",
+    "verification_lot": "notice/extraits consultés dans ce lot"
+  },
+  {
+    "id": "F08",
+    "auteurs": "Reiff et al. (2024)",
+    "titre": "Permaculture enhances carbon stocks, soil quality and biodiversity in Central Europe",
+    "url": "https://doi.org/10.1038/s43247-024-01405-8",
+    "acces_limites": "Article accessible ; méthodes, résultats et figures décrites consultés ; neuf sites appariés sans randomisation.",
+    "date_verification": "2026-12-10",
+    "licence": "Métadonnées et synthèse originale ; droits de réutilisation des contenus non audités.",
+    "verification_lot": "notice/extraits consultés dans ce lot"
+  },
+  {
+    "id": "F09",
+    "auteurs": "Union européenne (2018)",
+    "titre": "Règlement (UE) 2018/848 relatif à la production biologique",
+    "url": "https://eur-lex.europa.eu/eli/reg/2018/848/oj/fra",
+    "acces_limites": "Texte officiel ; vérifier version consolidée applicable",
+    "date_verification": "2026-12-10",
+    "licence": "Métadonnées et synthèse originale ; droits de réutilisation des contenus non audités.",
+    "verification_lot": "notice/extraits consultés dans ce lot"
+  },
+  {
+    "id": "F10",
+    "auteurs": "David Holmgren / Permaculture Principles",
+    "titre": "The 12 Permaculture Design Principles",
+    "url": "https://www.permacultureprinciples.com/fr/fr_principles.php",
+    "acces_limites": "Source de référence des principes ; notice consultée, non preuve expérimentale",
+    "date_verification": "2026-12-10",
+    "licence": "Synthèse originale et métadonnées ; droits de réutilisation des contenus externes à examiner.",
+    "verification_lot": "notice/extraits consultés dans ce lot"
+  },
+  {
+    "id": "F11",
+    "auteurs": "Tilman, Reich & Knops (2006)",
+    "titre": "Biodiversity and ecosystem stability in a decade-long grassland experiment. Nature 441, 629–632",
+    "url": "https://doi.org/10.1038/nature04742",
+    "acces_limites": "Notice et résumé consultés ; essai de prairie, non extrapolable directement à un verger",
+    "date_verification": "2026-12-10",
+    "licence": "Synthèse originale et métadonnées ; droits de réutilisation des contenus externes à examiner.",
+    "verification_lot": "notice/extraits consultés dans ce lot"
+  },
+  {
+    "id": "F12",
+    "auteurs": "Connell & Slatyer (1977)",
+    "titre": "Mechanisms of Succession in Natural Communities and Their Role in Community Stability and Organization. The American Naturalist",
+    "url": "https://doi.org/10.1086/283241",
+    "acces_limites": "Notice consultée ; cadre conceptuel, pas prédiction locale",
+    "date_verification": "2026-12-10",
+    "licence": "Synthèse originale et métadonnées ; droits de réutilisation des contenus externes à examiner.",
+    "verification_lot": "notice/extraits consultés dans ce lot"
+  },
+  {
+    "id": "F13",
+    "auteurs": "Forte Taylor, Clark & Malard-Adam (2025)",
+    "titre": "Assessment of permaculture integration into gray and mainstream scientific literature in four languages. A review. Agronomy for Sustainable Development 45, 36",
+    "url": "https://doi.org/10.1007/s13593-025-01017-2",
+    "acces_limites": "Article accessible ; sections et limites consultées ; analyse bibliographique",
+    "date_verification": "2026-12-10",
+    "licence": "Synthèse originale et métadonnées ; droits de réutilisation des contenus externes à examiner.",
+    "verification_lot": "notice/extraits consultés dans ce lot"
+  },
+  {
+    "id": "F14",
+    "auteurs": "Ponisio et al. (2015)",
+    "titre": "Diversification practices reduce organic to conventional yield gap. Proceedings of the Royal Society B",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25621333/",
+    "acces_limites": "Résumé indexé consulté ; accès direct bloqué ; détails statistiques à vérifier",
+    "date_verification": "2026-12-10",
+    "licence": "Synthèse originale et métadonnées ; droits de réutilisation des contenus externes à examiner.",
+    "verification_lot": "notice/extraits consultés dans ce lot"
+  },
+  {
+    "id": "F15",
+    "auteurs": "Newton et al. (2020)",
+    "titre": "What Is Regenerative Agriculture? A Review of Scholar and Practitioner Definitions Based on Processes and Outcomes. Frontiers in Sustainable Food Systems",
+    "url": "https://doi.org/10.3389/fsufs.2020.577723",
+    "acces_limites": "Notice et extraits ; revue des définitions",
+    "date_verification": "2026-12-10",
+    "licence": "Synthèse originale et métadonnées ; droits de réutilisation des contenus externes à examiner.",
+    "verification_lot": "notice/extraits consultés dans ce lot"
+  },
+  {
+    "id": "F16",
+    "auteurs": "Santoni et al. (2022)",
+    "titre": "A review of scientific research on biodynamic agriculture. Organic Agriculture 12, 373–396",
+    "url": "https://doi.org/10.1007/s13165-022-00394-2",
+    "acces_limites": "Article accessible ; extraits méthodes et discussion consultés ; résultats hétérogènes",
+    "date_verification": "2026-12-10",
+    "licence": "Synthèse originale et métadonnées ; droits de réutilisation des contenus externes à examiner.",
+    "verification_lot": "notice/extraits consultés dans ce lot"
+  },
+  {
+    "id": "F17",
+    "auteurs": "Mollison & Holmgren (1978)",
+    "titre": "Permaculture 1: A Perennial Agricultural System for Human Settlements",
+    "url": "https://books.google.com/books/about/Permaculture_1.html?id=kPWuQAAACAAJ",
+    "acces_limites": "Notice bibliographique vérifiée ; ouvrage non lu intégralement",
+    "date_verification": "2026-12-10",
+    "licence": "Métadonnées bibliographiques et synthèse originale ; licence du texte intégral non auditée.",
+    "type": "historique",
+    "verification_lot": "notice/extraits consultés dans ce lot"
+  },
+  {
+    "id": "F18",
+    "auteurs": "Fukuoka (1975 ; traduction anglaise 1978)",
+    "titre": "The One-Straw Revolution: An Introduction to Natural Farming",
+    "url": "https://ndlsearch.ndl.go.jp/en/books/R100000136-I1971712334752194487",
+    "acces_limites": "Notice de bibliothèque nationale ; ouvrage non lu intégralement",
+    "date_verification": "2026-12-10",
+    "licence": "Métadonnées bibliographiques et synthèse originale ; licence du texte intégral non auditée.",
+    "type": "historique",
+    "verification_lot": "notice/extraits consultés dans ce lot"
+  },
+  {
+    "id": "F19",
+    "auteurs": "Wezel et al. (2009)",
+    "titre": "Agroecology as a science, a movement and a practice. A review. Agronomy for Sustainable Development 29, 503–515",
+    "url": "https://doi.org/10.1051/agro/2009004",
+    "acces_limites": "Notice et résumé consultés ; revue historique",
+    "date_verification": "2026-12-10",
+    "licence": "Métadonnées bibliographiques et synthèse originale ; licence du texte intégral non auditée.",
+    "type": "revue",
+    "verification_lot": "notice/extraits consultés dans ce lot"
+  },
+  {
+    "id": "F20",
+    "auteurs": "Isbell et al. (2015)",
+    "titre": "Biodiversity increases the resistance of ecosystem productivity to climate extremes. Nature 526, 574–577",
+    "url": "https://doi.org/10.1038/nature15374",
+    "acces_limites": "Notice, résumé et synthèse éditoriale ; 46 expériences de prairie, pas un essai maraîcher",
+    "date_verification": "2026-12-10",
+    "licence": "Métadonnées bibliographiques et synthèse originale ; licence du texte intégral non auditée.",
+    "type": "synthèse expérimentale",
+    "verification_lot": "notice/extraits consultés dans ce lot"
+  },
+  {
+    "id": "F21",
+    "auteurs": "Scheffer et al. (2001)",
+    "titre": "Catastrophic shifts in ecosystems. Nature 413, 591–596",
+    "url": "https://doi.org/10.1038/35098000",
+    "acces_limites": "Notice et extraits ; synthèse conceptuelle",
+    "date_verification": "2026-12-10",
+    "licence": "Métadonnées bibliographiques et synthèse originale ; licence du texte intégral non auditée.",
+    "type": "revue",
+    "verification_lot": "notice/extraits consultés dans ce lot"
+  },
+  {
+    "id": "F22",
+    "auteurs": "Beillouin et al. (2021)",
+    "titre": "Positive but variable effects of crop diversification on biodiversity and ecosystem services. Global Change Biology",
+    "url": "https://doi.org/10.1111/gcb.15747",
+    "acces_limites": "Résumé consulté ; 95 méta-analyses, hétérogénéité et chevauchement possibles",
+    "date_verification": "2026-12-10",
+    "licence": "Métadonnées bibliographiques et synthèse originale ; licence du texte intégral non auditée.",
+    "type": "synthèse de méta-analyses",
+    "verification_lot": "notice/extraits consultés dans ce lot"
+  },
+  {
+    "id": "F23",
+    "auteurs": "Dainese et al. (2019)",
+    "titre": "A global synthesis reveals biodiversity-mediated benefits for crop production. Science Advances",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31663019/",
+    "acces_limites": "Résumé et extraits consultés ; 89 études, 1 475 sites ; analyses de relations entre variables",
+    "date_verification": "2026-12-10",
+    "licence": "Métadonnées bibliographiques et synthèse originale ; licence du texte intégral non auditée.",
+    "type": "synthèse",
+    "verification_lot": "notice/extraits consultés dans ce lot"
+  },
+  {
+    "id": "F24",
+    "auteurs": "Mead & Willey (1980)",
+    "titre": "The concept of a land equivalent ratio and advantages in yields from intercropping. Experimental Agriculture 16, 217–228",
+    "url": "https://doi.org/10.1017/S0014479700010978",
+    "acces_limites": "Notice et résumé ; définition et cadre de comparaison du LER",
+    "date_verification": "2026-12-10",
+    "licence": "Métadonnées bibliographiques et synthèse originale ; licence du texte intégral non auditée.",
+    "type": "méthodologie",
+    "verification_lot": "notice/extraits consultés dans ce lot"
+  },
+  {
+    "id": "F25",
+    "auteurs": "INRAE (2023)",
+    "titre": "Protéger les cultures par la diversité végétale",
+    "url": "https://www.inrae.fr/actualites/proteger-cultures-diversite-vegetale",
+    "acces_limites": "Notice de l’expertise collective ; rapport complet non exploité",
+    "date_verification": "2026-12-10",
+    "licence": "Métadonnées bibliographiques et synthèse originale ; licence du texte intégral non auditée.",
+    "type": "expertise collective",
+    "verification_lot": "notice/extraits consultés dans ce lot"
+  },
+  {
+    "id": "F26",
+    "auteurs": "Allen, Pereira, Raes & Smith (1998)",
+    "titre": "Crop evapotranspiration — Guidelines for computing crop water requirements. FAO Irrigation and Drainage Paper 56, chapitre 5",
+    "url": "https://www.fao.org/4/X0490E/x0490e0a.htm",
+    "acces_limites": "Chapitre de méthode accessible ; coefficient cultural sous conditions standard",
+    "date_verification": "2026-12-10",
+    "licence": "Métadonnées bibliographiques et synthèse originale ; licence du texte intégral non auditée.",
+    "type": "manuel technique",
+    "verification_lot": "notice/extraits consultés dans ce lot"
+  },
+  {
+    "id": "F27",
+    "auteurs": "Loreau & Hector (2001)",
+    "titre": "Partitioning selection and complementarity in biodiversity experiments. Nature 412, 72–76",
+    "url": "https://doi.org/10.1038/35083573",
+    "acces_limites": "Notice et résumé ; méthode de partition des effets dans les expériences de biodiversité",
+    "date_verification": "2026-12-10",
+    "licence": "Métadonnées bibliographiques et synthèse originale ; licence du texte intégral non auditée.",
+    "type": "étude et méthode",
+    "verification_lot": "notice/extraits consultés dans ce lot"
+  },
+  {
+    "id": "F28",
+    "auteurs": "Raveloraitiana & Wanger (2026)",
+    "titre": "Long-term agricultural diversification increases financial profitability, biodiversity, and ecosystem services: a second-order meta-analysis. Nature Communications 17, 1016",
+    "url": "https://doi.org/10.1038/s41467-025-67757-7",
+    "acces_limites": "Résumé, résultats et méthodes consultés ; durée estimée pour certaines données, déséquilibre géographique",
+    "date_verification": "2026-12-10",
+    "licence": "Métadonnées bibliographiques et synthèse originale ; licence du texte intégral non auditée.",
+    "type": "synthèse de méta-analyses",
+    "verification_lot": "notice/extraits consultés dans ce lot"
+  },
+  {
+    "id": "F29",
+    "auteurs": "Seufert, Ramankutty & Foley (2012)",
+    "titre": "Comparing the yields of organic and conventional agriculture. Nature 485, 229–232",
+    "url": "https://doi.org/10.1038/nature11069",
+    "acces_limites": "Notice et résumé consultés ; comparaison de rendements, contextes variables",
+    "date_verification": "2026-12-10",
+    "licence": "Métadonnées bibliographiques et synthèse originale ; licence du texte intégral non auditée.",
+    "type": "méta-analyse",
+    "verification_lot": "notice/extraits consultés dans ce lot"
+  },
+  {
+    "id": "F30",
+    "auteurs": "Tuck et al. (2014)",
+    "titre": "Land-use intensity and the effects of organic farming on biodiversity: a hierarchical meta-analysis. Journal of Applied Ecology 51, 746–755",
+    "url": "https://doi.org/10.1111/1365-2664.12219",
+    "acces_limites": "Notice et extraits consultés ; effets par taxon et contexte paysager",
+    "date_verification": "2026-12-10",
+    "licence": "Métadonnées bibliographiques et synthèse originale ; licence du texte intégral non auditée.",
+    "type": "méta-analyse",
+    "verification_lot": "notice/extraits consultés dans ce lot"
+  }
+]

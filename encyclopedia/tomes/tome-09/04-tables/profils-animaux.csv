@@ -1,0 +1,9 @@
+id,nom,taxon,chapitre,ressources,fonctions,risques,source_ids,surface_universelle_m2,ration_prescriptive
+A09-01,Poule,Gallus gallus domesticus,9.16,Aliment complet adapté à la ponte,"Œufs, grattage","Prédation, IAHP, lésions","[""S09-20"", ""S09-21"", ""S09-45""]",,
+A09-02,Canard,Anas platyrhynchos domesticus / Cairina moschata domestica,9.17,"Ration palmipèdes, eau comportementale",Recherche d’invertébrés,"Boue, IAHP, dégâts","[""S09-23"", ""S09-24""]",,
+A09-03,Oie,Anser anser domesticus (exemple),9.18,Herbe et ration complémentaire adaptée,Pâturage herbacé,"Dégâts, territorialité","[""S09-23"", ""S09-24""]",,
+A09-04,Mouton,Ovis aries,9.19,Fourrage adapté au stade,Pâturage,"Parasites, cuivre, boiteries","[""S09-19"", ""S09-25""]",,
+A09-05,Chèvre,Capra hircus,9.20,Fourrage et broutage compatibles,Broutage ligneux,"Dégâts aux arbres, parasites","[""S09-19"", ""S09-26""]",,
+A09-06,Âne,Equus asinus,9.21,Fourrage fibreux peu énergétique,Pâturage,"Fourbure, hyperlipémie, pieds","[""S09-27"", ""S09-36""]",,
+A09-07,Lapin,Oryctolagus cuniculus,9.22,Fibres et ration adaptée,"Production, déjections","Transit, chaleur, maladies virales","[""S09-28"", ""S09-29""]",,
+A09-08,Abeille mellifère,Apis mellifera,9.23,"Nectar, pollen, eau, réserves","Pollinisation, miel","Varroa, compétition, piqûres","[""S09-30"", ""S09-31"", ""S09-32"", ""S09-44""]",,

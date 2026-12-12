@@ -1,0 +1,122 @@
+[
+  {
+    "id": "REL06-001",
+    "source": "C06-001",
+    "cible": "C06-004",
+    "relation": "requiert"
+  },
+  {
+    "id": "REL06-002",
+    "source": "C06-004",
+    "cible": "C06-006",
+    "relation": "utilise"
+  },
+  {
+    "id": "REL06-003",
+    "source": "C06-002",
+    "cible": "C06-010",
+    "relation": "comprend"
+  },
+  {
+    "id": "REL06-004",
+    "source": "C06-002",
+    "cible": "C06-007",
+    "relation": "comprend"
+  },
+  {
+    "id": "REL06-005",
+    "source": "C06-003",
+    "cible": "C06-031",
+    "relation": "influence"
+  },
+  {
+    "id": "REL06-006",
+    "source": "C06-009",
+    "cible": "C06-051",
+    "relation": "influence"
+  },
+  {
+    "id": "REL06-007",
+    "source": "C06-014",
+    "cible": "C06-015",
+    "relation": "permet_calcul"
+  },
+  {
+    "id": "REL06-008",
+    "source": "C06-012",
+    "cible": "C06-017",
+    "relation": "permet_calcul"
+  },
+  {
+    "id": "REL06-009",
+    "source": "C06-005",
+    "cible": "C06-021",
+    "relation": "prend_en_compte"
+  },
+  {
+    "id": "REL06-010",
+    "source": "C06-018",
+    "cible": "C06-019",
+    "relation": "permet_calcul"
+  },
+  {
+    "id": "REL06-011",
+    "source": "C06-023",
+    "cible": "C06-021",
+    "relation": "contribue"
+  },
+  {
+    "id": "REL06-012",
+    "source": "C06-028",
+    "cible": "C06-027",
+    "relation": "conditionne"
+  },
+  {
+    "id": "REL06-013",
+    "source": "C06-029",
+    "cible": "C06-030",
+    "relation": "peut_participer"
+  },
+  {
+    "id": "REL06-014",
+    "source": "C06-024",
+    "cible": "C06-025",
+    "relation": "exemple_hypothese"
+  },
+  {
+    "id": "REL06-015",
+    "source": "C06-033",
+    "cible": "C06-035",
+    "relation": "requiert"
+  },
+  {
+    "id": "REL06-016",
+    "source": "C06-035",
+    "cible": "C06-032",
+    "relation": "conditionne"
+  },
+  {
+    "id": "REL06-017",
+    "source": "C06-043",
+    "cible": "C06-042",
+    "relation": "pondere"
+  },
+  {
+    "id": "REL06-018",
+    "source": "C06-044",
+    "cible": "C06-045",
+    "relation": "conditionne"
+  },
+  {
+    "id": "REL06-019",
+    "source": "C06-049",
+    "cible": "C06-048",
+    "relation": "aide_eviter"
+  },
+  {
+    "id": "REL06-020",
+    "source": "C06-050",
+    "cible": "C06-001",
+    "relation": "revoit"
+  }
+]

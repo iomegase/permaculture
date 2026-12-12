@@ -1,0 +1,3 @@
+# Provenance et réutilisation
+
+Résultats agrégés de Basche et DeLonge (2019), R04-14, article sous Creative Commons Attribution, attribution requise. Paramètres indicatifs FAO 56, tableau 22, R04-01; consulter la licence du diffuseur avant une redistribution substantielle. Pas de reproduction de tableaux complets externes, ni d’illustrations externes. Figures originales, exemple de terrain et série de simulation produits pour ce volume. Les sources réglementaires doivent être vérifiées à la date et au lieu de décision. Les métadonnées IGN proviennent de fiches publiques; aucun MNT réel n’est redistribué. Les conditions de réutilisation des autres ressources sont indiquées ou à vérifier dans sources.json.

@@ -1,0 +1,126 @@
+[
+  {
+    "id": "A08-001",
+    "affirmation": "PTI et ETI se renforcent mutuellement dans les systèmes expérimentaux étudiés.",
+    "niveau_preuve": "B",
+    "chapitre": "8.05",
+    "sources": [
+      "R08-12",
+      "R08-13"
+    ],
+    "limites": "Résultats mécanistiques ; modèles végétaux et agents spécifiques."
+  },
+  {
+    "id": "A08-002",
+    "affirmation": "Le NHP participe à l’immunité systémique.",
+    "niveau_preuve": "B",
+    "chapitre": "8.06",
+    "sources": [
+      "R08-14",
+      "R08-15"
+    ],
+    "limites": "Arabidopsis principalement ; ne détermine pas une dose agronomique."
+  },
+  {
+    "id": "A08-003",
+    "affirmation": "Des microorganismes bénéfiques peuvent induire une résistance systémique.",
+    "niveau_preuve": "B",
+    "chapitre": "8.06",
+    "sources": [
+      "R08-16"
+    ],
+    "limites": "Dépend des souches, plantes et agents."
+  },
+  {
+    "id": "A08-004",
+    "affirmation": "Le chitosane a été étudié en stratégies de gestion du mildiou de la vigne.",
+    "niveau_preuve": "B",
+    "chapitre": "8.10",
+    "sources": [
+      "R08-18"
+    ],
+    "limites": "Essai de cinq ans ; pas de transfert universel."
+  },
+  {
+    "id": "A08-005",
+    "affirmation": "La diversification agricole améliore en moyenne plusieurs services sans baisse moyenne détectée du rendement.",
+    "niveau_preuve": "A",
+    "chapitre": "8.13",
+    "sources": [
+      "R08-41"
+    ],
+    "limites": "Synthèse de second ordre ; hétérogénéité."
+  },
+  {
+    "id": "A08-006",
+    "affirmation": "La richesse des organismes fournisseurs de services est associée à des bénéfices productifs.",
+    "niveau_preuve": "A",
+    "chapitre": "8.13",
+    "sources": [
+      "R08-40"
+    ],
+    "limites": "Relations agrégées ; ne prédit pas un rendement individuel."
+  },
+  {
+    "id": "A08-007",
+    "affirmation": "La composition paysagère ne prédit pas uniformément la suppression des ravageurs.",
+    "niveau_preuve": "A",
+    "chapitre": "8.13",
+    "sources": [
+      "R08-42"
+    ],
+    "limites": "Hétérogénéité entre cultures, régions et ravageurs."
+  },
+  {
+    "id": "A08-008",
+    "affirmation": "Les visites d’insectes sauvages sont positivement associées à la nouaison.",
+    "niveau_preuve": "A",
+    "chapitre": "8.14",
+    "sources": [
+      "R08-43"
+    ],
+    "limites": "41 systèmes ; association et facteurs confondants possibles."
+  },
+  {
+    "id": "A08-009",
+    "affirmation": "Les bandes fleuries ont amélioré en moyenne le service de régulation de 16 %.",
+    "niveau_preuve": "A",
+    "chapitre": "8.14",
+    "sources": [
+      "R08-44"
+    ],
+    "limites": "Variable de service ; pas un rendement."
+  },
+  {
+    "id": "A08-010",
+    "affirmation": "Des bandes florales ciblées ont réduit les larves et dégâts du criocère dans le dispositif étudié.",
+    "niveau_preuve": "B",
+    "chapitre": "8.14",
+    "sources": [
+      "R08-45"
+    ],
+    "limites": "Blé suisse ; 10 champs avec bandes et 15 témoins."
+  },
+  {
+    "id": "A08-011",
+    "affirmation": "L’activité in vitro d’un extrait ne démontre ni efficacité au champ ni innocuité.",
+    "niveau_preuve": "B",
+    "chapitre": "8.10",
+    "sources": [
+      "R08-17",
+      "R08-25"
+    ],
+    "limites": "Principe méthodologique ; substances très différentes."
+  },
+  {
+    "id": "A08-012",
+    "affirmation": "Un symptôme visuel n’identifie pas nécessairement son agent causal.",
+    "niveau_preuve": "B",
+    "chapitre": "8.04",
+    "sources": [
+      "R08-01",
+      "R08-06"
+    ],
+    "limites": "Analyses complémentaires selon le cas."
+  }
+]

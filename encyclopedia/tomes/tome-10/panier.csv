@@ -1,0 +1,8 @@
+﻿produit,surface_nette_m2,rendement_brut_kg_m2,fraction_utile,coefficient_transformation,kcal_kg_final,proteines_g_kg_final,lipides_g_kg_final,masse_finale_kg,energie_kcal,proteines_kg,lipides_kg
+Céréales sèches,600,0.4,0.85,1,3400,110,20,204.0,693600.0,22.44,4.08
+Légumineuses sèches,400,0.18,0.85,1,3400,230,15,61.199999999999996,208080.0,14.075999999999999,0.9179999999999999
+Pommes de terre,250,2.5,0.8,1,770,20,1,500.0,385000.0,10.0,0.5
+Oléagineux → huile,500,0.2,0.95,0.26599999999999996,9000,0,1000,25.269999999999996,227429.99999999997,0.0,25.269999999999996
+Légumes divers,350,2,0.8,1,350,15,2,560.0,196000.0,8.4,1.12
+Fruits frais,250,1.2,0.8,1,500,5,2,240.0,120000.0,1.2,0.48
+Noix décortiquées,250,0.15,0.75,1,6500,150,650,28.125,182812.5,4.21875,18.28125

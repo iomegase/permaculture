@@ -1,0 +1,284 @@
+[
+  {
+    "feuille": "Planches",
+    "cellule": "B11",
+    "valeur": 17.05,
+    "attendu": 17.05
+  },
+  {
+    "feuille": "Planches",
+    "cellule": "B12",
+    "valeur": 24,
+    "attendu": 24
+  },
+  {
+    "feuille": "Planches",
+    "cellule": "B13",
+    "valeur": 240,
+    "attendu": 240
+  },
+  {
+    "feuille": "Planches",
+    "cellule": "B14",
+    "valeur": 409.20000000000005,
+    "attendu": 409.2
+  },
+  {
+    "feuille": "Planches",
+    "cellule": "B15",
+    "valeur": 58.65102639296187,
+    "attendu": 58.65102639296188
+  },
+  {
+    "feuille": "Paillage",
+    "cellule": "B11",
+    "valeur": 5,
+    "attendu": 5
+  },
+  {
+    "feuille": "Paillage",
+    "cellule": "B12",
+    "valeur": 500,
+    "attendu": 500
+  },
+  {
+    "feuille": "Paillage",
+    "cellule": "B13",
+    "valeur": 3000,
+    "attendu": 3000
+  },
+  {
+    "feuille": "Paillage",
+    "cellule": "B14",
+    "valeur": 300,
+    "attendu": 300
+  },
+  {
+    "feuille": "Paillage",
+    "cellule": "B15",
+    "valeur": 660,
+    "attendu": 660
+  },
+  {
+    "feuille": "Semis",
+    "cellule": "B10",
+    "valeur": 581,
+    "attendu": 581
+  },
+  {
+    "feuille": "Semis",
+    "cellule": "B11",
+    "valeur": 7,
+    "attendu": 7
+  },
+  {
+    "feuille": "Couverts",
+    "cellule": "B9",
+    "valeur": 75,
+    "attendu": 75
+  },
+  {
+    "feuille": "Couverts",
+    "cellule": "B10",
+    "valeur": 45,
+    "attendu": 45
+  },
+  {
+    "feuille": "Couverts",
+    "cellule": "B11",
+    "valeur": 30,
+    "attendu": 30
+  },
+  {
+    "feuille": "Couverts",
+    "cellule": "B12",
+    "valeur": 26.25,
+    "attendu": 26.25
+  },
+  {
+    "feuille": "Couverts",
+    "cellule": "B13",
+    "valeur": 48.75,
+    "attendu": 48.75
+  },
+  {
+    "feuille": "Bilan N-P",
+    "cellule": "B14",
+    "valeur": 60,
+    "attendu": 60
+  },
+  {
+    "feuille": "Bilan N-P",
+    "cellule": "B15",
+    "valeur": 1.2375,
+    "attendu": 1.2375
+  },
+  {
+    "feuille": "Bilan N-P",
+    "cellule": "B16",
+    "valeur": 48.484848484848484,
+    "attendu": 48.484848484848484
+  },
+  {
+    "feuille": "Bilan N-P",
+    "cellule": "B17",
+    "valeur": 106.66666666666667,
+    "attendu": 106.66666666666667
+  },
+  {
+    "feuille": "Bilan N-P",
+    "cellule": "B18",
+    "valeur": 9.09090909090909,
+    "attendu": 9.09090909090909
+  },
+  {
+    "feuille": "Bilan N-P",
+    "cellule": "B19",
+    "valeur": 9.09090909090909,
+    "attendu": 9.09090909090909
+  },
+  {
+    "feuille": "Bilan N-P",
+    "cellule": "B20",
+    "valeur": 11.25,
+    "attendu": 11.25
+  },
+  {
+    "feuille": "Bilan N-P",
+    "cellule": "B21",
+    "valeur": 48.75,
+    "attendu": 48.75
+  },
+  {
+    "feuille": "Compost",
+    "cellule": "B14",
+    "valeur": 160,
+    "attendu": 160
+  },
+  {
+    "feuille": "Compost",
+    "cellule": "B15",
+    "valeur": 69.75,
+    "attendu": 69.75
+  },
+  {
+    "feuille": "Compost",
+    "cellule": "B16",
+    "valeur": 2.3,
+    "attendu": 2.3
+  },
+  {
+    "feuille": "Compost",
+    "cellule": "B17",
+    "valeur": 30.326086956521742,
+    "attendu": 30.326086956521742
+  },
+  {
+    "feuille": "Compost",
+    "cellule": "B18",
+    "valeur": 240,
+    "attendu": 240
+  },
+  {
+    "feuille": "Compost",
+    "cellule": "B19",
+    "valeur": 60,
+    "attendu": 60
+  },
+  {
+    "feuille": "Compost",
+    "cellule": "B20",
+    "valeur": 21.05263157894737,
+    "attendu": 21.05263157894737
+  },
+  {
+    "feuille": "Climat",
+    "cellule": "B9",
+    "valeur": 2.338281270927446,
+    "attendu": 2.338281270927446
+  },
+  {
+    "feuille": "Climat",
+    "cellule": "B10",
+    "valeur": 0.4676562541854891,
+    "attendu": 0.46765625418548923
+  },
+  {
+    "feuille": "Climat",
+    "cellule": "B11",
+    "valeur": 7.2,
+    "attendu": 7.2
+  },
+  {
+    "feuille": "Amendements",
+    "cellule": "B13",
+    "valeur": 12,
+    "attendu": 12
+  },
+  {
+    "feuille": "Amendements",
+    "cellule": "B14",
+    "valeur": 3.5,
+    "attendu": 3.5
+  },
+  {
+    "feuille": "Amendements",
+    "cellule": "B15",
+    "valeur": 12.833333333333334,
+    "attendu": 12.833333333333334
+  },
+  {
+    "feuille": "Amendements",
+    "cellule": "B16",
+    "valeur": 2.5,
+    "attendu": 2.5
+  },
+  {
+    "feuille": "Amendements",
+    "cellule": "B17",
+    "valeur": 40,
+    "attendu": 40
+  },
+  {
+    "feuille": "Amendements",
+    "cellule": "B18",
+    "valeur": 4,
+    "attendu": 4
+  },
+  {
+    "feuille": "Économie",
+    "cellule": "B13",
+    "valeur": 3840,
+    "attendu": 3840
+  },
+  {
+    "feuille": "Économie",
+    "cellule": "B14",
+    "valeur": 12288,
+    "attendu": 12288
+  },
+  {
+    "feuille": "Économie",
+    "cellule": "B15",
+    "valeur": 5788,
+    "attendu": 5788
+  },
+  {
+    "feuille": "Économie",
+    "cellule": "B16",
+    "valeur": 5.512380952380952,
+    "attendu": 5.512380952380952
+  },
+  {
+    "feuille": "Économie",
+    "cellule": "B17",
+    "valeur": 7826.086956521738,
+    "attendu": 7826.08695652174
+  },
+  {
+    "feuille": "Économie",
+    "cellule": "B18",
+    "valeur": 8.152173913043477,
+    "attendu": 8.152173913043478
+  }
+]

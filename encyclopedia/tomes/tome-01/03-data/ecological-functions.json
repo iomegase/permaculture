@@ -1,0 +1,71 @@
+[
+  {
+    "id": "PC-T01-EF001",
+    "label": "Pollinisation",
+    "definition": "Transfert de pollen contribuant à la reproduction sexuée des plantes",
+    "indicator": "visites par fleur et unité de temps ; nouaison",
+    "source_ids": [
+      "F23"
+    ],
+    "chapters": [
+      "1.13",
+      "1.16"
+    ],
+    "context": "fonction générale ; efficacité spécifique non quantifiée"
+  },
+  {
+    "id": "PC-T01-EF002",
+    "label": "Régulation biologique",
+    "definition": "Modification des populations par leurs ennemis naturels",
+    "indicator": "densité du ravageur, dégâts, rendement",
+    "source_ids": [
+      "F23"
+    ],
+    "chapters": [
+      "1.15",
+      "1.16"
+    ],
+    "context": "fonction générale ; efficacité spécifique non quantifiée"
+  },
+  {
+    "id": "PC-T01-EF003",
+    "label": "Fixation biologique de l’azote",
+    "definition": "Réduction biologique du N₂ en ammoniac",
+    "indicator": "kg N/ha/an, méthode isotopique ou bilan approprié",
+    "source_ids": [
+      "F05"
+    ],
+    "chapters": [
+      "1.07"
+    ],
+    "context": "fonction générale ; efficacité spécifique non quantifiée"
+  },
+  {
+    "id": "PC-T01-EF004",
+    "label": "Protection du sol",
+    "definition": "Réduction de l’exposition du sol aux forces érosives",
+    "indicator": "recouvrement, masse de sédiments",
+    "source_ids": [
+      "F03"
+    ],
+    "chapters": [
+      "1.03",
+      "1.14"
+    ],
+    "context": "fonction générale ; efficacité spécifique non quantifiée"
+  },
+  {
+    "id": "PC-T01-EF005",
+    "label": "Production primaire",
+    "definition": "Formation de matière organique par les producteurs primaires",
+    "indicator": "Mg C/ha/an ou biomasse sèche",
+    "source_ids": [
+      "F05"
+    ],
+    "chapters": [
+      "1.07",
+      "1.15"
+    ],
+    "context": "fonction générale ; efficacité spécifique non quantifiée"
+  }
+]

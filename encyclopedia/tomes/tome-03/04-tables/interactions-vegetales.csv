@@ -1,0 +1,16 @@
+﻿id,emetteur,cible,description,niveau_preuve,sources,effet_quantitatif,statut
+INT-03-001,Tagetes patula,Trialeurodes vaporariorum,"Répulsion par limonène, serre ; B [V24]",B,V24,,documenté dans le contexte cité
+INT-03-002,Tagetes patula,Solanum lycopersicum,"Protection indirecte contre aleurode, serre ; B [V24]",B,V24,,documenté dans le contexte cité
+INT-03-003,Zea mays,Zea mays suivant,"Rétroaction BX/MBOA, génotypes et sols conditionnés ; B [V20]",B,V20,,documenté dans le contexte cité
+INT-03-004,Céréales (groupe),Légumineuses (groupe),"Complémentarité N/P en systèmes étudiés ; A [V21, V22]",A,V21;V22,,documenté dans le contexte cité
+INT-03-005,Bande fleurie (mélanges),Culture adjacente,"Services de pollinisation/régulation, effets variables ; A [V25]",A,V25,,documenté dans le contexte cité
+INT-03-006,Salvia officinalis,Artemisia absinthium,"Allélopathie alléguée, direction et effet non démontrés ; D",D,,,hypothèse ou données insuffisantes
+INT-03-007,Artemisia absinthium,Salvia officinalis,Direction inverse à tester séparément ; D,D,,,hypothèse ou données insuffisantes
+INT-03-008,Juglans nigra,Solanum lycopersicum,Juglone et compétition possibles ; paire non confirmée dans cette revue ; D,D,,,hypothèse ou données insuffisantes
+INT-03-009,Daucus carota,Allium cepa,Protection contre ravageurs souvent alléguée ; données suffisantes non identifiées ici ; D,D,,,hypothèse ou données insuffisantes
+INT-03-010,Ocimum basilicum,Solanum lycopersicum,Amélioration du rendement/arôme alléguée ; données insuffisantes ici ; D,D,,,hypothèse ou données insuffisantes
+INT-03-011,Phaseolus vulgaris,Zea mays,"Support par maïs et complémentarité supposée ; effet et densité à mesurer, D pour cette paire non vérifiée",D,,,hypothèse ou données insuffisantes
+INT-03-012,Trifolium repens,Malus domestica,"Couverture et compétition hydrique possibles ; bilan propre au verger à mesurer, D",D,,,hypothèse ou données insuffisantes
+INT-03-013,Fagopyrum esculentum,Culture adjacente non spécifiée,"Ressource florale pour auxiliaires possible ; pas d'effet spécifique de rendement démontré ici, D",D,,,hypothèse ou données insuffisantes
+INT-03-014,Symphytum spp.,Culture voisine non spécifiée,"Transfert de biomasse possible ; accumulation profonde non démontrée ici, D",D,,,hypothèse ou données insuffisantes
+INT-03-015,Plante piège non spécifiée,Ravageur cible non spécifié,"Concept, pas association testée ; D [V23]",D,V23,,hypothèse ou données insuffisantes

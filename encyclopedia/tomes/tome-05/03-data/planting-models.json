@@ -1,0 +1,362 @@
+[
+  {
+    "id": "AF-PLAN-A",
+    "nom": "Jardin familial ouvert",
+    "largeur_m": 30,
+    "longueur_m": 20,
+    "surface_m2": 600,
+    "arbres": [
+      {
+        "x_m": 5,
+        "y_m": 9,
+        "rayon_m": 2.25,
+        "groupe": "fruitier à définir"
+      },
+      {
+        "x_m": 15,
+        "y_m": 9,
+        "rayon_m": 2.25,
+        "groupe": "fruitier à définir"
+      },
+      {
+        "x_m": 25,
+        "y_m": 9,
+        "rayon_m": 2.25,
+        "groupe": "fruitier à définir"
+      },
+      {
+        "x_m": 5,
+        "y_m": 16,
+        "rayon_m": 2.25,
+        "groupe": "fruitier à définir"
+      },
+      {
+        "x_m": 15,
+        "y_m": 16,
+        "rayon_m": 2.25,
+        "groupe": "fruitier à définir"
+      },
+      {
+        "x_m": 25,
+        "y_m": 16,
+        "rayon_m": 2.25,
+        "groupe": "fruitier à définir"
+      }
+    ],
+    "zones": [
+      {
+        "nom": "légumes et accès",
+        "x_min": 0,
+        "x_max": 30,
+        "y_min": 0,
+        "y_max": 5,
+        "surface_m2": 150
+      },
+      {
+        "nom": "petits fruits et accès",
+        "x_min": 0,
+        "x_max": 30,
+        "y_min": 5,
+        "y_max": 7,
+        "surface_m2": 60
+      }
+    ],
+    "net_legumes_m2": 100,
+    "arbustes": 12,
+    "statut": "hypothèse de conception, niveau D pour performance"
+  },
+  {
+    "id": "AF-PLAN-B",
+    "nom": "Fruits secs et acidophiles",
+    "largeur_m": 50,
+    "longueur_m": 40,
+    "surface_m2": 2000,
+    "arbres": [
+      {
+        "x_m": 10,
+        "y_m": 32,
+        "rayon_m": 6,
+        "groupe": "châtaignier"
+      },
+      {
+        "x_m": 25,
+        "y_m": 32,
+        "rayon_m": 6,
+        "groupe": "châtaignier"
+      },
+      {
+        "x_m": 40,
+        "y_m": 32,
+        "rayon_m": 6,
+        "groupe": "châtaignier"
+      },
+      {
+        "x_m": 5,
+        "y_m": 18,
+        "rayon_m": null,
+        "groupe": "noisetier"
+      },
+      {
+        "x_m": 13,
+        "y_m": 18,
+        "rayon_m": null,
+        "groupe": "noisetier"
+      },
+      {
+        "x_m": 21,
+        "y_m": 18,
+        "rayon_m": null,
+        "groupe": "noisetier"
+      },
+      {
+        "x_m": 29,
+        "y_m": 18,
+        "rayon_m": null,
+        "groupe": "noisetier"
+      },
+      {
+        "x_m": 37,
+        "y_m": 18,
+        "rayon_m": null,
+        "groupe": "noisetier"
+      },
+      {
+        "x_m": 45,
+        "y_m": 18,
+        "rayon_m": null,
+        "groupe": "noisetier"
+      }
+    ],
+    "zones": [
+      {
+        "nom": "myrtilliers",
+        "x_min": 3,
+        "x_max": 23,
+        "y_min": 3,
+        "y_max": 12,
+        "surface_m2": 180
+      },
+      {
+        "nom": "ouvert",
+        "x_min": 27,
+        "x_max": 47,
+        "y_min": 3,
+        "y_max": 12,
+        "surface_m2": 180
+      }
+    ],
+    "myrtilliers": 24,
+    "statut": "hypothèse de conception, niveau D pour performance"
+  },
+  {
+    "id": "AF-PLAN-C",
+    "nom": "Cultures en allées",
+    "largeur_m": 100,
+    "longueur_m": 100,
+    "surface_m2": 10000,
+    "arbres": [
+      {
+        "x_m": 20,
+        "y_m": 10,
+        "rayon_m": null,
+        "groupe": "arbre à définir"
+      },
+      {
+        "x_m": 20,
+        "y_m": 20,
+        "rayon_m": null,
+        "groupe": "arbre à définir"
+      },
+      {
+        "x_m": 20,
+        "y_m": 30,
+        "rayon_m": null,
+        "groupe": "arbre à définir"
+      },
+      {
+        "x_m": 20,
+        "y_m": 40,
+        "rayon_m": null,
+        "groupe": "arbre à définir"
+      },
+      {
+        "x_m": 20,
+        "y_m": 50,
+        "rayon_m": null,
+        "groupe": "arbre à définir"
+      },
+      {
+        "x_m": 20,
+        "y_m": 60,
+        "rayon_m": null,
+        "groupe": "arbre à définir"
+      },
+      {
+        "x_m": 20,
+        "y_m": 70,
+        "rayon_m": null,
+        "groupe": "arbre à définir"
+      },
+      {
+        "x_m": 20,
+        "y_m": 80,
+        "rayon_m": null,
+        "groupe": "arbre à définir"
+      },
+      {
+        "x_m": 20,
+        "y_m": 90,
+        "rayon_m": null,
+        "groupe": "arbre à définir"
+      },
+      {
+        "x_m": 50,
+        "y_m": 10,
+        "rayon_m": null,
+        "groupe": "arbre à définir"
+      },
+      {
+        "x_m": 50,
+        "y_m": 20,
+        "rayon_m": null,
+        "groupe": "arbre à définir"
+      },
+      {
+        "x_m": 50,
+        "y_m": 30,
+        "rayon_m": null,
+        "groupe": "arbre à définir"
+      },
+      {
+        "x_m": 50,
+        "y_m": 40,
+        "rayon_m": null,
+        "groupe": "arbre à définir"
+      },
+      {
+        "x_m": 50,
+        "y_m": 50,
+        "rayon_m": null,
+        "groupe": "arbre à définir"
+      },
+      {
+        "x_m": 50,
+        "y_m": 60,
+        "rayon_m": null,
+        "groupe": "arbre à définir"
+      },
+      {
+        "x_m": 50,
+        "y_m": 70,
+        "rayon_m": null,
+        "groupe": "arbre à définir"
+      },
+      {
+        "x_m": 50,
+        "y_m": 80,
+        "rayon_m": null,
+        "groupe": "arbre à définir"
+      },
+      {
+        "x_m": 50,
+        "y_m": 90,
+        "rayon_m": null,
+        "groupe": "arbre à définir"
+      },
+      {
+        "x_m": 80,
+        "y_m": 10,
+        "rayon_m": null,
+        "groupe": "arbre à définir"
+      },
+      {
+        "x_m": 80,
+        "y_m": 20,
+        "rayon_m": null,
+        "groupe": "arbre à définir"
+      },
+      {
+        "x_m": 80,
+        "y_m": 30,
+        "rayon_m": null,
+        "groupe": "arbre à définir"
+      },
+      {
+        "x_m": 80,
+        "y_m": 40,
+        "rayon_m": null,
+        "groupe": "arbre à définir"
+      },
+      {
+        "x_m": 80,
+        "y_m": 50,
+        "rayon_m": null,
+        "groupe": "arbre à définir"
+      },
+      {
+        "x_m": 80,
+        "y_m": 60,
+        "rayon_m": null,
+        "groupe": "arbre à définir"
+      },
+      {
+        "x_m": 80,
+        "y_m": 70,
+        "rayon_m": null,
+        "groupe": "arbre à définir"
+      },
+      {
+        "x_m": 80,
+        "y_m": 80,
+        "rayon_m": null,
+        "groupe": "arbre à définir"
+      },
+      {
+        "x_m": 80,
+        "y_m": 90,
+        "rayon_m": null,
+        "groupe": "arbre à définir"
+      }
+    ],
+    "surface_bandesarbres_m2": 1080,
+    "surface_tournieres_m2": 1000,
+    "surface_cultivable_m2": 7920,
+    "statut": "hypothèse de conception, niveau D pour performance"
+  },
+  {
+    "id": "AF-PLAN-D",
+    "nom": "Lisière et clairière",
+    "largeur_m": 40,
+    "longueur_m": 40,
+    "surface_m2": 1600,
+    "arbres": null,
+    "zones": [
+      {
+        "nom": "bois conservé",
+        "x_min": 0,
+        "x_max": 40,
+        "y_min": 22,
+        "y_max": 40,
+        "surface_m2": 720
+      },
+      {
+        "nom": "lisière",
+        "x_min": 0,
+        "x_max": 40,
+        "y_min": 15,
+        "y_max": 22,
+        "surface_m2": 280
+      },
+      {
+        "nom": "clairière",
+        "x_min": 0,
+        "x_max": 40,
+        "y_min": 0,
+        "y_max": 15,
+        "surface_m2": 600
+      }
+    ],
+    "poste_fongique_m2": 36,
+    "statut": "hypothèse de conception, niveau D pour performance"
+  }
+]

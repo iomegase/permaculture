@@ -1,0 +1,21 @@
+{
+  "version": "synthetic-1",
+  "site": {"ph": 6.5, "light": 0.6, "water": 0.5},
+  "weights": {"ph": 0.4, "light": 0.35, "water": 0.25},
+  "margins": {"ph": 1, "light": 0.3, "water": 0.3},
+  "critical": ["ph", "light"],
+  "min_score": 0.65,
+  "min_coverage": 0.75,
+  "budgets": {"area": 26, "cost": 100, "water": 15},
+  "required_roles": ["canopy", "food", "cover", "flower"],
+  "conflicts": [["A", "F"]],
+  "candidates": [
+    {"id":"A","label":"Canopée A","synthetic":true,"traits":{"ph":[6,7],"light":[0.5,1],"water":[0.4,0.7]},"roles":["canopy","food"],"area":12,"cost":35,"water":5,"blocked":false},
+    {"id":"B","label":"Arbuste B","synthetic":true,"traits":{"ph":[5,7],"light":[0.4,0.8],"water":[0.3,0.6]},"roles":["food","flower"],"area":6,"cost":25,"water":4,"blocked":false},
+    {"id":"C","label":"Couvre-sol C","synthetic":true,"traits":{"ph":[6,7],"light":[0.2,0.7],"water":[0.3,0.8]},"roles":["cover"],"area":4,"cost":15,"water":2,"blocked":false},
+    {"id":"D","label":"Herbacée D","synthetic":true,"traits":{"ph":[6,7],"light":[0.7,1],"water":[0.4,0.8]},"roles":["flower"],"area":3,"cost":10,"water":2,"blocked":false},
+    {"id":"E","label":"Candidat E","synthetic":true,"traits":{"ph":[6,7],"light":null,"water":[0.3,0.7]},"roles":["cover","flower"],"area":2,"cost":8,"water":1,"blocked":false},
+    {"id":"F","label":"Alternative F","synthetic":true,"traits":{"ph":[6,7],"light":[0.4,0.8],"water":[0.3,0.6]},"roles":["food","flower"],"area":5,"cost":20,"water":3,"blocked":false},
+    {"id":"G","label":"Candidat interdit G","synthetic":true,"traits":{"ph":[6,7],"light":[0.4,0.8],"water":[0.3,0.6]},"roles":["cover","flower"],"area":1,"cost":1,"water":1,"blocked":true}
+  ]
+}

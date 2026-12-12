@@ -1,0 +1,152 @@
+[
+  {
+    "id": "INT-03-001",
+    "emetteur": "Tagetes patula",
+    "cible": "Trialeurodes vaporariorum",
+    "description": "Répulsion par limonène, serre ; B [V24]",
+    "niveau_preuve": "B",
+    "sources": "V24",
+    "effet_quantitatif": null,
+    "statut": "documenté dans le contexte cité"
+  },
+  {
+    "id": "INT-03-002",
+    "emetteur": "Tagetes patula",
+    "cible": "Solanum lycopersicum",
+    "description": "Protection indirecte contre aleurode, serre ; B [V24]",
+    "niveau_preuve": "B",
+    "sources": "V24",
+    "effet_quantitatif": null,
+    "statut": "documenté dans le contexte cité"
+  },
+  {
+    "id": "INT-03-003",
+    "emetteur": "Zea mays",
+    "cible": "Zea mays suivant",
+    "description": "Rétroaction BX/MBOA, génotypes et sols conditionnés ; B [V20]",
+    "niveau_preuve": "B",
+    "sources": "V20",
+    "effet_quantitatif": null,
+    "statut": "documenté dans le contexte cité"
+  },
+  {
+    "id": "INT-03-004",
+    "emetteur": "Céréales (groupe)",
+    "cible": "Légumineuses (groupe)",
+    "description": "Complémentarité N/P en systèmes étudiés ; A [V21, V22]",
+    "niveau_preuve": "A",
+    "sources": "V21;V22",
+    "effet_quantitatif": null,
+    "statut": "documenté dans le contexte cité"
+  },
+  {
+    "id": "INT-03-005",
+    "emetteur": "Bande fleurie (mélanges)",
+    "cible": "Culture adjacente",
+    "description": "Services de pollinisation/régulation, effets variables ; A [V25]",
+    "niveau_preuve": "A",
+    "sources": "V25",
+    "effet_quantitatif": null,
+    "statut": "documenté dans le contexte cité"
+  },
+  {
+    "id": "INT-03-006",
+    "emetteur": "Salvia officinalis",
+    "cible": "Artemisia absinthium",
+    "description": "Allélopathie alléguée, direction et effet non démontrés ; D",
+    "niveau_preuve": "D",
+    "sources": "",
+    "effet_quantitatif": null,
+    "statut": "hypothèse ou données insuffisantes"
+  },
+  {
+    "id": "INT-03-007",
+    "emetteur": "Artemisia absinthium",
+    "cible": "Salvia officinalis",
+    "description": "Direction inverse à tester séparément ; D",
+    "niveau_preuve": "D",
+    "sources": "",
+    "effet_quantitatif": null,
+    "statut": "hypothèse ou données insuffisantes"
+  },
+  {
+    "id": "INT-03-008",
+    "emetteur": "Juglans nigra",
+    "cible": "Solanum lycopersicum",
+    "description": "Juglone et compétition possibles ; paire non confirmée dans cette revue ; D",
+    "niveau_preuve": "D",
+    "sources": "",
+    "effet_quantitatif": null,
+    "statut": "hypothèse ou données insuffisantes"
+  },
+  {
+    "id": "INT-03-009",
+    "emetteur": "Daucus carota",
+    "cible": "Allium cepa",
+    "description": "Protection contre ravageurs souvent alléguée ; données suffisantes non identifiées ici ; D",
+    "niveau_preuve": "D",
+    "sources": "",
+    "effet_quantitatif": null,
+    "statut": "hypothèse ou données insuffisantes"
+  },
+  {
+    "id": "INT-03-010",
+    "emetteur": "Ocimum basilicum",
+    "cible": "Solanum lycopersicum",
+    "description": "Amélioration du rendement/arôme alléguée ; données insuffisantes ici ; D",
+    "niveau_preuve": "D",
+    "sources": "",
+    "effet_quantitatif": null,
+    "statut": "hypothèse ou données insuffisantes"
+  },
+  {
+    "id": "INT-03-011",
+    "emetteur": "Phaseolus vulgaris",
+    "cible": "Zea mays",
+    "description": "Support par maïs et complémentarité supposée ; effet et densité à mesurer, D pour cette paire non vérifiée",
+    "niveau_preuve": "D",
+    "sources": "",
+    "effet_quantitatif": null,
+    "statut": "hypothèse ou données insuffisantes"
+  },
+  {
+    "id": "INT-03-012",
+    "emetteur": "Trifolium repens",
+    "cible": "Malus domestica",
+    "description": "Couverture et compétition hydrique possibles ; bilan propre au verger à mesurer, D",
+    "niveau_preuve": "D",
+    "sources": "",
+    "effet_quantitatif": null,
+    "statut": "hypothèse ou données insuffisantes"
+  },
+  {
+    "id": "INT-03-013",
+    "emetteur": "Fagopyrum esculentum",
+    "cible": "Culture adjacente non spécifiée",
+    "description": "Ressource florale pour auxiliaires possible ; pas d'effet spécifique de rendement démontré ici, D",
+    "niveau_preuve": "D",
+    "sources": "",
+    "effet_quantitatif": null,
+    "statut": "hypothèse ou données insuffisantes"
+  },
+  {
+    "id": "INT-03-014",
+    "emetteur": "Symphytum spp.",
+    "cible": "Culture voisine non spécifiée",
+    "description": "Transfert de biomasse possible ; accumulation profonde non démontrée ici, D",
+    "niveau_preuve": "D",
+    "sources": "",
+    "effet_quantitatif": null,
+    "statut": "hypothèse ou données insuffisantes"
+  },
+  {
+    "id": "INT-03-015",
+    "emetteur": "Plante piège non spécifiée",
+    "cible": "Ravageur cible non spécifié",
+    "description": "Concept, pas association testée ; D [V23]",
+    "niveau_preuve": "D",
+    "sources": "V23",
+    "effet_quantitatif": null,
+    "statut": "hypothèse ou données insuffisantes"
+  }
+]

@@ -1,0 +1,3 @@
+## Fiche 7.E — Planification des planches et du travail
+
+Renseigner identifiant bloc/planche/cycle, famille, cultivar, date de semis, date de plantation, occupation jusqu'à libération, surface, récolte prévue et mesurée, heures et débouché. Vérifier chevauchements de périodes, temps de transition, capacité de pépinière et charge de récolte. Comparer chaque semaine le travail prévu aux heures disponibles ; reporter ou réduire des lots si nécessaire. Pour un système de paniers, calculer le nombre de paniers effectivement vendus et le poids moyen, pas uniquement la masse produite. Le fichier `planification-cultures.csv` donne un exemple modifiable sans chevauchement de trois cycles sur une planche.

@@ -1,0 +1,50 @@
+[
+  {
+    "id": "Q06-01",
+    "valeur": 98,
+    "unite": "méta-analyses",
+    "nature": "compte rapporté",
+    "source": "R06-01",
+    "contexte": "diversification agricole"
+  },
+  {
+    "id": "Q06-02",
+    "valeur": 5160,
+    "unite": "études originales",
+    "nature": "compte rapporté",
+    "source": "R06-01",
+    "contexte": "diversification agricole"
+  },
+  {
+    "id": "Q06-03",
+    "valeur": 41946,
+    "unite": "comparaisons",
+    "nature": "compte rapporté",
+    "source": "R06-01",
+    "contexte": "diversification agricole"
+  },
+  {
+    "id": "Q06-04",
+    "valeur": 16,
+    "unite": "%",
+    "nature": "effet agrégé moyen rapporté",
+    "source": "R06-02",
+    "contexte": "service de régulation ; IC non extrait"
+  },
+  {
+    "id": "Q06-05",
+    "valeur": 552,
+    "unite": "expériences",
+    "nature": "compte rapporté",
+    "source": "R06-03",
+    "contexte": "diversification et régulation herbivores"
+  },
+  {
+    "id": "Q06-06",
+    "valeur": 28,
+    "unite": "cas déclarés",
+    "nature": "toxicovigilance",
+    "source": "R06-22",
+    "contexte": "confusions colchique/ail des ours ou poireau sauvage, 2020–2022"
+  }
+]

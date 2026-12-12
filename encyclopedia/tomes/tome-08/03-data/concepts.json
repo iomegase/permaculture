@@ -1,0 +1,410 @@
+[
+  {
+    "id": "C08-001",
+    "libelle": "Phytopathologie",
+    "chapitres": "8.01",
+    "definition": "Étude des maladies des plantes et de leurs causes."
+  },
+  {
+    "id": "C08-002",
+    "libelle": "Incidence",
+    "chapitres": "8.01,8.08",
+    "definition": "Proportion d'unités observées atteintes."
+  },
+  {
+    "id": "C08-003",
+    "libelle": "Sévérité",
+    "chapitres": "8.01,8.08",
+    "definition": "Intensité de l'atteinte par unité, selon une échelle définie."
+  },
+  {
+    "id": "C08-004",
+    "libelle": "Inoculum",
+    "chapitres": "8.01,8.02",
+    "definition": "Unités d'un agent capables d'initier une infection."
+  },
+  {
+    "id": "C08-005",
+    "libelle": "Triangle de la maladie",
+    "chapitres": "8.01",
+    "definition": "Cadre reliant hôte, agent et environnement favorable."
+  },
+  {
+    "id": "C08-006",
+    "libelle": "Épidémie polycyclique",
+    "chapitres": "8.02",
+    "definition": "Épidémie avec plusieurs générations d'inoculum durant une saison."
+  },
+  {
+    "id": "C08-007",
+    "libelle": "Oomycète",
+    "chapitres": "8.02",
+    "definition": "Eucaryote straménopile, distinct des champignons véritables."
+  },
+  {
+    "id": "C08-008",
+    "libelle": "Sclérote",
+    "chapitres": "8.02",
+    "definition": "Structure de persistance formée par certains champignons."
+  },
+  {
+    "id": "C08-009",
+    "libelle": "Maladie tellurique",
+    "chapitres": "8.02",
+    "definition": "Maladie liée à un agent persistant ou se dispersant dans le sol ou substrat."
+  },
+  {
+    "id": "C08-010",
+    "libelle": "Bactériose",
+    "chapitres": "8.03",
+    "definition": "Maladie causée par une bactérie pathogène."
+  },
+  {
+    "id": "C08-011",
+    "libelle": "Virus végétal",
+    "chapitres": "8.03",
+    "definition": "Agent infectieux dépendant de cellules hôtes pour sa multiplication."
+  },
+  {
+    "id": "C08-012",
+    "libelle": "Viroïde",
+    "chapitres": "8.03",
+    "definition": "Petit ARN circulaire infectieux sans capside ni codage protéique propre."
+  },
+  {
+    "id": "C08-013",
+    "libelle": "Vecteur",
+    "chapitres": "8.03,8.07",
+    "definition": "Organisme transmettant un agent infectieux."
+  },
+  {
+    "id": "C08-014",
+    "libelle": "Organisme réglementé",
+    "chapitres": "8.03,8.12",
+    "definition": "Organisme soumis à des mesures phytosanitaires définies par le droit applicable."
+  },
+  {
+    "id": "C08-015",
+    "libelle": "Diagnostic différentiel",
+    "chapitres": "8.04,8.17",
+    "definition": "Comparaison raisonnée des causes possibles d'un syndrome."
+  },
+  {
+    "id": "C08-016",
+    "libelle": "Phytotoxicité",
+    "chapitres": "8.04,8.10",
+    "definition": "Altération d'une plante due à l'exposition à une substance ou formulation."
+  },
+  {
+    "id": "C08-017",
+    "libelle": "Chlorose",
+    "chapitres": "8.04,8.17",
+    "definition": "Décoloration liée à la diminution ou au défaut de chlorophylle."
+  },
+  {
+    "id": "C08-018",
+    "libelle": "Nécrose apicale",
+    "chapitres": "8.04,8.17",
+    "definition": "Altération physiologique de l'extrémité florale de certains fruits."
+  },
+  {
+    "id": "C08-019",
+    "libelle": "Défense constitutive",
+    "chapitres": "8.05",
+    "definition": "Barrière ou activité de défense présente avant stimulation."
+  },
+  {
+    "id": "C08-020",
+    "libelle": "Défense induite",
+    "chapitres": "8.05",
+    "definition": "Réponse activée ou renforcée par un signal."
+  },
+  {
+    "id": "C08-021",
+    "libelle": "PRR",
+    "chapitres": "8.05",
+    "definition": "Récepteur de reconnaissance de motifs ou signaux extracellulaires."
+  },
+  {
+    "id": "C08-022",
+    "libelle": "NLR",
+    "chapitres": "8.05",
+    "definition": "Famille de récepteurs intracellulaires de l'immunité."
+  },
+  {
+    "id": "C08-023",
+    "libelle": "PTI",
+    "chapitres": "8.05",
+    "definition": "Immunité déclenchée par la perception de motifs ou signaux via des récepteurs de surface."
+  },
+  {
+    "id": "C08-024",
+    "libelle": "ETI",
+    "chapitres": "8.05",
+    "definition": "Immunité associée à la reconnaissance d'effecteurs ou de leurs effets, souvent via NLR."
+  },
+  {
+    "id": "C08-025",
+    "libelle": "ROS",
+    "chapitres": "8.05",
+    "definition": "Espèces réactives de l'oxygène intervenant dans signalisation et stress."
+  },
+  {
+    "id": "C08-026",
+    "libelle": "MAPK",
+    "chapitres": "8.05",
+    "definition": "Protéine kinase de cascades de signalisation cellulaire."
+  },
+  {
+    "id": "C08-027",
+    "libelle": "SAR",
+    "chapitres": "8.06",
+    "definition": "Résistance systémique acquise après un stimulus local, souvent infection."
+  },
+  {
+    "id": "C08-028",
+    "libelle": "ISR",
+    "chapitres": "8.06",
+    "definition": "Résistance systémique induite notamment par des microbes bénéfiques."
+  },
+  {
+    "id": "C08-029",
+    "libelle": "Acide salicylique",
+    "chapitres": "8.06",
+    "definition": "Signal impliqué notamment dans la défense contre divers agents biotrophes."
+  },
+  {
+    "id": "C08-030",
+    "libelle": "Acide jasmonique",
+    "chapitres": "8.06",
+    "definition": "Signal associé notamment aux blessures et à diverses défenses."
+  },
+  {
+    "id": "C08-031",
+    "libelle": "Éthylène",
+    "chapitres": "8.06",
+    "definition": "Hormone gazeuse intervenant dans développement, stress et défense."
+  },
+  {
+    "id": "C08-032",
+    "libelle": "NHP",
+    "chapitres": "8.06",
+    "definition": "Acide N-hydroxypipécolique impliqué dans l'immunité systémique."
+  },
+  {
+    "id": "C08-033",
+    "libelle": "Priming",
+    "chapitres": "8.06",
+    "definition": "État préparé permettant une réponse ultérieure modifiée."
+  },
+  {
+    "id": "C08-034",
+    "libelle": "Éliciteur",
+    "chapitres": "8.06,8.10",
+    "definition": "Signal capable d'induire une réponse biologique de défense."
+  },
+  {
+    "id": "C08-035",
+    "libelle": "Ravageur",
+    "chapitres": "8.07",
+    "definition": "Organisme causant une perte ou un dommage selon un contexte de production."
+  },
+  {
+    "id": "C08-036",
+    "libelle": "Degré-jour",
+    "chapitres": "8.07",
+    "definition": "Somme thermique au-dessus d'un seuil défini pour un modèle biologique."
+  },
+  {
+    "id": "C08-037",
+    "libelle": "Protection intégrée",
+    "chapitres": "8.08",
+    "definition": "Combinaison raisonnée de prévention, surveillance et moyens de maîtrise."
+  },
+  {
+    "id": "C08-038",
+    "libelle": "Seuil économique de dommage",
+    "chapitres": "8.08",
+    "definition": "Densité à laquelle la perte économique estimée égale le coût évitable d'intervention."
+  },
+  {
+    "id": "C08-039",
+    "libelle": "AUDPC",
+    "chapitres": "8.08",
+    "definition": "Intégrale approchée de la progression d'une maladie dans le temps."
+  },
+  {
+    "id": "C08-040",
+    "libelle": "Henderson-Tilton",
+    "chapitres": "8.08",
+    "definition": "Correction descriptive de l'évolution d'une population traitée selon un témoin."
+  },
+  {
+    "id": "C08-041",
+    "libelle": "Prédateur",
+    "chapitres": "8.09",
+    "definition": "Organisme consommant plusieurs proies au cours de sa vie."
+  },
+  {
+    "id": "C08-042",
+    "libelle": "Parasitoïde",
+    "chapitres": "8.09",
+    "definition": "Organisme dont un stade immature se développe sur ou dans un hôte qu'il finit généralement par tuer."
+  },
+  {
+    "id": "C08-043",
+    "libelle": "Biocontrôle",
+    "chapitres": "8.09,8.12",
+    "definition": "Ensemble de méthodes fondées sur des mécanismes naturels ; catégorie réglementaire à vérifier."
+  },
+  {
+    "id": "C08-044",
+    "libelle": "Réponse fonctionnelle",
+    "chapitres": "8.09",
+    "definition": "Relation entre densité de proies et consommation par prédateur."
+  },
+  {
+    "id": "C08-045",
+    "libelle": "Métabolite secondaire",
+    "chapitres": "8.10",
+    "definition": "Composé spécialisé intervenant notamment dans les interactions biologiques."
+  },
+  {
+    "id": "C08-046",
+    "libelle": "Dose-réponse",
+    "chapitres": "8.10",
+    "definition": "Relation entre exposition et réponse mesurée."
+  },
+  {
+    "id": "C08-047",
+    "libelle": "Macération",
+    "chapitres": "8.11",
+    "definition": "Extraction par contact prolongé dans un liquide, sans ébullition imposée."
+  },
+  {
+    "id": "C08-048",
+    "libelle": "Infusion",
+    "chapitres": "8.11",
+    "definition": "Extraction par contact avec un liquide chaud sans ébullition prolongée."
+  },
+  {
+    "id": "C08-049",
+    "libelle": "Décoction",
+    "chapitres": "8.11",
+    "definition": "Extraction impliquant chauffage ou ébullition pendant une durée définie."
+  },
+  {
+    "id": "C08-050",
+    "libelle": "Extrait fermenté",
+    "chapitres": "8.11",
+    "definition": "Préparation dont les transformations microbiennes modifient la composition."
+  },
+  {
+    "id": "C08-051",
+    "libelle": "Substance de base",
+    "chapitres": "8.12",
+    "definition": "Catégorie d'approbation définie par l'article 23 du règlement 1107/2009."
+  },
+  {
+    "id": "C08-052",
+    "libelle": "PNPP",
+    "chapitres": "8.12",
+    "definition": "Préparation naturelle peu préoccupante au sens du cadre français."
+  },
+  {
+    "id": "C08-053",
+    "libelle": "AMM",
+    "chapitres": "8.12",
+    "definition": "Autorisation de mise sur le marché pour un produit et des conditions déterminées."
+  },
+  {
+    "id": "C08-054",
+    "libelle": "Biostimulant",
+    "chapitres": "8.12",
+    "definition": "Produit stimulant des processus de nutrition des végétaux selon son cadre réglementaire."
+  },
+  {
+    "id": "C08-055",
+    "libelle": "Biodiversité fonctionnelle",
+    "chapitres": "8.13",
+    "definition": "Diversité des traits et rôles écologiques des organismes."
+  },
+  {
+    "id": "C08-056",
+    "libelle": "Réseau trophique",
+    "chapitres": "8.13",
+    "definition": "Ensemble des relations alimentaires entre organismes."
+  },
+  {
+    "id": "C08-057",
+    "libelle": "Richesse spécifique",
+    "chapitres": "8.13",
+    "definition": "Nombre d'espèces recensées dans un échantillon ou périmètre défini."
+  },
+  {
+    "id": "C08-058",
+    "libelle": "Nombre effectif de Hill",
+    "chapitres": "8.13",
+    "definition": "Diversité exprimée en nombre équivalent de taxons également abondants."
+  },
+  {
+    "id": "C08-059",
+    "libelle": "Pollinisation",
+    "chapitres": "8.14",
+    "definition": "Transfert de pollen vers le stigmate ou la structure réceptrice."
+  },
+  {
+    "id": "C08-060",
+    "libelle": "Nouaison",
+    "chapitres": "8.14",
+    "definition": "Début de développement d'un fruit à partir d'une fleur."
+  },
+  {
+    "id": "C08-061",
+    "libelle": "Bande fleurie",
+    "chapitres": "8.14",
+    "definition": "Surface gérée pour offrir notamment des ressources florales."
+  },
+  {
+    "id": "C08-062",
+    "libelle": "Corridor écologique",
+    "chapitres": "8.15",
+    "definition": "Élément du paysage contribuant aux déplacements ou échanges biologiques."
+  },
+  {
+    "id": "C08-063",
+    "libelle": "Lisière",
+    "chapitres": "8.15",
+    "definition": "Zone de transition entre milieux différents."
+  },
+  {
+    "id": "C08-064",
+    "libelle": "Mare écologique",
+    "chapitres": "8.16",
+    "definition": "Petit milieu aquatique géré pour ses fonctions et habitats biologiques."
+  },
+  {
+    "id": "C08-065",
+    "libelle": "Espèce exotique envahissante",
+    "chapitres": "8.16",
+    "definition": "Espèce introduite dont la propagation menace notamment la biodiversité."
+  },
+  {
+    "id": "C08-066",
+    "libelle": "Restauration écologique",
+    "chapitres": "8.16",
+    "definition": "Processus d'assistance au rétablissement d'un écosystème dégradé."
+  },
+  {
+    "id": "C08-067",
+    "libelle": "BACI",
+    "chapitres": "8.18",
+    "definition": "Comparaison avant-après entre zone impactée et témoin."
+  },
+  {
+    "id": "C08-068",
+    "libelle": "Gestion adaptative",
+    "chapitres": "8.18",
+    "definition": "Ajustement des interventions selon des mesures et hypothèses révisables."
+  }
+]

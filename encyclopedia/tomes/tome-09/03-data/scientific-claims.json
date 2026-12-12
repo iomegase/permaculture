@@ -1,0 +1,137 @@
+[
+  {
+    "id": "CL09-01",
+    "chapitre": "9.06",
+    "affirmation": "Cinq classes de dormance sont distinguées dans la classification de Baskin et Baskin.",
+    "niveau_preuve": "A",
+    "source_ids": [
+      "S09-02",
+      "S09-06"
+    ],
+    "limites": "classification, pas de durée de traitement"
+  },
+  {
+    "id": "CL09-02",
+    "chapitre": "9.05",
+    "affirmation": "Les banques distinguent la conservation des graines orthodoxes et non orthodoxes.",
+    "niveau_preuve": "A",
+    "source_ids": [
+      "S09-01",
+      "S09-42"
+    ],
+    "limites": "standard technique"
+  },
+  {
+    "id": "CL09-03",
+    "chapitre": "9.07",
+    "affirmation": "La rhizogenèse adventive dépend des hormones et de l’allocation des ressources.",
+    "niveau_preuve": "A",
+    "source_ids": [
+      "S09-07"
+    ],
+    "limites": "revue, pas de dose"
+  },
+  {
+    "id": "CL09-04",
+    "chapitre": "9.09",
+    "affirmation": "Les tissus vasculaires peuvent se reconnecter après greffe.",
+    "niveau_preuve": "B",
+    "source_ids": [
+      "S09-09",
+      "S09-10"
+    ],
+    "limites": "Arabidopsis notamment"
+  },
+  {
+    "id": "CL09-05",
+    "chapitre": "9.10",
+    "affirmation": "La culture de tissus peut produire une variation somaclonale.",
+    "niveau_preuve": "B",
+    "source_ids": [
+      "S09-11"
+    ],
+    "limites": "notice ; ampleur variable"
+  },
+  {
+    "id": "CL09-06",
+    "chapitre": "9.11",
+    "affirmation": "La taille de population est associée à la fréquence de l’adaptation locale observée.",
+    "niveau_preuve": "A",
+    "source_ids": [
+      "S09-12"
+    ],
+    "limites": "transplantations réciproques, non prescription pour potager"
+  },
+  {
+    "id": "CL09-07",
+    "chapitre": "9.15",
+    "affirmation": "L’estimation de biomasse et du résidu permet le calcul du budget de pâturage.",
+    "niveau_preuve": "B",
+    "source_ids": [
+      "S09-17",
+      "S09-18"
+    ],
+    "limites": "guide technique, paramètres locaux"
+  },
+  {
+    "id": "CL09-08",
+    "chapitre": "9.16",
+    "affirmation": "Le bien-être des poules ne se limite pas à la surface disponible.",
+    "niveau_preuve": "A",
+    "source_ids": [
+      "S09-20"
+    ],
+    "limites": "avis scientifique EFSA"
+  },
+  {
+    "id": "CL09-09",
+    "chapitre": "9.17",
+    "affirmation": "Les palmipèdes ont des besoins comportementaux liés à l’eau.",
+    "niveau_preuve": "A",
+    "source_ids": [
+      "S09-23"
+    ],
+    "limites": "avis scientifique EFSA"
+  },
+  {
+    "id": "CL09-10",
+    "chapitre": "9.20",
+    "affirmation": "Les concentrations de cuivre de référence diffèrent entre ovins et caprins.",
+    "niveau_preuve": "B",
+    "source_ids": [
+      "S09-26"
+    ],
+    "limites": "manuel ; non dose de supplément"
+  },
+  {
+    "id": "CL09-11",
+    "chapitre": "9.22",
+    "affirmation": "La caecotrophie contribue à la nutrition du lapin.",
+    "niveau_preuve": "A",
+    "source_ids": [
+      "S09-28"
+    ],
+    "limites": "manuel vétérinaire"
+  },
+  {
+    "id": "CL09-12",
+    "chapitre": "9.23",
+    "affirmation": "Les abeilles gérées peuvent exercer des effets négatifs sur les abeilles sauvages.",
+    "niveau_preuve": "A",
+    "source_ids": [
+      "S09-30",
+      "S09-31"
+    ],
+    "limites": "effets variables ; causalité et démographie parfois peu étudiées"
+  },
+  {
+    "id": "CL09-13",
+    "chapitre": "9.23",
+    "affirmation": "Les chutes de varroas et le ratio sur abeilles sont des indicateurs distincts.",
+    "niveau_preuve": "B",
+    "source_ids": [
+      "S09-32"
+    ],
+    "limites": "pas de conversion directe"
+  }
+]

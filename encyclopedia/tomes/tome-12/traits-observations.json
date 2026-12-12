@@ -1,0 +1,30 @@
+[
+  {
+    "id": "OBS12-M27",
+    "taxon_id": "P12-0001",
+    "trait": "reported_tree_height_range",
+    "value_min": 1.2,
+    "value_max": 1.8,
+    "unit": "m",
+    "rootstock": "M27",
+    "context": "RHS horticultural guidance, mature tree trained as bush; cultivar and conditions affect size",
+    "source_id": "S12-10",
+    "status": "documented_guidance",
+    "sample_size": null,
+    "license": "check source terms before reuse"
+  },
+  {
+    "id": "OBS12-M9",
+    "taxon_id": "P12-0001",
+    "trait": "reported_tree_height_range",
+    "value_min": 1.8,
+    "value_max": 2.4,
+    "unit": "m",
+    "rootstock": "M9",
+    "context": "RHS horticultural guidance, mature tree trained as bush; cultivar and conditions affect size",
+    "source_id": "S12-10",
+    "status": "documented_guidance",
+    "sample_size": null,
+    "license": "check source terms before reuse"
+  }
+]

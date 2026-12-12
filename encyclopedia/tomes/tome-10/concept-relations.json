@@ -1,0 +1,137 @@
+[
+  {
+    "from": "C10-01",
+    "to": "C10-02",
+    "relation": "contribue au calcul ou à la décision"
+  },
+  {
+    "from": "C10-02",
+    "to": "C10-07",
+    "relation": "contribue au calcul ou à la décision"
+  },
+  {
+    "from": "C10-03",
+    "to": "C10-09",
+    "relation": "contribue au calcul ou à la décision"
+  },
+  {
+    "from": "C10-05",
+    "to": "C10-07",
+    "relation": "contribue au calcul ou à la décision"
+  },
+  {
+    "from": "C10-06",
+    "to": "C10-09",
+    "relation": "contribue au calcul ou à la décision"
+  },
+  {
+    "from": "C10-07",
+    "to": "C10-08",
+    "relation": "contribue au calcul ou à la décision"
+  },
+  {
+    "from": "C10-08",
+    "to": "C10-20",
+    "relation": "contribue au calcul ou à la décision"
+  },
+  {
+    "from": "C10-09",
+    "to": "C10-15",
+    "relation": "contribue au calcul ou à la décision"
+  },
+  {
+    "from": "C10-10",
+    "to": "C10-28",
+    "relation": "contribue au calcul ou à la décision"
+  },
+  {
+    "from": "C10-11",
+    "to": "C10-12",
+    "relation": "contribue au calcul ou à la décision"
+  },
+  {
+    "from": "C10-12",
+    "to": "C10-18",
+    "relation": "contribue au calcul ou à la décision"
+  },
+  {
+    "from": "C10-13",
+    "to": "C10-28",
+    "relation": "contribue au calcul ou à la décision"
+  },
+  {
+    "from": "C10-14",
+    "to": "C10-28",
+    "relation": "contribue au calcul ou à la décision"
+  },
+  {
+    "from": "C10-15",
+    "to": "C10-09",
+    "relation": "contribue au calcul ou à la décision"
+  },
+  {
+    "from": "C10-16",
+    "to": "C10-18",
+    "relation": "contribue au calcul ou à la décision"
+  },
+  {
+    "from": "C10-17",
+    "to": "C10-20",
+    "relation": "contribue au calcul ou à la décision"
+  },
+  {
+    "from": "C10-18",
+    "to": "C10-20",
+    "relation": "contribue au calcul ou à la décision"
+  },
+  {
+    "from": "C10-19",
+    "to": "C10-20",
+    "relation": "contribue au calcul ou à la décision"
+  },
+  {
+    "from": "C10-21",
+    "to": "C10-26",
+    "relation": "contribue au calcul ou à la décision"
+  },
+  {
+    "from": "C10-22",
+    "to": "C10-26",
+    "relation": "contribue au calcul ou à la décision"
+  },
+  {
+    "from": "C10-23",
+    "to": "C10-25",
+    "relation": "contribue au calcul ou à la décision"
+  },
+  {
+    "from": "C10-24",
+    "to": "C10-25",
+    "relation": "contribue au calcul ou à la décision"
+  },
+  {
+    "from": "C10-25",
+    "to": "C10-26",
+    "relation": "contribue au calcul ou à la décision"
+  },
+  {
+    "from": "C10-27",
+    "to": "C10-28",
+    "relation": "contribue au calcul ou à la décision"
+  },
+  {
+    "from": "C10-28",
+    "to": "C10-29",
+    "relation": "contribue au calcul ou à la décision"
+  },
+  {
+    "from": "C10-29",
+    "to": "C10-26",
+    "relation": "contribue au calcul ou à la décision"
+  },
+  {
+    "from": "C10-30",
+    "to": "C10-26",
+    "relation": "contribue au calcul ou à la décision"
+  }
+]

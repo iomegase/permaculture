@@ -1,0 +1,1 @@
+../encyclopedia/tomes/tome-07/07-methodology/methodology.md

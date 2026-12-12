@@ -1,0 +1,548 @@
+[
+  {
+    "id": "PV-001",
+    "libelle": "Photosynthèse",
+    "chapitre": "3.01",
+    "statut": "traité",
+    "sources": "V01,V06,V07,V08"
+  },
+  {
+    "id": "PV-002",
+    "libelle": "Respiration cellulaire",
+    "chapitre": "3.02",
+    "statut": "traité",
+    "sources": "V02,V04"
+  },
+  {
+    "id": "PV-003",
+    "libelle": "Métabolisme végétal",
+    "chapitre": "3.02",
+    "statut": "traité",
+    "sources": "V02,V04"
+  },
+  {
+    "id": "PV-004",
+    "libelle": "Transport de la sève",
+    "chapitre": "3.03",
+    "statut": "traité",
+    "sources": "V03,V09,V10"
+  },
+  {
+    "id": "PV-005",
+    "libelle": "Évapotranspiration",
+    "chapitre": "3.03",
+    "statut": "traité",
+    "sources": "V03,V09,V10"
+  },
+  {
+    "id": "PV-006",
+    "libelle": "Nutrition minérale",
+    "chapitre": "3.04",
+    "statut": "traité",
+    "sources": "V04,V27"
+  },
+  {
+    "id": "PV-007",
+    "libelle": "Absorption racinaire",
+    "chapitre": "3.04",
+    "statut": "traité",
+    "sources": "V04,V27"
+  },
+  {
+    "id": "PV-008",
+    "libelle": "Hormones végétales",
+    "chapitre": "3.05",
+    "statut": "traité",
+    "sources": "V04,V11,V12,V13"
+  },
+  {
+    "id": "PV-009",
+    "libelle": "Germination et dormance",
+    "chapitre": "3.05",
+    "statut": "traité",
+    "sources": "V04,V11,V12,V13"
+  },
+  {
+    "id": "PV-010",
+    "libelle": "Croissance et développement",
+    "chapitre": "3.05",
+    "statut": "traité",
+    "sources": "V04,V11,V12,V13"
+  },
+  {
+    "id": "PV-011",
+    "libelle": "Photopériodisme",
+    "chapitre": "3.05",
+    "statut": "traité",
+    "sources": "V04,V11,V12,V13"
+  },
+  {
+    "id": "PV-012",
+    "libelle": "Vernalisation",
+    "chapitre": "3.05",
+    "statut": "traité",
+    "sources": "V04,V11,V12,V13"
+  },
+  {
+    "id": "PV-013",
+    "libelle": "Floraison et fructification",
+    "chapitre": "3.05",
+    "statut": "traité",
+    "sources": "V04,V11,V12,V13"
+  },
+  {
+    "id": "PV-014",
+    "libelle": "Reproduction sexuée et végétative",
+    "chapitre": "3.05",
+    "statut": "traité",
+    "sources": "V04,V11,V12,V13"
+  },
+  {
+    "id": "PV-015",
+    "libelle": "Adaptation aux stress hydriques, thermiques et nutritionnels",
+    "chapitre": "3.06",
+    "statut": "traité",
+    "sources": "V09,V14"
+  },
+  {
+    "id": "PV-016",
+    "libelle": "Résistance au gel et à la sécheresse",
+    "chapitre": "3.06",
+    "statut": "traité",
+    "sources": "V09,V14"
+  },
+  {
+    "id": "PV-017",
+    "libelle": "Systèmes immunitaires végétaux",
+    "chapitre": "3.07",
+    "statut": "traité",
+    "sources": "V15,V16,V17"
+  },
+  {
+    "id": "PV-018",
+    "libelle": "Communication chimique entre végétaux",
+    "chapitre": "3.07",
+    "statut": "traité",
+    "sources": "V15,V16,V17"
+  },
+  {
+    "id": "PV-019",
+    "libelle": "Métabolites secondaires",
+    "chapitre": "3.07",
+    "statut": "traité",
+    "sources": "V15,V16,V17"
+  },
+  {
+    "id": "PV-020",
+    "libelle": "Symbiose",
+    "chapitre": "3.08",
+    "statut": "traité",
+    "sources": "V18,V19"
+  },
+  {
+    "id": "PV-021",
+    "libelle": "Mutualisme",
+    "chapitre": "3.08",
+    "statut": "traité",
+    "sources": "V18,V19"
+  },
+  {
+    "id": "PV-022",
+    "libelle": "Commensalisme",
+    "chapitre": "3.08",
+    "statut": "traité",
+    "sources": "V18,V19"
+  },
+  {
+    "id": "PV-023",
+    "libelle": "Facilitation écologique",
+    "chapitre": "3.08",
+    "statut": "traité",
+    "sources": "V18,V19"
+  },
+  {
+    "id": "PV-024",
+    "libelle": "Compétition racinaire",
+    "chapitre": "3.08",
+    "statut": "traité",
+    "sources": "V18,V19"
+  },
+  {
+    "id": "PV-025",
+    "libelle": "Compétition lumineuse",
+    "chapitre": "3.08",
+    "statut": "traité",
+    "sources": "V18,V19"
+  },
+  {
+    "id": "PV-026",
+    "libelle": "Parasitisme",
+    "chapitre": "3.08",
+    "statut": "traité",
+    "sources": "V18,V19"
+  },
+  {
+    "id": "PV-027",
+    "libelle": "Allélopathie",
+    "chapitre": "3.09",
+    "statut": "traité",
+    "sources": "V05,V20"
+  },
+  {
+    "id": "PV-028",
+    "libelle": "Plantes fixatrices d’azote",
+    "chapitre": "3.10",
+    "statut": "traité",
+    "sources": "V18,V21,V22"
+  },
+  {
+    "id": "PV-029",
+    "libelle": "Effets répulsifs et attractifs",
+    "chapitre": "3.11",
+    "statut": "traité",
+    "sources": "V23,V24,V25"
+  },
+  {
+    "id": "PV-030",
+    "libelle": "Plantes compagnes",
+    "chapitre": "3.11",
+    "statut": "traité",
+    "sources": "V23,V24,V25"
+  },
+  {
+    "id": "PV-031",
+    "libelle": "Plantes pièges",
+    "chapitre": "3.11",
+    "statut": "traité",
+    "sources": "V23,V24,V25"
+  },
+  {
+    "id": "PV-032",
+    "libelle": "Plantes accumulatrices de nutriments",
+    "chapitre": "3.12",
+    "statut": "traité",
+    "sources": "V20,V21,V22,V23,V24,V25,V26"
+  },
+  {
+    "id": "PV-033",
+    "libelle": "Plantes couvre-sol",
+    "chapitre": "3.12",
+    "statut": "traité",
+    "sources": "V20,V21,V22,V23,V24,V25,V26"
+  },
+  {
+    "id": "PV-034",
+    "libelle": "Plantes pionnières",
+    "chapitre": "3.12",
+    "statut": "traité",
+    "sources": "V20,V21,V22,V23,V24,V25,V26"
+  },
+  {
+    "id": "PV-035",
+    "libelle": "Plantes nourricières",
+    "chapitre": "3.12",
+    "statut": "traité",
+    "sources": "V20,V21,V22,V23,V24,V25,V26"
+  },
+  {
+    "id": "PV-036",
+    "libelle": "Plantes mellifères",
+    "chapitre": "3.12",
+    "statut": "traité",
+    "sources": "V20,V21,V22,V23,V24,V25,V26"
+  },
+  {
+    "id": "PV-037",
+    "libelle": "Plantes insectaires",
+    "chapitre": "3.12",
+    "statut": "traité",
+    "sources": "V20,V21,V22,V23,V24,V25,V26"
+  },
+  {
+    "id": "PV-038",
+    "libelle": "Plantes bio-indicatrices",
+    "chapitre": "3.12",
+    "statut": "traité",
+    "sources": "V20,V21,V22,V23,V24,V25,V26"
+  },
+  {
+    "id": "PV-039",
+    "libelle": "Plantes dépolluantes",
+    "chapitre": "3.12",
+    "statut": "traité",
+    "sources": "V20,V21,V22,V23,V24,V25,V26"
+  },
+  {
+    "id": "PV-040",
+    "libelle": "Plantes médicinales",
+    "chapitre": "3.12",
+    "statut": "traité",
+    "sources": "V20,V21,V22,V23,V24,V25,V26"
+  },
+  {
+    "id": "PV-041",
+    "libelle": "ATP",
+    "definition": "Adénosine triphosphate, vecteur énergétique cellulaire.",
+    "chapitre": "3.01",
+    "statut": "défini"
+  },
+  {
+    "id": "PV-042",
+    "libelle": "Rubisco",
+    "definition": "Enzyme de carboxylation et d’oxygénation du RuBP.",
+    "chapitre": "3.01",
+    "statut": "défini"
+  },
+  {
+    "id": "PV-043",
+    "libelle": "PAR",
+    "definition": "Rayonnement photosynthétiquement actif, convention 400–700 nm.",
+    "chapitre": "3.01",
+    "statut": "défini"
+  },
+  {
+    "id": "PV-044",
+    "libelle": "PPFD",
+    "definition": "Densité de flux de photons photosynthétiques.",
+    "chapitre": "3.01",
+    "statut": "défini"
+  },
+  {
+    "id": "PV-045",
+    "libelle": "DLI",
+    "definition": "Intégrale journalière des photons photosynthétiques.",
+    "chapitre": "3.01",
+    "statut": "défini"
+  },
+  {
+    "id": "PV-046",
+    "libelle": "LAI",
+    "definition": "Surface foliaire unilatérale rapportée à la surface du sol.",
+    "chapitre": "3.01",
+    "statut": "défini"
+  },
+  {
+    "id": "PV-047",
+    "libelle": "Photorespiration",
+    "definition": "Recyclage métabolique du 2-phosphoglycolate.",
+    "chapitre": "3.01",
+    "statut": "défini"
+  },
+  {
+    "id": "PV-048",
+    "libelle": "C3",
+    "definition": "Fixation initiale par Rubisco.",
+    "chapitre": "3.01",
+    "statut": "défini"
+  },
+  {
+    "id": "PV-049",
+    "libelle": "C4",
+    "definition": "Concentration spatiale du CO₂ par fixation initiale via PEP carboxylase.",
+    "chapitre": "3.01",
+    "statut": "défini"
+  },
+  {
+    "id": "PV-050",
+    "libelle": "CAM",
+    "definition": "Métabolisme à concentration temporelle du CO₂, souvent nocturne.",
+    "chapitre": "3.01",
+    "statut": "défini"
+  },
+  {
+    "id": "PV-051",
+    "libelle": "Source–puits",
+    "definition": "Relation entre organes exportateurs et importateurs de carbone.",
+    "chapitre": "3.02",
+    "statut": "défini"
+  },
+  {
+    "id": "PV-052",
+    "libelle": "Hypoxie",
+    "definition": "Disponibilité insuffisante de dioxygène.",
+    "chapitre": "3.02",
+    "statut": "défini"
+  },
+  {
+    "id": "PV-053",
+    "libelle": "Xylème",
+    "definition": "Tissu conducteur de l’eau et des solutés minéraux.",
+    "chapitre": "3.03",
+    "statut": "défini"
+  },
+  {
+    "id": "PV-054",
+    "libelle": "Phloème",
+    "definition": "Tissu de transport des assimilats.",
+    "chapitre": "3.03",
+    "statut": "défini"
+  },
+  {
+    "id": "PV-055",
+    "libelle": "VPD",
+    "definition": "Déficit de pression de vapeur d’eau.",
+    "chapitre": "3.03",
+    "statut": "défini"
+  },
+  {
+    "id": "PV-056",
+    "libelle": "Aquaporine",
+    "definition": "Protéine membranaire facilitant le transport de l’eau.",
+    "chapitre": "3.03",
+    "statut": "défini"
+  },
+  {
+    "id": "PV-057",
+    "libelle": "Potentiel hydrique",
+    "definition": "État énergétique de l’eau relatif à un état de référence.",
+    "chapitre": "3.03",
+    "statut": "défini"
+  },
+  {
+    "id": "PV-058",
+    "libelle": "Embolie",
+    "definition": "Présence de gaz interrompant la continuité hydraulique.",
+    "chapitre": "3.03",
+    "statut": "défini"
+  },
+  {
+    "id": "PV-059",
+    "libelle": "CEC",
+    "definition": "Capacité d’échange cationique.",
+    "chapitre": "3.04",
+    "statut": "défini"
+  },
+  {
+    "id": "PV-060",
+    "libelle": "Rhizosphère",
+    "definition": "Zone du sol sous influence des racines.",
+    "chapitre": "3.04",
+    "statut": "défini"
+  },
+  {
+    "id": "PV-061",
+    "libelle": "ABA",
+    "definition": "Acide abscissique, hormone impliquée notamment dans la dormance et le stress hydrique.",
+    "chapitre": "3.05",
+    "statut": "défini"
+  },
+  {
+    "id": "PV-062",
+    "libelle": "GA",
+    "definition": "Gibbérellines, hormones de développement.",
+    "chapitre": "3.05",
+    "statut": "défini"
+  },
+  {
+    "id": "PV-063",
+    "libelle": "FT",
+    "definition": "Protéine impliquée dans l’induction florale.",
+    "chapitre": "3.05",
+    "statut": "défini"
+  },
+  {
+    "id": "PV-064",
+    "libelle": "FLC",
+    "definition": "Répresseur de la floraison chez Arabidopsis.",
+    "chapitre": "3.05",
+    "statut": "défini"
+  },
+  {
+    "id": "PV-065",
+    "libelle": "Vernalisation",
+    "definition": "Acquisition de compétence florale sous l’effet du froid prolongé chez certaines plantes.",
+    "chapitre": "3.05",
+    "statut": "défini"
+  },
+  {
+    "id": "PV-066",
+    "libelle": "ROS",
+    "definition": "Espèces réactives de l’oxygène.",
+    "chapitre": "3.07",
+    "statut": "défini"
+  },
+  {
+    "id": "PV-067",
+    "libelle": "PRR",
+    "definition": "Récepteur de reconnaissance de motifs.",
+    "chapitre": "3.07",
+    "statut": "défini"
+  },
+  {
+    "id": "PV-068",
+    "libelle": "NLR",
+    "definition": "Récepteur immunitaire intracellulaire de la famille NLR.",
+    "chapitre": "3.07",
+    "statut": "défini"
+  },
+  {
+    "id": "PV-069",
+    "libelle": "PTI",
+    "definition": "Immunité déclenchée par la reconnaissance de motifs.",
+    "chapitre": "3.07",
+    "statut": "défini"
+  },
+  {
+    "id": "PV-070",
+    "libelle": "ETI",
+    "definition": "Immunité déclenchée par la détection d’effecteurs.",
+    "chapitre": "3.07",
+    "statut": "défini"
+  },
+  {
+    "id": "PV-071",
+    "libelle": "SAR",
+    "definition": "Résistance systémique acquise.",
+    "chapitre": "3.07",
+    "statut": "défini"
+  },
+  {
+    "id": "PV-072",
+    "libelle": "ISR",
+    "definition": "Résistance systémique induite.",
+    "chapitre": "3.07",
+    "statut": "défini"
+  },
+  {
+    "id": "PV-073",
+    "libelle": "LER",
+    "definition": "Rapport de surface équivalente.",
+    "chapitre": "3.08",
+    "statut": "défini"
+  },
+  {
+    "id": "PV-074",
+    "libelle": "MBOA",
+    "definition": "Produit de transformation de benzoxazinoïdes.",
+    "chapitre": "3.09",
+    "statut": "défini"
+  },
+  {
+    "id": "PV-075",
+    "libelle": "Nitrogénase",
+    "definition": "Complexe enzymatique de réduction du diazote.",
+    "chapitre": "3.10",
+    "statut": "défini"
+  },
+  {
+    "id": "PV-076",
+    "libelle": "Mycorhize",
+    "definition": "Association entre racine et champignon.",
+    "chapitre": "3.10",
+    "statut": "défini"
+  },
+  {
+    "id": "PV-077",
+    "libelle": "BCF",
+    "definition": "Facteur de bioconcentration ; compartiments à préciser.",
+    "chapitre": "3.12",
+    "statut": "défini"
+  },
+  {
+    "id": "PV-078",
+    "libelle": "TF",
+    "definition": "Facteur de translocation ; compartiments à préciser.",
+    "chapitre": "3.12",
+    "statut": "défini"
+  }
+]

@@ -1,0 +1,23 @@
+chapter,topic,status,sources,limits
+11.01,Architecture de référence et objectifs,rédigé,"S11-03, S11-11, S11-19, S11-21",revue ciblée ; modèle ou proposition à valider localement
+11.02,"Taxonomie, nomenclature et cultivars",rédigé,"S11-01, S11-02, S11-03, S11-04",revue ciblée ; modèle ou proposition à valider localement
+11.03,Inventaire des référentiels et stratégie d'acquisition,rédigé,"S11-01, S11-02, S11-04, S11-06, S11-07, S11-08, S11-09, S11-10, S11-23, S11-24",revue ciblée ; modèle ou proposition à valider localement
+11.04,"Ontologie, traits et dictionnaire de données",rédigé,"S11-03, S11-07, S11-09, S11-10, S11-20",revue ciblée ; modèle ou proposition à valider localement
+11.05,"Provenance, niveaux de preuve et contradictions",rédigé,"S11-11, S11-12, S11-09",revue ciblée ; modèle ou proposition à valider localement
+11.06,"Pipeline ETL, qualité et intégration continue",rédigé,"S11-03, S11-05, S11-11, S11-20",revue ciblée ; modèle ou proposition à valider localement
+11.07,Graphe des interactions interspécifiques,rédigé,"S11-05, S11-12",revue ciblée ; modèle ou proposition à valider localement
+11.08,"Allélopathie, toxicité et règles de prudence",rédigé,S11-12 ; proposition expérimentale et exemple arithmétique,revue ciblée ; modèle ou proposition à valider localement
+11.09,Filtrage écologique et modélisation du site,rédigé,"S11-13, S11-14",revue ciblée ; modèle ou proposition à valider localement
+11.10,Algorithme de compatibilité multicritère,rédigé,Modèle original illustratif ; S11-12 pour les limites des relations,revue ciblée ; modèle ou proposition à valider localement
+11.11,Génération automatique de guildes,rédigé,S11-18 ; modèle original,revue ciblée ; modèle ou proposition à valider localement
+11.12,Optimisation spatiale et géomatique,rédigé,"S11-19, S11-18",revue ciblée ; modèle ou proposition à valider localement
+11.13,Modélisation dynamique du jardin-forêt,rédigé,"S11-15, S11-17 ; modèle simplifié original",revue ciblée ; modèle ou proposition à valider localement
+11.14,"Rendements, pertes et incertitudes",rédigé,"S11-15, S11-16, S11-17",revue ciblée ; modèle ou proposition à valider localement
+11.15,Optimisation multicritère et scénarios robustes,rédigé,S11-18 ; formulation originale,revue ciblée ; modèle ou proposition à valider localement
+11.16,Intelligence artificielle et système de recommandation,rédigé,"S11-11, S11-12, S11-20 ; architecture proposée",revue ciblée ; modèle ou proposition à valider localement
+11.17,"API, interopérabilité et contrats",rédigé,"S11-03, S11-09, S11-10, S11-20, S11-21",revue ciblée ; modèle ou proposition à valider localement
+11.18,Architecture applicative Next.js et base relationnelle,rédigé,"S11-19, S11-21 ; proposition d'architecture",revue ciblée ; modèle ou proposition à valider localement
+11.19,"Sécurité, confidentialité et gouvernance",rédigé,"S11-06, S11-11, S11-23",revue ciblée ; modèle ou proposition à valider localement
+11.20,Validation scientifique et statistique,rédigé,"S11-12, S11-17, S11-22",revue ciblée ; modèle ou proposition à valider localement
+11.21,Boucle de terrain et apprentissage progressif,rédigé,"S11-09, S11-11, S11-17",revue ciblée ; modèle ou proposition à valider localement
+11.22,Passage à l'échelle : 5 000 taxons,rédigé,"S11-04, S11-08, S11-18 ; calculs combinatoires",revue ciblée ; modèle ou proposition à valider localement

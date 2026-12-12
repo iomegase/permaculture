@@ -1,0 +1,11 @@
+# Dictionnaire
+- `id` : identifiant stable de notice dans l’espace de nommage AF-05 / AF-CLM / R05.
+- `sources` : clé étrangère vers sources.json ; `source_id` : référence unique.
+- `source_id` et `target_id` dans concept-relations : concepts, non bibliographie.
+- `niveau_preuve` : A, B, C, D ou type de cadre distinct.
+- `valeur`, `borne_basse`, `borne_haute` : nombres ; `nature` et `incertitude` distinguent plages et moyennes. null = non disponible, jamais zéro.
+- `x_m`, `y_m` : coordonnées locales en mètres, nord = y croissant.
+- `rayon_m` : hypothèse de rayon adulte ; null = non renseigné.
+- `plant-candidates` : inventaire indicatif, pas fiche de trait validée.
+- CSV UTF-8, unités explicites, virgule séparatrice, point décimal ; JSON UTF-8.
+- Les gabarits de terrain sont volontairement vides.

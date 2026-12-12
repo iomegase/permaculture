@@ -1,0 +1,47 @@
+id,sujet,chapitre,statut_redaction,niveau_approfondissement,nombre_sources_identifiees,niveau_preuve,donnees_quantitatives,applications,illustrations,limites,validation
+P01,Fondements,,non produit,,0,,,,0,tome non produit,non validé
+P02,Science et biologie des sols,2.01–2.11,manuscrit initial,intermédiaire,23,variable,oui,oui,3,approfondissement et audit requis,provisoire
+P03,Physiologie et biologie végétales,,non produit,,0,,,,0,tome non produit,non validé
+P04,Interactions entre plantes,,non produit,,0,,,,0,tome non produit,non validé
+P05,Design,,non produit,,0,,,,0,tome non produit,non validé
+P06,Hydrologie,,non produit,,0,,,,0,tome non produit,non validé
+P07,Agroforesterie et jardins-forêts,,non produit,,0,,,,0,tome non produit,non validé
+P08,Guildes végétales,,non produit,,0,,,,0,tome non produit,non validé
+P09,Maraîchage sur sol vivant,,non produit,,0,,,,0,tome non produit,non validé
+P10,Fertilité et compostage,,non produit,,0,,,,0,tome non produit,non validé
+P11,Protection des cultures,,non produit,,0,,,,0,tome non produit,non validé
+P12,Biodiversité,,non produit,,0,,,,0,tome non produit,non validé
+P13,Semences et multiplication,,non produit,,0,,,,0,tome non produit,non validé
+P14,Intégration des animaux,,non produit,,0,,,,0,tome non produit,non validé
+P15,Autonomie,,non produit,,0,,,,0,tome non produit,non validé
+P16,Économie,,non produit,,0,,,,0,tome non produit,non validé
+P17,Bases de données et modélisation,,non produit,,0,,,,0,tome non produit,non validé
+P18,Étude de cas indépendante,,non produit,,0,,,,0,tome non produit,non validé
+P02-01,Formation et évolution des sols,2.01,traité dans manuscrit initial,"variable, non exhaustif",2,voir chapitre,selon chapitre,selon chapitre,oui,données et validation à compléter,provisoire
+P02-02,Horizons,2.01,traité dans manuscrit initial,"variable, non exhaustif",2,voir chapitre,selon chapitre,selon chapitre,oui,données et validation à compléter,provisoire
+P02-03,Texture et structure,2.02,traité dans manuscrit initial,"variable, non exhaustif",4,voir chapitre,selon chapitre,selon chapitre,non,données et validation à compléter,provisoire
+P02-04,"Argiles, limons et sables",2.02,traité dans manuscrit initial,"variable, non exhaustif",4,voir chapitre,selon chapitre,selon chapitre,non,données et validation à compléter,provisoire
+P02-05,Porosité et compaction,2.02,traité dans manuscrit initial,"variable, non exhaustif",4,voir chapitre,selon chapitre,selon chapitre,non,données et validation à compléter,provisoire
+P02-06,Complexe organo-minéral,2.04,traité dans manuscrit initial,"variable, non exhaustif",3,voir chapitre,selon chapitre,selon chapitre,non,données et validation à compléter,provisoire
+P02-07,CEC,2.04,traité dans manuscrit initial,"variable, non exhaustif",3,voir chapitre,selon chapitre,selon chapitre,non,données et validation à compléter,provisoire
+P02-08,pH et pouvoir tampon,2.04,traité dans manuscrit initial,"variable, non exhaustif",3,voir chapitre,selon chapitre,selon chapitre,non,données et validation à compléter,provisoire
+P02-09,Conductivité électrique,2.04,traité dans manuscrit initial,"variable, non exhaustif",3,voir chapitre,selon chapitre,selon chapitre,non,données et validation à compléter,provisoire
+P02-10,Matière organique,2.05,traité dans manuscrit initial,"variable, non exhaustif",4,voir chapitre,selon chapitre,selon chapitre,oui,données et validation à compléter,provisoire
+P02-11,Humification et minéralisation,2.05,traité dans manuscrit initial,"variable, non exhaustif",4,voir chapitre,selon chapitre,selon chapitre,oui,données et validation à compléter,provisoire
+P02-12,Rapport C/N,2.05,traité dans manuscrit initial,"variable, non exhaustif",4,voir chapitre,selon chapitre,selon chapitre,oui,données et validation à compléter,provisoire
+P02-13,Biodisponibilité,2.06,traité dans manuscrit initial,"variable, non exhaustif",2,voir chapitre,selon chapitre,selon chapitre,non,données et validation à compléter,provisoire
+P02-14,Macroéléments et oligoéléments,2.06,traité dans manuscrit initial,"variable, non exhaustif",2,voir chapitre,selon chapitre,selon chapitre,non,données et validation à compléter,provisoire
+P02-15,Carences et toxicités,2.06,traité dans manuscrit initial,"variable, non exhaustif",2,voir chapitre,selon chapitre,selon chapitre,non,données et validation à compléter,provisoire
+P02-16,"Bactéries, champignons, protozoaires, nématodes",2.08–2.09,traité dans manuscrit initial,"variable, non exhaustif",5,voir chapitre,selon chapitre,selon chapitre,non,données et validation à compléter,provisoire
+P02-17,Microbiome,2.08,traité dans manuscrit initial,"variable, non exhaustif",3,voir chapitre,selon chapitre,selon chapitre,non,données et validation à compléter,provisoire
+P02-18,Rhizosphère,2.08,traité dans manuscrit initial,"variable, non exhaustif",3,voir chapitre,selon chapitre,selon chapitre,non,données et validation à compléter,provisoire
+P02-19,Exsudats,2.08,traité dans manuscrit initial,"variable, non exhaustif",3,voir chapitre,selon chapitre,selon chapitre,non,données et validation à compléter,provisoire
+P02-20,Mycorhizes,2.08,traité dans manuscrit initial,"variable, non exhaustif",3,voir chapitre,selon chapitre,selon chapitre,non,données et validation à compléter,provisoire
+P02-21,Fixation biologique,2.07,traité dans manuscrit initial,"variable, non exhaustif",1,voir chapitre,selon chapitre,selon chapitre,oui,données et validation à compléter,provisoire
+P02-22,Vers de terre,2.09,traité dans manuscrit initial,"variable, non exhaustif",2,voir chapitre,selon chapitre,selon chapitre,non,données et validation à compléter,provisoire
+P02-23,Réseaux trophiques,2.09,traité dans manuscrit initial,"variable, non exhaustif",2,voir chapitre,selon chapitre,selon chapitre,non,données et validation à compléter,provisoire
+P02-24,Érosion et lessivage,2.11,traité dans manuscrit initial,"variable, non exhaustif",3,voir chapitre,selon chapitre,selon chapitre,non,données et validation à compléter,provisoire
+P02-25,Séquestration C,"2.05, 2.11",traité dans manuscrit initial,"variable, non exhaustif",6,voir chapitre,selon chapitre,selon chapitre,oui,données et validation à compléter,provisoire
+P02-26,Restauration,2.11,traité dans manuscrit initial,"variable, non exhaustif",3,voir chapitre,selon chapitre,selon chapitre,non,données et validation à compléter,provisoire
+P02-27,Analyse de sol,2.10,traité dans manuscrit initial,"variable, non exhaustif",2,voir chapitre,selon chapitre,selon chapitre,non,données et validation à compléter,provisoire
+P02-28,Bio-indication,2.10,traité dans manuscrit initial,"variable, non exhaustif",2,voir chapitre,selon chapitre,selon chapitre,non,données et validation à compléter,provisoire

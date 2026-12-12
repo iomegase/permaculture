@@ -1,0 +1,50 @@
+[
+  {
+    "id": "F06-01",
+    "nom": "Production alimentaire",
+    "indicateur": "kg utilisables/an",
+    "statut": "fonction potentielle ; effet à mesurer"
+  },
+  {
+    "id": "F06-02",
+    "nom": "Couverture",
+    "indicateur": "fraction de sol couvert",
+    "statut": "fonction potentielle ; effet à mesurer"
+  },
+  {
+    "id": "F06-03",
+    "nom": "Fixation N2",
+    "indicateur": "kg N fixé si mesuré",
+    "statut": "fonction potentielle ; effet à mesurer"
+  },
+  {
+    "id": "F06-04",
+    "nom": "Ressource florale",
+    "indicateur": "jours de floraison et visites",
+    "statut": "fonction potentielle ; effet à mesurer"
+  },
+  {
+    "id": "F06-05",
+    "nom": "Habitat auxiliaire",
+    "indicateur": "abondance et dégâts",
+    "statut": "fonction potentielle ; effet à mesurer"
+  },
+  {
+    "id": "F06-06",
+    "nom": "Biomasse",
+    "indicateur": "kg MS/an",
+    "statut": "fonction potentielle ; effet à mesurer"
+  },
+  {
+    "id": "F06-07",
+    "nom": "Protection physique",
+    "indicateur": "vitesse vent relative",
+    "statut": "fonction potentielle ; effet à mesurer"
+  },
+  {
+    "id": "F06-08",
+    "nom": "Stratification",
+    "indicateur": "DLI au niveau cible",
+    "statut": "fonction potentielle ; effet à mesurer"
+  }
+]

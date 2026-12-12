@@ -1,0 +1,2 @@
+# Limites
+Les données scientifiques sont issues d'une revue ciblée, non exhaustive. Les sources horticoles ne sont pas des publications originales. Certains résultats sont consultés par résumé/extrait. Les valeurs de gabarit, quantités et dates sont des hypothèses de préconception. Les plans ne garantissent ni circulation, ni profondeur racinaire, ni irrigation, ni pollinisation. Un examen du terrain et des cultivars est indispensable. Aucun score n'est un modèle prédictif de rendement ou une preuve de compatibilité biologique.

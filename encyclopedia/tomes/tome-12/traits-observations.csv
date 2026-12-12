@@ -1,0 +1,3 @@
+﻿id,taxon_id,trait,value_min,value_max,unit,rootstock,context,source_id,status,sample_size,license
+OBS12-M27,P12-0001,reported_tree_height_range,1.2,1.8,m,M27,"RHS horticultural guidance, mature tree trained as bush; cultivar and conditions affect size",S12-10,documented_guidance,,check source terms before reuse
+OBS12-M9,P12-0001,reported_tree_height_range,1.8,2.4,m,M9,"RHS horticultural guidance, mature tree trained as bush; cultivar and conditions affect size",S12-10,documented_guidance,,check source terms before reuse

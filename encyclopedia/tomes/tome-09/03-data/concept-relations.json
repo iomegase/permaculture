@@ -1,0 +1,82 @@
+[
+  {
+    "subject_id": "C09-005",
+    "predicate": "favorise",
+    "object_id": "C09-006"
+  },
+  {
+    "subject_id": "C09-001",
+    "predicate": "constitue",
+    "object_id": "C09-003"
+  },
+  {
+    "subject_id": "C09-003",
+    "predicate": "contribue_à",
+    "object_id": "C09-004"
+  },
+  {
+    "subject_id": "C09-017",
+    "predicate": "module",
+    "object_id": "C09-018"
+  },
+  {
+    "subject_id": "C09-019",
+    "predicate": "limite",
+    "object_id": "C09-014"
+  },
+  {
+    "subject_id": "C09-015",
+    "predicate": "précède",
+    "object_id": "C09-014"
+  },
+  {
+    "subject_id": "C09-021",
+    "predicate": "est_conservé_dans",
+    "object_id": "C09-026"
+  },
+  {
+    "subject_id": "C09-027",
+    "predicate": "peut_empêcher",
+    "object_id": "C09-031"
+  },
+  {
+    "subject_id": "C09-029",
+    "predicate": "peut_lever",
+    "object_id": "C09-027"
+  },
+  {
+    "subject_id": "C09-030",
+    "predicate": "peut_lever",
+    "object_id": "C09-027"
+  },
+  {
+    "subject_id": "C09-033",
+    "predicate": "peut_produire",
+    "object_id": "C09-032"
+  },
+  {
+    "subject_id": "C09-034",
+    "predicate": "peut_produire",
+    "object_id": "C09-011"
+  },
+  {
+    "subject_id": "C09-037",
+    "predicate": "est_associé_à",
+    "object_id": "C09-038"
+  },
+  {
+    "subject_id": "C09-040",
+    "predicate": "peut_induire",
+    "object_id": "C09-041"
+  },
+  {
+    "subject_id": "C09-048",
+    "predicate": "supporte",
+    "object_id": "C09-047"
+  },
+  {
+    "subject_id": "C09-053",
+    "predicate": "inclut",
+    "object_id": "C09-054"
+  }
+]

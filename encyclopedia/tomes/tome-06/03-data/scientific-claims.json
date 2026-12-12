@@ -1,0 +1,201 @@
+[
+  {
+    "id": "E06-001",
+    "emetteur": "Systèmes agricoles diversifiés",
+    "cible": "Services écosystémiques",
+    "affirmation": "Effets moyens favorables sur plusieurs services sans baisse moyenne de rendement",
+    "niveau_preuve": "A",
+    "source_ids": [
+      "R06-01"
+    ],
+    "donnee": "98 méta-analyses, 5160 études, 41946 comparaisons",
+    "limite": "pas un résultat de guilde",
+    "statut": "documenté dans le contexte de la source"
+  },
+  {
+    "id": "E06-002",
+    "emetteur": "Bandes florales",
+    "cible": "Cultures adjacentes",
+    "affirmation": "Amélioration moyenne de régulation des ravageurs dans la synthèse",
+    "niveau_preuve": "A",
+    "source_ids": [
+      "R06-02"
+    ],
+    "donnee": "16 % en moyenne ; 18 études régulation, 17 pollinisation",
+    "limite": "effet variable ; pas de garantie de rendement",
+    "statut": "documenté dans le contexte de la source"
+  },
+  {
+    "id": "E06-003",
+    "emetteur": "Diversification végétale",
+    "cible": "Herbivores/ennemis naturels",
+    "affirmation": "Effets agrégés selon mécanismes et dispositifs",
+    "niveau_preuve": "A",
+    "source_ids": [
+      "R06-03"
+    ],
+    "donnee": "552 expériences dans 45 articles",
+    "limite": "pas de validation de couple",
+    "statut": "documenté dans le contexte de la source"
+  },
+  {
+    "id": "E06-004",
+    "emetteur": "Tagetes patula",
+    "cible": "Trialeurodes vaporariorum",
+    "affirmation": "Répulsion via limonène sous serre, introduction précoce",
+    "niveau_preuve": "B",
+    "source_ids": [
+      "R06-04"
+    ],
+    "donnee": "non extrait",
+    "limite": "tomate sous serre ; pas extrapolation plein air",
+    "statut": "documenté dans le contexte de la source"
+  },
+  {
+    "id": "E06-005",
+    "emetteur": "Tagetes patula",
+    "cible": "Solanum lycopersicum",
+    "affirmation": "Protection indirecte contre aleurodes dans le dispositif",
+    "niveau_preuve": "B",
+    "source_ids": [
+      "R06-04"
+    ],
+    "donnee": "non extrait",
+    "limite": "effet tardif limité ; pas Calendula",
+    "statut": "documenté dans le contexte de la source"
+  },
+  {
+    "id": "E06-006",
+    "emetteur": "Céréales et légumineuses",
+    "cible": "Système associé",
+    "affirmation": "Complémentarité dans usage de l’azote",
+    "niveau_preuve": "B",
+    "source_ids": [
+      "R06-19",
+      "R06-20"
+    ],
+    "donnee": "non extrait",
+    "limite": "pas de transfert direct garanti",
+    "statut": "documenté dans le contexte de la source"
+  },
+  {
+    "id": "E06-007",
+    "emetteur": "Couvert vivant",
+    "cible": "Arbre fruitier",
+    "affirmation": "Concurrence possible pour eau et azote",
+    "niveau_preuve": "C",
+    "source_ids": [
+      "R06-33",
+      "R06-46"
+    ],
+    "donnee": "non extrait",
+    "limite": "dépend de l’âge et du couvert",
+    "statut": "documenté dans le contexte de la source"
+  },
+  {
+    "id": "E06-008",
+    "emetteur": "Juglans nigra",
+    "cible": "Plantes voisines",
+    "affirmation": "Prudence face à la juglone, preuves paysagères discutées",
+    "niveau_preuve": "D",
+    "source_ids": [
+      "R06-17",
+      "R06-18"
+    ],
+    "donnee": "non extrait",
+    "limite": "ne pas transférer à Juglans regia",
+    "statut": "documenté dans le contexte de la source"
+  },
+  {
+    "id": "E06-009",
+    "emetteur": "Réseau mycorhizien commun",
+    "cible": "Plantes connectées",
+    "affirmation": "Transfert net bénéfique non déductible de la connexion",
+    "niveau_preuve": "C",
+    "source_ids": [
+      "R06-05",
+      "R06-45"
+    ],
+    "donnee": "non extrait",
+    "limite": "contexte forestier ; effets à démontrer",
+    "statut": "documenté dans le contexte de la source"
+  },
+  {
+    "id": "E06-010",
+    "emetteur": "Compétition et rétroaction du sol",
+    "cible": "Espèces végétales étudiées",
+    "affirmation": "Effets souvent négatifs et contextuels",
+    "niveau_preuve": "A",
+    "source_ids": [
+      "R06-47"
+    ],
+    "donnee": "38 études, 150 espèces",
+    "limite": "pas d’évaluation de chaque paire du volume",
+    "statut": "documenté dans le contexte de la source"
+  },
+  {
+    "id": "E06-011",
+    "emetteur": "Vaccinium corymbosum",
+    "cible": "Sol de culture",
+    "affirmation": "pH cible de guide 4,5–5,5",
+    "niveau_preuve": "C",
+    "source_ids": [
+      "R06-12"
+    ],
+    "donnee": "pH 4,5–5,5",
+    "limite": "recommandation horticole régionale",
+    "statut": "documenté dans le contexte de la source"
+  },
+  {
+    "id": "E06-012",
+    "emetteur": "Ribes spp. cultivés",
+    "cible": "Sol de culture",
+    "affirmation": "pH cible du guide ontarien 5,5–7",
+    "niveau_preuve": "C",
+    "source_ids": [
+      "R06-10"
+    ],
+    "donnee": "pH 5,5–7,0",
+    "limite": "pas un optimum universel",
+    "statut": "documenté dans le contexte de la source"
+  },
+  {
+    "id": "E06-013",
+    "emetteur": "Pommier/poirier et certains Prunus",
+    "cible": "Cultivars compatibles",
+    "affirmation": "Besoin de pollen compatible selon cultivar",
+    "niveau_preuve": "C",
+    "source_ids": [
+      "R06-09"
+    ],
+    "donnee": "non extrait",
+    "limite": "vérifier cultivar, phénologie, ploïdie",
+    "statut": "documenté dans le contexte de la source"
+  },
+  {
+    "id": "E06-014",
+    "emetteur": "Hippophae rhamnoides",
+    "cible": "Plant femelle",
+    "affirmation": "Pollinisateur mâle nécessaire aux cultivars dioïques",
+    "niveau_preuve": "C",
+    "source_ids": [
+      "R06-27"
+    ],
+    "donnee": "non extrait",
+    "limite": "sexe et pollen à confirmer",
+    "statut": "documenté dans le contexte de la source"
+  },
+  {
+    "id": "E06-015",
+    "emetteur": "Allium ursinum",
+    "cible": "Consommateur humain",
+    "affirmation": "Confusion possible avec colchique toxique",
+    "niveau_preuve": "C",
+    "source_ids": [
+      "R06-22"
+    ],
+    "donnee": "28 cas déclarés 2020–2022",
+    "limite": "toxicovigilance, pas incidence",
+    "statut": "documenté dans le contexte de la source"
+  }
+]

@@ -1,0 +1,72 @@
+[
+  {
+    "source_id": "PV-001",
+    "relation": "alimente",
+    "cible_id": "PV-003"
+  },
+  {
+    "source_id": "PV-002",
+    "relation": "contribue à",
+    "cible_id": "PV-003"
+  },
+  {
+    "source_id": "PV-004",
+    "relation": "utilise",
+    "cible_id": "PV-053"
+  },
+  {
+    "source_id": "PV-004",
+    "relation": "utilise",
+    "cible_id": "PV-054"
+  },
+  {
+    "source_id": "PV-005",
+    "relation": "dépend notamment de",
+    "cible_id": "PV-055"
+  },
+  {
+    "source_id": "PV-006",
+    "relation": "mobilise",
+    "cible_id": "PV-007"
+  },
+  {
+    "source_id": "PV-008",
+    "relation": "comprend",
+    "cible_id": "PV-061"
+  },
+  {
+    "source_id": "PV-009",
+    "relation": "est modulée par",
+    "cible_id": "PV-062"
+  },
+  {
+    "source_id": "PV-013",
+    "relation": "est modulée par",
+    "cible_id": "PV-063"
+  },
+  {
+    "source_id": "PV-017",
+    "relation": "comprend",
+    "cible_id": "PV-069"
+  },
+  {
+    "source_id": "PV-017",
+    "relation": "comprend",
+    "cible_id": "PV-070"
+  },
+  {
+    "source_id": "PV-027",
+    "relation": "peut impliquer",
+    "cible_id": "PV-019"
+  },
+  {
+    "source_id": "PV-020",
+    "relation": "comprend",
+    "cible_id": "PV-076"
+  },
+  {
+    "source_id": "PV-028",
+    "relation": "peut impliquer",
+    "cible_id": "PV-075"
+  }
+]

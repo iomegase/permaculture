@@ -1,0 +1,527 @@
+[
+  {
+    "id": "C07-001",
+    "libelle": "Maraîchage sur sol vivant",
+    "definition": "Démarche visant les fonctions du sol, les flux organiques et une perturbation mécanique adaptée.",
+    "chapitres": "7.01",
+    "langue": "fr"
+  },
+  {
+    "id": "C07-002",
+    "libelle": "Agriculture de conservation",
+    "definition": "Cadre associant perturbation minimale, couverture organique et diversification.",
+    "chapitres": "7.01",
+    "langue": "fr"
+  },
+  {
+    "id": "C07-003",
+    "libelle": "Travail minimal",
+    "definition": "Préparation du sol limitée en fréquence, profondeur ou surface.",
+    "chapitres": "7.02",
+    "langue": "fr"
+  },
+  {
+    "id": "C07-004",
+    "libelle": "Non-travail du sol",
+    "definition": "Implantation sans préparation mécanique généralisée du sol.",
+    "chapitres": "7.01,7.02",
+    "langue": "fr"
+  },
+  {
+    "id": "C07-005",
+    "libelle": "Compaction",
+    "definition": "Réduction du volume poreux sous contrainte mécanique.",
+    "chapitres": "7.02",
+    "langue": "fr"
+  },
+  {
+    "id": "C07-006",
+    "libelle": "Pénétrométrie",
+    "definition": "Mesure de résistance mécanique à la pénétration selon protocole.",
+    "chapitres": "7.02",
+    "langue": "fr"
+  },
+  {
+    "id": "C07-007",
+    "libelle": "Planche permanente",
+    "definition": "Surface cultivée fixe, distincte des voies de circulation.",
+    "chapitres": "7.03",
+    "langue": "fr"
+  },
+  {
+    "id": "C07-008",
+    "libelle": "Surface nette",
+    "definition": "Surface effectivement destinée aux cultures dans le périmètre défini.",
+    "chapitres": "7.03,7.17",
+    "langue": "fr"
+  },
+  {
+    "id": "C07-009",
+    "libelle": "Emprise brute",
+    "definition": "Surface totale comprenant espaces annexes du périmètre défini.",
+    "chapitres": "7.03",
+    "langue": "fr"
+  },
+  {
+    "id": "C07-010",
+    "libelle": "Densité de plantation",
+    "definition": "Nombre d'emplacements ou plants rapporté à une surface.",
+    "chapitres": "7.03",
+    "langue": "fr"
+  },
+  {
+    "id": "C07-011",
+    "libelle": "Paillage",
+    "definition": "Couverture du sol par un matériau mort ou un dispositif physique.",
+    "chapitres": "7.04",
+    "langue": "fr"
+  },
+  {
+    "id": "C07-012",
+    "libelle": "Occultation",
+    "definition": "Privation temporaire de lumière par couverture opaque.",
+    "chapitres": "7.04",
+    "langue": "fr"
+  },
+  {
+    "id": "C07-013",
+    "libelle": "Solarisation",
+    "definition": "Traitement thermique du sol par effet solaire sous couverture appropriée.",
+    "chapitres": "7.04",
+    "langue": "fr"
+  },
+  {
+    "id": "C07-014",
+    "libelle": "Banque de graines",
+    "definition": "Ensemble des graines viables présentes dans le sol.",
+    "chapitres": "7.05",
+    "langue": "fr"
+  },
+  {
+    "id": "C07-015",
+    "libelle": "Faux-semis",
+    "definition": "Préparation favorisant une levée d'adventices avant élimination et semis de la culture.",
+    "chapitres": "7.05",
+    "langue": "fr"
+  },
+  {
+    "id": "C07-016",
+    "libelle": "Rhizome",
+    "definition": "Tige souterraine susceptible de porter bourgeons et réserves.",
+    "chapitres": "7.05",
+    "langue": "fr"
+  },
+  {
+    "id": "C07-017",
+    "libelle": "Couvert végétal",
+    "definition": "Culture principalement implantée pour des fonctions non directement marchandes.",
+    "chapitres": "7.06",
+    "langue": "fr"
+  },
+  {
+    "id": "C07-018",
+    "libelle": "Engrais vert",
+    "definition": "Couvert restitué pour contribuer à la fertilité.",
+    "chapitres": "7.06",
+    "langue": "fr"
+  },
+  {
+    "id": "C07-019",
+    "libelle": "Capture de nitrate",
+    "definition": "Prélèvement de nitrate du sol par la végétation.",
+    "chapitres": "7.06",
+    "langue": "fr"
+  },
+  {
+    "id": "C07-020",
+    "libelle": "Fixation biologique de l'azote",
+    "definition": "Conversion de N₂ atmosphérique en formes assimilables par des microorganismes diazotrophes.",
+    "chapitres": "7.06",
+    "langue": "fr"
+  },
+  {
+    "id": "C07-021",
+    "libelle": "Nodulation",
+    "definition": "Formation de nodules racinaires liés à certaines symbioses fixatrices.",
+    "chapitres": "7.06",
+    "langue": "fr"
+  },
+  {
+    "id": "C07-022",
+    "libelle": "Rhizodéposition",
+    "definition": "Transfert de composés d'origine racinaire au sol.",
+    "chapitres": "7.06",
+    "langue": "fr"
+  },
+  {
+    "id": "C07-023",
+    "libelle": "Matière sèche",
+    "definition": "Masse après élimination de l'eau selon méthode de mesure.",
+    "chapitres": "7.06,7.10,7.11",
+    "langue": "fr"
+  },
+  {
+    "id": "C07-024",
+    "libelle": "Rotation",
+    "definition": "Succession de cultures et couverts sur une unité spatiale définie.",
+    "chapitres": "7.07",
+    "langue": "fr"
+  },
+  {
+    "id": "C07-025",
+    "libelle": "Association culturale",
+    "definition": "Culture simultanée de plusieurs espèces sur une surface.",
+    "chapitres": "7.07",
+    "langue": "fr"
+  },
+  {
+    "id": "C07-026",
+    "libelle": "Rapport de surface équivalente (LER)",
+    "definition": "Somme des rendements relatifs des composantes associées par rapport à leurs monocultures.",
+    "chapitres": "7.07",
+    "langue": "fr"
+  },
+  {
+    "id": "C07-027",
+    "libelle": "Intensification écologique",
+    "definition": "Mobilisation de processus écologiques pour soutenir les performances agricoles.",
+    "chapitres": "7.07",
+    "langue": "fr"
+  },
+  {
+    "id": "C07-028",
+    "libelle": "Germination",
+    "definition": "Reprise de croissance de l'embryon d'une graine viable.",
+    "chapitres": "7.08",
+    "langue": "fr"
+  },
+  {
+    "id": "C07-029",
+    "libelle": "Levée",
+    "definition": "Émergence observable d'une plantule au-dessus du sol.",
+    "chapitres": "7.08",
+    "langue": "fr"
+  },
+  {
+    "id": "C07-030",
+    "libelle": "GDD",
+    "definition": "Somme de degrés-jours au-dessus d'une température de base.",
+    "chapitres": "7.08",
+    "langue": "fr"
+  },
+  {
+    "id": "C07-031",
+    "libelle": "Endurcissement",
+    "definition": "Acclimatation progressive d'un plant à ses conditions d'implantation.",
+    "chapitres": "7.08",
+    "langue": "fr"
+  },
+  {
+    "id": "C07-032",
+    "libelle": "Substrat",
+    "definition": "Milieu physique et chimique de croissance racinaire.",
+    "chapitres": "7.08",
+    "langue": "fr"
+  },
+  {
+    "id": "C07-033",
+    "libelle": "Occupation de planche",
+    "definition": "Intervalle de temps réservé à un cycle et sa transition.",
+    "chapitres": "7.08,7.18",
+    "langue": "fr"
+  },
+  {
+    "id": "C07-034",
+    "libelle": "Serre froide",
+    "definition": "Abri de culture sans chauffage principal permanent.",
+    "chapitres": "7.09",
+    "langue": "fr"
+  },
+  {
+    "id": "C07-035",
+    "libelle": "Déficit de pression de vapeur (VPD)",
+    "definition": "Écart entre pression de vapeur saturante et pression effective de vapeur.",
+    "chapitres": "7.09",
+    "langue": "fr"
+  },
+  {
+    "id": "C07-036",
+    "libelle": "Point de rosée",
+    "definition": "Température de saturation de l'air à teneur en vapeur donnée.",
+    "chapitres": "7.09",
+    "langue": "fr"
+  },
+  {
+    "id": "C07-037",
+    "libelle": "Intégrale lumineuse journalière (DLI)",
+    "definition": "Somme journalière du flux de photons photosynthétiques par surface.",
+    "chapitres": "7.09",
+    "langue": "fr"
+  },
+  {
+    "id": "C07-038",
+    "libelle": "Conductivité électrique",
+    "definition": "Indicateur des propriétés conductrices d'un extrait ou d'une solution, dépendant des ions et de la méthode.",
+    "chapitres": "7.09,7.15",
+    "langue": "fr"
+  },
+  {
+    "id": "C07-039",
+    "libelle": "Ammonification",
+    "definition": "Transformation d'azote organique en ammonium.",
+    "chapitres": "7.10",
+    "langue": "fr"
+  },
+  {
+    "id": "C07-040",
+    "libelle": "Nitrification",
+    "definition": "Oxydation microbienne de l'ammonium en nitrite puis nitrate.",
+    "chapitres": "7.10",
+    "langue": "fr"
+  },
+  {
+    "id": "C07-041",
+    "libelle": "Dénitrification",
+    "definition": "Réduction microbienne de formes oxydées de l'azote vers des produits gazeux.",
+    "chapitres": "7.10",
+    "langue": "fr"
+  },
+  {
+    "id": "C07-042",
+    "libelle": "Immobilisation",
+    "definition": "Assimilation de nutriments minéraux dans la biomasse microbienne.",
+    "chapitres": "7.10,7.13",
+    "langue": "fr"
+  },
+  {
+    "id": "C07-043",
+    "libelle": "Minéralisation",
+    "definition": "Transformation de composés organiques en formes minérales.",
+    "chapitres": "7.10",
+    "langue": "fr"
+  },
+  {
+    "id": "C07-044",
+    "libelle": "Coefficient d'équivalence azotée (KeqN)",
+    "definition": "Rapport d'effet fertilisant à une référence minérale dans des conditions définies.",
+    "chapitres": "7.10,7.14",
+    "langue": "fr"
+  },
+  {
+    "id": "C07-045",
+    "libelle": "Bilan de fertilité",
+    "definition": "Comptabilité des flux et stocks nutritifs avec frontières et périodes définies.",
+    "chapitres": "7.10,7.18",
+    "langue": "fr"
+  },
+  {
+    "id": "C07-046",
+    "libelle": "Phosphore extractible",
+    "definition": "Fraction mesurée par une méthode analytique, indicatrice de disponibilité selon calibration.",
+    "chapitres": "7.10,7.17",
+    "langue": "fr"
+  },
+  {
+    "id": "C07-047",
+    "libelle": "Compostage aérobie",
+    "definition": "Décomposition contrôlée de matières organiques en présence d'oxygène.",
+    "chapitres": "7.11",
+    "langue": "fr"
+  },
+  {
+    "id": "C07-048",
+    "libelle": "Phase thermophile",
+    "definition": "Période de compostage caractérisée par activité et température élevées.",
+    "chapitres": "7.11",
+    "langue": "fr"
+  },
+  {
+    "id": "C07-049",
+    "libelle": "Rapport C/N",
+    "definition": "Rapport des masses élémentaires de carbone et d'azote.",
+    "chapitres": "7.11",
+    "langue": "fr"
+  },
+  {
+    "id": "C07-050",
+    "libelle": "Stabilité du compost",
+    "definition": "Faible activité de dégradation résiduelle selon mesure.",
+    "chapitres": "7.11",
+    "langue": "fr"
+  },
+  {
+    "id": "C07-051",
+    "libelle": "Maturité du compost",
+    "definition": "Aptitude agronomique à un usage donné sans inhibition majeure attendue.",
+    "chapitres": "7.11",
+    "langue": "fr"
+  },
+  {
+    "id": "C07-052",
+    "libelle": "Hygiénisation",
+    "definition": "Réduction validée des dangers biologiques selon un procédé et des contrôles définis.",
+    "chapitres": "7.11,7.14",
+    "langue": "fr"
+  },
+  {
+    "id": "C07-053",
+    "libelle": "Lombricompostage",
+    "definition": "Transformation de matières organiques par vers et microorganismes associés.",
+    "chapitres": "7.12",
+    "langue": "fr"
+  },
+  {
+    "id": "C07-054",
+    "libelle": "Bokashi",
+    "definition": "Famille de procédés de fermentation organique, sans produit universel.",
+    "chapitres": "7.12",
+    "langue": "fr"
+  },
+  {
+    "id": "C07-055",
+    "libelle": "Microorganismes efficaces (EM)",
+    "definition": "Inoculants microbiens commercialisés sous cette appellation.",
+    "chapitres": "7.12",
+    "langue": "fr"
+  },
+  {
+    "id": "C07-056",
+    "libelle": "Bois raméal fragmenté (BRF)",
+    "definition": "Fragments de branches utilisées comme couverture ou amendement.",
+    "chapitres": "7.13",
+    "langue": "fr"
+  },
+  {
+    "id": "C07-057",
+    "libelle": "Lignocellulose",
+    "definition": "Ensemble structural notamment cellulose, hémicelluloses et lignine.",
+    "chapitres": "7.13",
+    "langue": "fr"
+  },
+  {
+    "id": "C07-058",
+    "libelle": "Biochar",
+    "definition": "Matériau carboné de conversion thermochimique de biomasse pour usage défini.",
+    "chapitres": "7.13",
+    "langue": "fr"
+  },
+  {
+    "id": "C07-059",
+    "libelle": "Fumier",
+    "definition": "Mélange de déjections et litière en proportions variables.",
+    "chapitres": "7.14",
+    "langue": "fr"
+  },
+  {
+    "id": "C07-060",
+    "libelle": "Lisier",
+    "definition": "Effluent d'élevage principalement liquide.",
+    "chapitres": "7.14",
+    "langue": "fr"
+  },
+  {
+    "id": "C07-061",
+    "libelle": "Amendement",
+    "definition": "Produit visant une modification de propriétés du sol.",
+    "chapitres": "7.15",
+    "langue": "fr"
+  },
+  {
+    "id": "C07-062",
+    "libelle": "Fertilisant",
+    "definition": "Produit destiné notamment à apporter des éléments nutritifs.",
+    "chapitres": "7.14,7.15",
+    "langue": "fr"
+  },
+  {
+    "id": "C07-063",
+    "libelle": "Valeur neutralisante",
+    "definition": "Capacité d'un amendement à neutraliser l'acidité selon une convention de mesure.",
+    "chapitres": "7.15",
+    "langue": "fr"
+  },
+  {
+    "id": "C07-064",
+    "libelle": "pH tampon",
+    "definition": "Mesure après ajout d'une solution tampon servant à estimer un besoin de chaulage selon calibration.",
+    "chapitres": "7.15",
+    "langue": "fr"
+  },
+  {
+    "id": "C07-065",
+    "libelle": "Extrait fermenté",
+    "definition": "Préparation liquide issue de transformations microbiennes.",
+    "chapitres": "7.16",
+    "langue": "fr"
+  },
+  {
+    "id": "C07-066",
+    "libelle": "Thé de compost",
+    "definition": "Extrait aqueux préparé à partir de compost.",
+    "chapitres": "7.16",
+    "langue": "fr"
+  },
+  {
+    "id": "C07-067",
+    "libelle": "Lixiviat",
+    "definition": "Liquide ayant percolé à travers une matière et entraîné des composés.",
+    "chapitres": "7.12,7.16",
+    "langue": "fr"
+  },
+  {
+    "id": "C07-068",
+    "libelle": "PNPP",
+    "definition": "Préparation naturelle peu préoccupante au sens du cadre français applicable.",
+    "chapitres": "7.16",
+    "langue": "fr"
+  },
+  {
+    "id": "C07-069",
+    "libelle": "Rendement commercialisable",
+    "definition": "Masse répondant aux critères de vente rapportée à la surface ou à l'unité de culture.",
+    "chapitres": "7.17",
+    "langue": "fr"
+  },
+  {
+    "id": "C07-070",
+    "libelle": "Rendement vendu",
+    "definition": "Masse effectivement vendue rapportée au dénominateur indiqué.",
+    "chapitres": "7.17",
+    "langue": "fr"
+  },
+  {
+    "id": "C07-071",
+    "libelle": "Marge sur charges variables",
+    "definition": "Produit brut diminué des charges variables définies.",
+    "chapitres": "7.17",
+    "langue": "fr"
+  },
+  {
+    "id": "C07-072",
+    "libelle": "Seuil de rentabilité",
+    "definition": "Volume ou produit nécessaire pour couvrir les coûts retenus dans le modèle.",
+    "chapitres": "7.17",
+    "langue": "fr"
+  },
+  {
+    "id": "C07-073",
+    "libelle": "Bloc randomisé",
+    "definition": "Groupe d'unités comparables où l'attribution des traitements est aléatoire.",
+    "chapitres": "7.02,7.18",
+    "langue": "fr"
+  },
+  {
+    "id": "C07-074",
+    "libelle": "Bilan entrée-sortie",
+    "definition": "Différence entre flux entrants et sortants d'un système dans une période.",
+    "chapitres": "7.10,7.18",
+    "langue": "fr"
+  },
+  {
+    "id": "C07-075",
+    "libelle": "Traçabilité des lots",
+    "definition": "Identification, origine, analyses et destination de chaque lot.",
+    "chapitres": "7.18",
+    "langue": "fr"
+  }
+]

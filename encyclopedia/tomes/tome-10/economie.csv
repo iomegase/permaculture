@@ -1,0 +1,5 @@
+﻿scenario,ca_eur,taux_variable,charges_variables_eur,charges_fixes_eur,amortissement_eur,travail_valorise_eur,excedent_avant_travail_amort_eur,resultat_economique_eur
+Bas,42000,0.3,12600.0,12000,5000,18000,17400.0,-5600.0
+Central,60000,0.3,18000.0,12000,5000,18000,30000.0,7000.0
+Haut,72000,0.3,21600.0,12000,5000,18000,38400.0,15400.0
+Choc conjoint,42000,0.38,15960.0,12000,5000,18000,14040.0,-8960.0

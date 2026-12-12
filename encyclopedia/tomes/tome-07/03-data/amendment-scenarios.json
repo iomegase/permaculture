@@ -1,0 +1,41 @@
+[
+  {
+    "id": "AM07-01",
+    "produit": "Compost",
+    "unite": "t fraîche",
+    "N_total_kg_unite": 8.25,
+    "P_total_kg_unite": 2.2,
+    "KeqN": 0.15,
+    "cout_eur_unite": 45,
+    "dose_theorique_30kg_Neff": 24.242424242424242,
+    "P_total_kg_ha": 53.333333333333336,
+    "cout_eur_ha": 1090.909090909091,
+    "nature": "Hypothèse illustrative; ni dose recommandée ni analyse réelle"
+  },
+  {
+    "id": "AM07-02",
+    "produit": "Fumier",
+    "unite": "t fraîche",
+    "N_total_kg_unite": 6,
+    "P_total_kg_unite": 1.5,
+    "KeqN": 0.25,
+    "cout_eur_unite": 25,
+    "dose_theorique_30kg_Neff": 20.0,
+    "P_total_kg_ha": 30.0,
+    "cout_eur_ha": 500.0,
+    "nature": "Hypothèse illustrative; ni dose recommandée ni analyse réelle"
+  },
+  {
+    "id": "AM07-03",
+    "produit": "Lisier",
+    "unite": "m³",
+    "N_total_kg_unite": 4,
+    "P_total_kg_unite": 0.7,
+    "KeqN": 0.55,
+    "cout_eur_unite": 12,
+    "dose_theorique_30kg_Neff": 13.636363636363635,
+    "P_total_kg_ha": 9.545454545454543,
+    "cout_eur_ha": 163.63636363636363,
+    "nature": "Hypothèse illustrative; ni dose recommandée ni analyse réelle"
+  }
+]

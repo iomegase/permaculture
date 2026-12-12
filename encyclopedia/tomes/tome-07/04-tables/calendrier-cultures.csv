@@ -1,0 +1,10 @@
+id,culture,famille,semis,implantation,recolte,conditions,nature,source_ids
+CAL07-01,Tomate,Solanaceae,février–avril,avril–juin,juillet–octobre,"abri froid ; hors gel, cultivar",fenêtre indicative hypothétique – climat tempéré,R07-26;R07-27 (principes généraux; dates non extraites)
+CAL07-02,Laitue,Asteraceae,successifs,mars–octobre,printemps–automne,type variétal et protection,fenêtre indicative hypothétique – climat tempéré,R07-26;R07-27 (principes généraux; dates non extraites)
+CAL07-03,Carotte,Apiaceae,mars–juillet,semis direct,juin–novembre,lit de semences et température,fenêtre indicative hypothétique – climat tempéré,R07-26;R07-27 (principes généraux; dates non extraites)
+CAL07-04,Pois,Fabaceae,février–avril,semis direct,mai–juillet,sol praticable,fenêtre indicative hypothétique – climat tempéré,R07-26;R07-27 (principes généraux; dates non extraites)
+CAL07-05,Haricot,Fabaceae,mai–juillet,semis direct/motte,été–automne,sol réchauffé,fenêtre indicative hypothétique – climat tempéré,R07-26;R07-27 (principes généraux; dates non extraites)
+CAL07-06,Poireau,Amaryllidaceae,février–avril,mai–juillet,automne–hiver,type variétal,fenêtre indicative hypothétique – climat tempéré,R07-26;R07-27 (principes généraux; dates non extraites)
+CAL07-07,Chou d’hiver,Brassicaceae,printemps–été,fin printemps–été,automne–hiver,sanitaire et cultivar,fenêtre indicative hypothétique – climat tempéré,R07-26;R07-27 (principes généraux; dates non extraites)
+CAL07-08,Mâche,Caprifoliaceae,fin été–automne,semis/motte,automne–hiver,lumière et gel,fenêtre indicative hypothétique – climat tempéré,R07-26;R07-27 (principes généraux; dates non extraites)
+CAL07-09,Épinard,Amaranthaceae,printemps ou fin été,semis direct,printemps–automne/hiver,montaison et gel,fenêtre indicative hypothétique – climat tempéré,R07-26;R07-27 (principes généraux; dates non extraites)

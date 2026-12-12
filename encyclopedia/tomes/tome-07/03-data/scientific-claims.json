@@ -1,0 +1,213 @@
+[
+  {
+    "id": "CL07-001",
+    "chapitre": "7.01",
+    "assertion": "Dans la synthèse de grandes cultures, le non-travail réduit en moyenne le rendement de 5,7 % relativement au conventionnel.",
+    "niveau_preuve": "A",
+    "source_ids": [
+      "R07-02"
+    ],
+    "contexte": "610 études; 5 463 comparaisons, 48 cultures, 63 pays.",
+    "limites": "Pas spécifique au MSV ; hétérogénéité élevée."
+  },
+  {
+    "id": "CL07-002",
+    "chapitre": "7.01",
+    "assertion": "Diversification agricole : plusieurs services améliorés sans baisse moyenne de rendement.",
+    "niveau_preuve": "A",
+    "source_ids": [
+      "R07-03"
+    ],
+    "contexte": "98 méta-analyses, 5 160 études originales.",
+    "limites": "Pratiques et systèmes hétérogènes."
+  },
+  {
+    "id": "CL07-003",
+    "chapitre": "7.02",
+    "assertion": "En essai chou–courge, occultation et paillis modifient les performances du non-travail.",
+    "niveau_preuve": "B",
+    "source_ids": [
+      "R07-05"
+    ],
+    "contexte": "Freeville, NY ; quatre blocs, 2015–2018.",
+    "limites": "Deux légumes et un site, ne pas généraliser."
+  },
+  {
+    "id": "CL07-004",
+    "chapitre": "7.04",
+    "assertion": "Le paillis de compost répété peut accroître le phosphore extractible.",
+    "niveau_preuve": "B",
+    "source_ids": [
+      "R07-05"
+    ],
+    "contexte": "Même essai ; mesure modified Morgan.",
+    "limites": "Dose et méthode spécifiques."
+  },
+  {
+    "id": "CL07-005",
+    "chapitre": "7.06",
+    "assertion": "Les couverts non légumineux diminuent en moyenne le lessivage du nitrate de 56 %.",
+    "niveau_preuve": "A",
+    "source_ids": [
+      "R07-11"
+    ],
+    "contexte": "238 observations, 28 études ; comparateur sans couvert.",
+    "limites": "Effet relatif moyen, contexte variable."
+  },
+  {
+    "id": "CL07-006",
+    "chapitre": "7.06",
+    "assertion": "La synthèse 2022 rapporte une diminution moyenne de 69 % du lessivage avec couverts.",
+    "niveau_preuve": "A",
+    "source_ids": [
+      "R07-12"
+    ],
+    "contexte": "Méta-analyse internationale ; comparateur jachère.",
+    "limites": "Population de comparaisons différente de 2018."
+  },
+  {
+    "id": "CL07-007",
+    "chapitre": "7.06",
+    "assertion": "Les couverts sont associés à une accumulation moyenne de C de 0,32 ± 0,08 Mg/ha/an.",
+    "niveau_preuve": "A",
+    "source_ids": [
+      "R07-13"
+    ],
+    "contexte": "Profondeur moyenne 22 cm, période observée jusqu’à 54 ans.",
+    "limites": "Nature de ± non vérifiée ici ; pas de projection linéaire universelle."
+  },
+  {
+    "id": "CL07-008",
+    "chapitre": "7.07",
+    "assertion": "Rotations et multicropping réduisent certains écarts moyens de rendement bio/conventionnel.",
+    "niveau_preuve": "A",
+    "source_ids": [
+      "R07-14"
+    ],
+    "contexte": "Méta-analyse multisystèmes.",
+    "limites": "Pas de prédiction d'un système particulier."
+  },
+  {
+    "id": "CL07-009",
+    "chapitre": "7.09",
+    "assertion": "Le brassage seul ne réduit pas nécessairement l'humidité globale d'un abri froid.",
+    "niveau_preuve": "B/C",
+    "source_ids": [
+      "R07-29"
+    ],
+    "contexte": "Projet CTIFL APAF, extrait de présentation.",
+    "limites": "Conditions et séries individuelles non extraites."
+  },
+  {
+    "id": "CL07-010",
+    "chapitre": "7.10",
+    "assertion": "Les produits résiduaires organiques présentent des flux de P variables selon composition et dose.",
+    "niveau_preuve": "B",
+    "source_ids": [
+      "R07-33"
+    ],
+    "contexte": "QualiAgro, données institutionnelles.",
+    "limites": "Produits et doses particuliers."
+  },
+  {
+    "id": "CL07-011",
+    "chapitre": "7.11",
+    "assertion": "C/N initial proche de 25–30 est un repère technique, pas un optimum universel.",
+    "niveau_preuve": "C",
+    "source_ids": [
+      "R07-17",
+      "R07-18"
+    ],
+    "contexte": "Guides de conduite du compostage.",
+    "limites": "Dépend de biodisponibilité et aération."
+  },
+  {
+    "id": "CL07-012",
+    "chapitre": "7.12",
+    "assertion": "L'essai de quatre ans n'a pas montré d'effet spécifique favorable d'EM sur rendements et qualité du sol.",
+    "niveau_preuve": "B",
+    "source_ids": [
+      "R07-22"
+    ],
+    "contexte": "Suisse, 2003–2006, conditions tempérées, témoins stérilisés.",
+    "limites": "Pas preuve d'absence universelle."
+  },
+  {
+    "id": "CL07-013",
+    "chapitre": "7.12",
+    "assertion": "Rendement commercial moyen supérieur de 26 % dans les études de lombricompost agrégées.",
+    "niveau_preuve": "A",
+    "source_ids": [
+      "R07-47"
+    ],
+    "contexte": "Méta-analyse, 2019.",
+    "limites": "Biais publication possible ; substrats et essais variés."
+  },
+  {
+    "id": "CL07-014",
+    "chapitre": "7.13",
+    "assertion": "Les preuves sur le BRF sont hétérogènes et incomplètes.",
+    "niveau_preuve": "B/C",
+    "source_ids": [
+      "R07-16"
+    ],
+    "contexte": "Revue d'essais tempérés et tropicaux.",
+    "limites": "Matériaux, modalités et espèces différents."
+  },
+  {
+    "id": "CL07-015",
+    "chapitre": "7.13",
+    "assertion": "Le biochar a un gain moyen d'environ 25 % de rendement tropical et pas de gain moyen tempéré dans cette synthèse.",
+    "niveau_preuve": "A",
+    "source_ids": [
+      "R07-15"
+    ],
+    "contexte": "Méta-analyse mondiale 2017.",
+    "limites": "Produit et sol déterminants."
+  },
+  {
+    "id": "CL07-016",
+    "chapitre": "7.14",
+    "assertion": "Les amendements animaux non traités constituent une source potentielle de pathogènes pour les légumes.",
+    "niveau_preuve": "A/B",
+    "source_ids": [
+      "R07-35"
+    ],
+    "contexte": "Évaluation de risque FDA.",
+    "limites": "Pas de délai universel garantissant la sécurité."
+  },
+  {
+    "id": "CL07-017",
+    "chapitre": "7.16",
+    "assertion": "Les effets des thés de compost contre des maladies dépendent des préparations ; la densité bactérienne totale ne suffit pas à prédire l'effet.",
+    "niveau_preuve": "B/C",
+    "source_ids": [
+      "R07-40",
+      "R07-41"
+    ],
+    "contexte": "Revue 2002 et essai Pythium 2004.",
+    "limites": "Substrat et agent particuliers, risques sanitaires."
+  },
+  {
+    "id": "CL07-018",
+    "chapitre": "7.17",
+    "assertion": "Des revenus horaires historiques modélisés de 5,4–9,5 € sont rapportés pour 1 000 m² étudiés.",
+    "niveau_preuve": "C",
+    "source_ids": [
+      "R07-45"
+    ],
+    "contexte": "Cas historique du Bec Hellouin.",
+    "limites": "Non généralisable ; modèle, pas salaire actuel."
+  },
+  {
+    "id": "CL07-019",
+    "chapitre": "7.17",
+    "assertion": "La viabilité simulée de microfermes dépend des systèmes, des ventes et des investissements.",
+    "niveau_preuve": "C",
+    "source_ids": [
+      "R07-46"
+    ],
+    "contexte": "18 scénarios MERLIN.",
+    "limites": "Hypothèses de modèle ; pas rendement garanti."
+  }
+]

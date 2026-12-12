@@ -1,0 +1,92 @@
+[
+  {
+    "source_concept": "SOL-002",
+    "relation": "produit",
+    "target_concept": "SOL-003",
+    "statut": "relation conceptuelle contextuelle"
+  },
+  {
+    "source_concept": "SOL-004",
+    "relation": "influence",
+    "target_concept": "SOL-006",
+    "statut": "relation conceptuelle contextuelle"
+  },
+  {
+    "source_concept": "SOL-005",
+    "relation": "influence",
+    "target_concept": "SOL-007",
+    "statut": "relation conceptuelle contextuelle"
+  },
+  {
+    "source_concept": "SOL-008",
+    "relation": "réduit généralement",
+    "target_concept": "SOL-007",
+    "statut": "relation conceptuelle contextuelle"
+  },
+  {
+    "source_concept": "SOL-007",
+    "relation": "influence",
+    "target_concept": "SOL-011",
+    "statut": "relation conceptuelle contextuelle"
+  },
+  {
+    "source_concept": "SOL-009",
+    "relation": "borne supérieure de",
+    "target_concept": "SOL-011",
+    "statut": "relation conceptuelle contextuelle"
+  },
+  {
+    "source_concept": "SOL-010",
+    "relation": "borne inférieure conventionnelle de",
+    "target_concept": "SOL-011",
+    "statut": "relation conceptuelle contextuelle"
+  },
+  {
+    "source_concept": "SOL-013",
+    "relation": "influence",
+    "target_concept": "SOL-012",
+    "statut": "relation conceptuelle contextuelle"
+  },
+  {
+    "source_concept": "SOL-016",
+    "relation": "contribue à",
+    "target_concept": "SOL-012",
+    "statut": "relation conceptuelle contextuelle"
+  },
+  {
+    "source_concept": "SOL-016",
+    "relation": "substrat de",
+    "target_concept": "SOL-017",
+    "statut": "relation conceptuelle contextuelle"
+  },
+  {
+    "source_concept": "SOL-027",
+    "relation": "modifie",
+    "target_concept": "SOL-026",
+    "statut": "relation conceptuelle contextuelle"
+  },
+  {
+    "source_concept": "SOL-026",
+    "relation": "habitat de",
+    "target_concept": "SOL-025",
+    "statut": "relation conceptuelle contextuelle"
+  },
+  {
+    "source_concept": "SOL-023",
+    "relation": "produit nitrate susceptible de",
+    "target_concept": "SOL-034",
+    "statut": "relation conceptuelle contextuelle"
+  },
+  {
+    "source_concept": "SOL-035",
+    "relation": "peut réduire",
+    "target_concept": "SOL-033",
+    "statut": "relation conceptuelle contextuelle"
+  },
+  {
+    "source_concept": "SOL-035",
+    "relation": "peut augmenter",
+    "target_concept": "SOL-019",
+    "statut": "relation conceptuelle contextuelle"
+  }
+]

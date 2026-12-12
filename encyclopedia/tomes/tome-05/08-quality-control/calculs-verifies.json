@@ -1,0 +1,290 @@
+[
+  {
+    "feuille": "Espace",
+    "cellule": "B12",
+    "valeur": 33.333333333333336,
+    "attendu": 33.333333333333336
+  },
+  {
+    "feuille": "Espace",
+    "cellule": "B13",
+    "valeur": 100,
+    "attendu": 100
+  },
+  {
+    "feuille": "Espace",
+    "cellule": "B14",
+    "valeur": 15.904312808798329,
+    "attendu": 15.904312808798329
+  },
+  {
+    "feuille": "Espace",
+    "cellule": "B15",
+    "valeur": 5.45,
+    "attendu": 5.45
+  },
+  {
+    "feuille": "Lumière",
+    "cellule": "B12",
+    "valeur": 17.28,
+    "attendu": 17.28
+  },
+  {
+    "feuille": "Lumière",
+    "cellule": "B13",
+    "valeur": 19.20499086207541,
+    "attendu": 19.204990862075412
+  },
+  {
+    "feuille": "Lumière",
+    "cellule": "B14",
+    "valeur": 5.761497258622622,
+    "attendu": 5.761497258622624
+  },
+  {
+    "feuille": "Lumière",
+    "cellule": "B15",
+    "valeur": 10.392304845413264,
+    "attendu": 10.392304845413264
+  },
+  {
+    "feuille": "Eau",
+    "cellule": "B13",
+    "valeur": 4,
+    "attendu": 4
+  },
+  {
+    "feuille": "Eau",
+    "cellule": "B14",
+    "valeur": 1.7671458676442586,
+    "attendu": 1.7671458676442586
+  },
+  {
+    "feuille": "Eau",
+    "cellule": "B15",
+    "valeur": 11.317684842090335,
+    "attendu": 11.317684842090335
+  },
+  {
+    "feuille": "Carbone",
+    "cellule": "B8",
+    "valeur": 0.705,
+    "attendu": 0.705
+  },
+  {
+    "feuille": "Carbone",
+    "cellule": "B9",
+    "valeur": 0.945,
+    "attendu": 0.945
+  },
+  {
+    "feuille": "Carbone",
+    "cellule": "B10",
+    "valeur": 3.465,
+    "attendu": 3.465
+  },
+  {
+    "feuille": "LER",
+    "cellule": "B9",
+    "valeur": 1.2000000000000002,
+    "attendu": 1.2
+  },
+  {
+    "feuille": "LER",
+    "cellule": "B10",
+    "valeur": 16.666666666666675,
+    "attendu": 16.666666666666664
+  },
+  {
+    "feuille": "Champignons",
+    "cellule": "B8",
+    "valeur": 22.5,
+    "attendu": 22.5
+  },
+  {
+    "feuille": "Champignons",
+    "cellule": "B9",
+    "valeur": 19.125,
+    "attendu": 19.125
+  },
+  {
+    "feuille": "Scénarios",
+    "cellule": "B18",
+    "valeur": 157.6,
+    "attendu": 157.6
+  },
+  {
+    "feuille": "Scénarios",
+    "cellule": "B19",
+    "valeur": 118.19999999999999,
+    "attendu": 118.19999999999999
+  },
+  {
+    "feuille": "Scénarios",
+    "cellule": "B20",
+    "valeur": 0.19699999999999998,
+    "attendu": 0.19699999999999998
+  },
+  {
+    "feuille": "Scénarios",
+    "cellule": "B21",
+    "valeur": 47490,
+    "attendu": 47490.0
+  },
+  {
+    "feuille": "Scénarios",
+    "cellule": "B22",
+    "valeur": 2.957036114570361,
+    "attendu": 2.957036114570361
+  },
+  {
+    "feuille": "Scénarios",
+    "cellule": "B23",
+    "valeur": 0.7387499999999999,
+    "attendu": 0.7387499999999999
+  },
+  {
+    "feuille": "Scénarios",
+    "cellule": "C18",
+    "valeur": 394,
+    "attendu": 394.0
+  },
+  {
+    "feuille": "Scénarios",
+    "cellule": "C19",
+    "valeur": 334.9,
+    "attendu": 334.9
+  },
+  {
+    "feuille": "Scénarios",
+    "cellule": "C20",
+    "valeur": 0.5581666666666666,
+    "attendu": 0.5581666666666666
+  },
+  {
+    "feuille": "Scénarios",
+    "cellule": "C21",
+    "valeur": 134555,
+    "attendu": 134555.0
+  },
+  {
+    "feuille": "Scénarios",
+    "cellule": "C22",
+    "valeur": 8.37826899128269,
+    "attendu": 8.37826899128269
+  },
+  {
+    "feuille": "Scénarios",
+    "cellule": "C23",
+    "valeur": 2.0931249999999997,
+    "attendu": 2.0931249999999997
+  },
+  {
+    "feuille": "Scénarios",
+    "cellule": "D18",
+    "valeur": 658,
+    "attendu": 658
+  },
+  {
+    "feuille": "Scénarios",
+    "cellule": "D19",
+    "valeur": 592.2,
+    "attendu": 592.2
+  },
+  {
+    "feuille": "Scénarios",
+    "cellule": "D20",
+    "valeur": 0.9870000000000001,
+    "attendu": 0.9870000000000001
+  },
+  {
+    "feuille": "Scénarios",
+    "cellule": "D21",
+    "valeur": 239940,
+    "attendu": 239940.0
+  },
+  {
+    "feuille": "Scénarios",
+    "cellule": "D22",
+    "valeur": 14.940224159402241,
+    "attendu": 14.940224159402241
+  },
+  {
+    "feuille": "Scénarios",
+    "cellule": "D23",
+    "valeur": 3.7012500000000004,
+    "attendu": 3.7012500000000004
+  },
+  {
+    "feuille": "Croissance",
+    "cellule": "B12",
+    "valeur": 1.2816586576067515,
+    "attendu": 1.2816586576067515
+  },
+  {
+    "feuille": "Croissance",
+    "cellule": "C12",
+    "valeur": 5.160533762592225,
+    "attendu": 5.160533762592225
+  },
+  {
+    "feuille": "Croissance",
+    "cellule": "E12",
+    "valeur": 30,
+    "attendu": 30.0
+  },
+  {
+    "feuille": "Croissance",
+    "cellule": "B13",
+    "valeur": 1.7691359203138675,
+    "attendu": 1.7691359203138675
+  },
+  {
+    "feuille": "Croissance",
+    "cellule": "C13",
+    "valeur": 9.832688334215415,
+    "attendu": 9.832688334215415
+  },
+  {
+    "feuille": "Croissance",
+    "cellule": "E13",
+    "valeur": 72,
+    "attendu": 72.0
+  },
+  {
+    "feuille": "Croissance",
+    "cellule": "B14",
+    "valeur": 2.131420377880825,
+    "attendu": 2.131420377880825
+  },
+  {
+    "feuille": "Croissance",
+    "cellule": "C14",
+    "valeur": 14.27210722767988,
+    "attendu": 14.27210722767988
+  },
+  {
+    "feuille": "Croissance",
+    "cellule": "E14",
+    "valeur": 108,
+    "attendu": 108.0
+  },
+  {
+    "feuille": "Croissance",
+    "cellule": "B15",
+    "valeur": 2.2207586252000686,
+    "attendu": 2.2207586252000686
+  },
+  {
+    "feuille": "Croissance",
+    "cellule": "C15",
+    "valeur": 15.493608855594633,
+    "attendu": 15.493608855594633
+  },
+  {
+    "feuille": "Croissance",
+    "cellule": "E15",
+    "valeur": 102,
+    "attendu": 102.0
+  }
+]
