@@ -112,7 +112,8 @@ def references(fichier):
     lignes = ["# Références", ""]
     for s in donnees:
         annee = f" ({s['annee']})" if s.get("annee") else ""
-        lignes.append(f"- **{s['id']}** — {s.get('auteurs', '')}{annee}. {s['titre']}. {s.get('url') or ''}")
+        auteurs = f"{s['auteurs']}{annee}. " if s.get("auteurs") else ""
+        lignes.append(f"- **{s['id']}** — {auteurs}{s['titre']}. {s.get('url') or ''}")
     return "\n".join(lignes)
 
 
