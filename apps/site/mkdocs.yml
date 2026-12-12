@@ -1,0 +1,51 @@
+# Configuration de base ; build.py ajoute le menu et écrit .build/mkdocs.yml.
+site_name: Permaculture
+site_description: Encyclopédie scientifique, agronomique et technique de la permaculture
+site_url: https://iomegase.github.io/permaculture/
+repo_url: https://github.com/iomegase/permaculture
+repo_name: iomegase/permaculture
+edit_uri: ""
+copyright: Tous droits réservés. Licence à définir.
+docs_dir: docs
+site_dir: html
+theme:
+  name: material
+  language: fr
+  custom_dir: overrides
+  font: false   # polices du système, aucun appel à Google Fonts
+  icon:
+    logo: material/sprout
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: custom
+      accent: custom
+      toggle: {icon: material/weather-night, name: Passer en mode sombre}
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: custom
+      accent: custom
+      toggle: {icon: material/weather-sunny, name: Passer en mode clair}
+  features:
+    - navigation.indexes
+    - navigation.prune
+    - navigation.top
+    - navigation.footer
+    - search.highlight
+    - search.suggest
+    - toc.follow
+extra_css: [assets/site.css]
+plugins:
+  - search:
+      lang: fr
+markdown_extensions:
+  - attr_list
+  - md_in_html
+  - tables
+  - sane_lists
+  - toc:
+      permalink: true
+validation:
+  links:
+    not_found: warn
+    anchors: warn

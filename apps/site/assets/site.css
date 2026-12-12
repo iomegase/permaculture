@@ -1,0 +1,21 @@
+:root, [data-md-color-primary="custom"] {
+  --md-primary-fg-color: #2f5a45;
+  --md-primary-fg-color--light: #4c7a62;
+  --md-primary-fg-color--dark: #1f4030;
+  --md-primary-bg-color: #fff;
+}
+[data-md-color-accent="custom"] { --md-accent-fg-color: #9a5a22; }
+[data-md-color-scheme="default"] { --md-typeset-a-color: #2a6a4c; }
+[data-md-color-scheme="slate"] { --md-typeset-a-color: #8fcaa9; }
+.md-banner { background: #f3e6c8; color: #3d2f10; }
+.md-banner a { color: inherit; text-decoration: underline; }
+.md-typeset { line-height: 1.65; }
+/* Figures conçues sur fond clair : on le garde en mode sombre. */
+.md-typeset img { background: #fff; border-radius: 4px; }
+.md-typeset ol.tomes { list-style: none; margin: 1.5rem 0; padding: 0; }
+.md-typeset ol.tomes li { display: flex; gap: 1rem; margin: 0; padding: .9rem 0;
+  border-top: 1px solid var(--md-default-fg-color--lightest); }
+.tomes .num { flex: 0 0 2rem; font-size: 1.2rem; font-weight: 700; color: var(--md-typeset-a-color); }
+.tomes .titre { display: block; font-size: .95rem; font-weight: 700; }
+.tomes .infos { font-size: .72rem; color: var(--md-default-fg-color--light); }
+.md-typeset .md-button:not(:hover) { color: var(--md-typeset-a-color); border-color: currentColor; }
