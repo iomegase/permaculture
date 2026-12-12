@@ -15,8 +15,6 @@ TOMES = ROOT / "encyclopedia/tomes"
 OUT = SITE / ".build"
 DOCS = OUT / "docs"
 
-# Le tome 13 décrit une propriété réelle (commune, parcelles, prix) : il n'est
-# pas publié ici. L'ajouter demande une décision explicite.
 TITRES = {
     1: "Fondements scientifiques de la permaculture",
     2: "Science, biologie et fertilité des sols",
@@ -30,6 +28,7 @@ TITRES = {
     10: "Autonomie alimentaire, énergétique et économie",
     11: "Bases de données, modélisation informatique et algorithmes",
     12: "Catalogue botanique, fiches techniques et annexes",
+    13: "La Ferme des Amandèches",
 }
 QUALITE = [("scientific-audit", "Audit scientifique"), ("limitations", "Limites"),
            ("missing-data", "Données manquantes")]
@@ -106,8 +105,8 @@ def ecrire(dossier, nom, texte, defaut=""):
     return {titre: f"{dossier}/{nom}.md"}
 
 
-def references(src):
-    donnees = json.loads((src / "03-data/sources.json").read_text(encoding="utf-8-sig"))
+def references(fichier):
+    donnees = json.loads(fichier.read_text(encoding="utf-8-sig"))
     if isinstance(donnees, dict):
         donnees = next(v for v in donnees.values() if isinstance(v, list))
     lignes = ["# Références", ""]
@@ -151,7 +150,7 @@ def tome_en_fichiers(n, src, dossier):
                and f.stem != "bibliographie"]
     annexes.append(ecrire(dossier, "figures", figures(
         sorted((src / "05-illustrations/svg").glob("*.svg")), dossier, textes)))
-    annexes.append(ecrire(dossier, "references", references(src)))
+    annexes.append(ecrire(dossier, "references", references(src / "03-data/sources.json")))
     for nom, titre in QUALITE:
         f = src / f"08-quality-control/{nom}.md"
         if f.exists():
@@ -161,8 +160,9 @@ def tome_en_fichiers(n, src, dossier):
 
 
 def tome_d_un_bloc(n, src, dossier):
-    """Tomes 10 à 12 : un seul manuscrit, découpé à chaque titre de chapitre."""
-    texte = (src / f"tome-{n}.md").read_text(encoding="utf-8-sig")
+    """Tomes 10 à 13 : un seul manuscrit, découpé à chaque titre de chapitre."""
+    textes = src / "sources" if n == 13 else src
+    texte = (textes / ("manuscrit.md" if n == 13 else f"tome-{n}.md")).read_text(encoding="utf-8-sig")
     parties = re.split(r"^(?=#{1,2} (?:%d\.\d\d\b|Annexes|Bibliographie))" % n, texte, flags=re.M)
     menu, annexes = [], []
     for p in parties[1:]:
@@ -179,8 +179,10 @@ def tome_d_un_bloc(n, src, dossier):
     if (src / "figures").exists():
         annexes.append(ecrire(dossier, "figures", figures(
             sorted((src / "figures").glob("*.svg")), dossier, [])))
+    if n == 13:
+        annexes.append(ecrire(dossier, "references", references(textes / "sources.json")))
     page = ecrire(dossier, "scientific-audit",
-                  (src / "scientific-audit.md").read_text(encoding="utf-8-sig"), "Audit scientifique")
+                  (textes / "scientific-audit.md").read_text(encoding="utf-8-sig"), "Audit scientifique")
     annexes.append({"Audit scientifique": next(iter(page.values()))})
     return menu, annexes, nb
 
@@ -210,7 +212,7 @@ def main():
         dossier, src = f"tome-{n:02}", TOMES / f"tome-{n:02}"
         (DOCS / dossier).mkdir()
         menu, annexes, nb = (tome_en_fichiers if n < 10 else tome_d_un_bloc)(n, src, dossier)
-        pdf = next(p for p in (src / f"01-pdf/{dossier}.pdf", src / f"{dossier}.pdf") if p.exists())
+        pdf = next(p for d in (src / "01-pdf", src) for p in sorted(d.glob(f"{dossier}*.pdf")))
         shutil.copy(pdf, DOCS / dossier / pdf.name)
         mo = f"{pdf.stat().st_size / 1e6:.1f}".replace(".", ",")
         page = [f"# Tome {n} — {titre}", "", f"[Télécharger le PDF ({mo} Mo)]({pdf.name}){{ .md-button }}",
