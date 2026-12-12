@@ -1,0 +1,8 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "installCommand": "python3 -m venv .venv && .venv/bin/pip install -q -r apps/site/requirements.txt",
+  "buildCommand": ".venv/bin/python apps/site/build.py && .venv/bin/mkdocs build --strict -f apps/site/.build/mkdocs.yml",
+  "outputDirectory": "apps/site/.build/html",
+  "trailingSlash": true
+}
