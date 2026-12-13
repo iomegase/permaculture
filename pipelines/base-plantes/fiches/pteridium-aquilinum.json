@@ -1,0 +1,122 @@
+{
+  "nom": "Fougère aigle",
+  "accroche": "Géophyte à rhizome, environ 1 m de haut, parfois 2 m, indigène en France. Elle couvre landes, lisières et bois clairs sur sol acide, et s'étend vite sous terre.",
+  "aussi": "Aussi appelée grande fougère, ptéride aquiline ou porte-aigle.",
+  "prudence": "Plante toxique, classée cancérogène possible pour l'homme. Ne la mangez pas et ne la donnez pas aux animaux.",
+  "dangers": [
+    [
+      "Cancer",
+      "Elle contient du ptaquiloside, qui abîme l'ADN et provoque des tumeurs chez le rat. Le Centre international de recherche sur le cancer la classe « peut-être cancérogène pour l'homme » (groupe 2B, 1987). Les preuves chez l'homme sont jugées insuffisantes ; une étude japonaise trouve 2,7 fois plus de cancers de l'œsophage chez ceux qui en mangent chaque jour."
+    ],
+    [
+      "Vaches, chèvres et brebis",
+      "Chez les bovins, elle provoque une baisse de la moelle osseuse, des hémorragies et du sang dans les urines. Le ptaquiloside passe dans le lait des vaches, des chèvres et des brebis. Ne consommez pas le lait d'animaux qui en broutent."
+    ],
+    [
+      "Chevaux",
+      "Sa thiaminase détruit la vitamine B1. Des signes nerveux apparaissent après environ un mois de foin contenant 10 à 20 % de fougère aigle. Elle reste donc dangereuse une fois sèche."
+    ],
+    [
+      "Eau",
+      "Le ptaquiloside se dissout dans l'eau de pluie. Il a été retrouvé dans des ruisseaux et dans des puits d'eau potable au Danemark, en Suède et en Espagne. Méfiez-vous d'un puits peu profond ou d'une source au milieu des fougères."
+    ],
+    [
+      "Cyanure",
+      "Elle contient de la prunasine, qui peut libérer du cyanure quand la plante est blessée ou digérée."
+    ],
+    [
+      "Spores",
+      "Elles contiennent un peu de ptaquiloside (0,003 mg/g) et sont soupçonnées d'être cancérogènes. Par prudence, évitez de faucher en fin d'été, quand elles se libèrent, ou portez un masque."
+    ]
+  ],
+  "culture": [
+    [
+      "Faut-il la planter ?",
+      "Non. Elle est très envahissante et difficile à enlever. Les conseils ci-dessous servent à vivre avec elle ou à la réduire."
+    ],
+    [
+      "Ce qu'elle aime",
+      "Un sol acide (pH 4 à 6), léger, profond et sableux, au soleil ou à mi-ombre."
+    ],
+    [
+      "La réduire",
+      "Deux coupes par an ne la tuent pas. Trois coupes par an l'affaiblissent peu à peu, puis finissent par la tuer. Il faut s'y tenir plusieurs années, car elle repart de ses réserves souterraines."
+    ],
+    [
+      "Au pâturage",
+      "Retirez les animaux des zones où elle domine, surtout quand l'herbe manque, et écartez-la du foin."
+    ],
+    [
+      "Chevreuils et cerfs",
+      "Ils la broutent très rarement."
+    ]
+  ],
+  "multiplication": [
+    [
+      "Rhizome",
+      "Elle s'étend d'elle-même, d'environ 40 cm par an. Un morceau de rhizome déplacé avec de la terre peut suffire à l'installer ailleurs."
+    ],
+    [
+      "Spores",
+      "Elles se sèment en surface, comme pour les autres fougères, mais ce n'est jamais nécessaire."
+    ]
+  ],
+  "manger": "Nous déconseillons d'en manger. Elle a pourtant été un aliment : les jeunes crosses se mangent en Corée, au Japon et en Chine, et le rhizome, riche en amidon, a servi de farine. Ces crosses sont d'abord traitées à l'eau bouillante avec de la cendre ou du bicarbonate, puis trempées. Ce traitement réduit le ptaquiloside, sans garantir qu'il n'en reste pas. Crue, elle est dangereuse.",
+  "usages": [
+    [
+      "Compost",
+      "Riche en potasse, elle est citée comme un bon ajout au compost. Nos sources ne disent pas si le compostage détruit tout le ptaquiloside : par prudence, réservez ce compost aux arbres et aux fleurs."
+    ],
+    [
+      "Paillage",
+      "Les frondes sèches protègent du froid les plantes fragiles. Par prudence, évitez-les au potager et près d'un point d'eau, car le ptaquiloside part avec la pluie."
+    ],
+    [
+      "Cendre",
+      "Riche en potassium. Elle a servi d'engrais et à fabriquer du verre et du savon."
+    ],
+    [
+      "Maison et artisanat",
+      "Toits de chaume très durables, emballage et conservation des fruits, vannerie avec les racines, teinture brune, colle tirée du rhizome, savon."
+    ],
+    [
+      "Médecine traditionnelle",
+      "Jeunes pousses réputées diurétiques, réfrigérantes et vermifuges ; racine réputée antiémétique, antiseptique, apéritive et tonique. Citée pour les rhumatismes, l'arthrite, la tuberculose, les crampes d'estomac, la diarrhée, les plaies et les brûlures. Ces usages rapportés ne prouvent pas l'efficacité, et la plante est toxique : à ne pas reproduire."
+    ]
+  ],
+  "habitat": "Landes, lisières, clairières, chênaies et hêtraies acidiphiles, pinèdes, pâturages abandonnés. Surtout en lisière et en clairière d'après Pladias. Un grand tapis de fougère aigle indique en général un sol acide et profond.",
+  "ravageurs": "Parmi les insectes phytophages signalés : *Ditropis pteridis* (Delphacidae), le mieux documenté, la cicadelle *Eupteryx filicum* (Cicadellidae), et les chenilles de *Petrophora chlorosata* (Geometridae), *Euplexia lucipara* (Noctuidae) et *Monochroa cytisella* (Gelechiidae). Les listes mondiales ne disent pas ce qui est présent chez vous.",
+  "photos": [
+    [
+      "images/pteridium-aquilinum.jpg",
+      "Jeune colonie en sous-bois"
+    ],
+    [
+      "images/pteridium-aquilinum-2.jpg",
+      "Fronde divisée, portée par un long pétiole"
+    ],
+    [
+      "images/pteridium-aquilinum-3.jpg",
+      "Dessous d'une fronde : sores bruns le long des bords"
+    ]
+  ],
+  "description": "Grande fougère vivace à rhizome profond et très ramifié. Les frondes sortent une à une du sol, d'abord enroulées en crosse. Elles sont grandes, coriaces, triangulaires et divisées deux ou trois fois. Les sores (amas de sporanges) forment une ligne sous le bord enroulé des segments. Les frondes brunissent et meurent en hiver. Comme toutes les fougères, elle n'a ni fleurs ni graines : elle se reproduit par des spores.",
+  "references": [
+    [
+      "CIRC (IARC), fougère aigle, groupe 2B, 1987",
+      "https://inchem.org/documents/iarc/suppl7/brackenfern.html"
+    ],
+    [
+      "Synthèse sur la toxicité de Pteridium aquilinum, Plants",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC12899388/"
+    ],
+    [
+      "Intoxication des chevaux, gouvernement de l'Ontario",
+      "https://www.ontario.ca/fr/page/lintoxication-des-chevaux-par-la-fougere-daigle"
+    ],
+    [
+      "Fougère aigle et cancérogènes, Centre for Food Safety, Hong Kong",
+      "https://cfs.gov.hk/english/programme/programme_rafs/programme_rafs_fci_02_04.html"
+    ]
+  ]
+}

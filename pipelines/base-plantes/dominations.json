@@ -1,0 +1,62 @@
+{
+  "Pteridium aquilinum": {
+    "etudes": [
+      {
+        "plante": "Fagus sylvatica",
+        "constat": "Le hêtre est le seul arbre capable d'arrêter complètement la croissance de la fougère aigle. Pins, chênes, mélèzes et bouleaux laissent passer assez de lumière pour qu'elle survive longtemps.",
+        "limite": "Observé sur des sols sableux secs, aux Pays-Bas.",
+        "source": "Thèse, université de Wageningue",
+        "url": "https://edepot.wur.nl/197082"
+      }
+    ],
+    "agir": "Coupez au moins deux fois la première année (mai-juin, puis juillet-août), puis au moins une fois par an pendant cinq ans. Pour l'éradiquer, il peut falloir trois coupes par an. Si vous plantez des arbres, dégagez-les chaque année jusqu'à ce qu'ils dépassent la fougère.",
+    "source": "NatureScot, Bracken Control, 2008",
+    "url": "https://www.nature.scot/sites/default/files/2024-01/Publication%202008%20-%20Bracken%20Control%20-%20A%20Guide%20to%20Best%20Practice.pdf",
+    "bacher": {
+      "texte": "Nous n'avons trouvé aucun essai de bâche sur cette fougère. Le principe se tient : sans lumière, elle vide ses réserves. Mais son rhizome est profond, avance d'environ 40 cm par an et peut ressortir au bord. Notre estimation, non prouvée : deux saisons complètes au moins, une bâche qui dépasse d'un bon mètre, et les repousses arrachées tout autour.",
+      "sources": []
+    }
+  },
+  "Elymus repens": {
+    "bacher": {
+      "texte": "C'est la méthode la mieux documentée ici. Une fiche technique française le dit très sensible à 3 ou 4 mois de bâche en été. Des producteurs comptent plutôt un an, ou d'août à mai. Moins de 6 semaines l'affaiblit sans l'éliminer.",
+      "sources": [
+        [
+          "GECO, occultation en légumes",
+          "https://geco.ecophytopic.fr/concept/-/concept/voir/http%253a%252f%252fwww%252egeco%252eecophytopic%252efr%252fgeco%252fConcept%252fLutte_Par_Occultation_Contre_Les_Adventices_En_Productions_Legumieres"
+        ],
+        [
+          "Expertise des producteurs, Québec",
+          "https://www.agrireseau.net/documents/Document_95355.pdf"
+        ],
+        [
+          "Cornell et université du Maine, guide du bâchage",
+          "https://smallfarms.cornell.edu/wp-content/uploads/2022/04/1075-tarping-guide_april2022.pdf"
+        ]
+      ]
+    }
+  },
+  "Convolvulus arvensis": {
+    "bacher": {
+      "texte": "La bâche l'affaiblit, mais ne suffit pas. Il survit au moins 6 mois sous un plastique noir, et une source parle de 3 à 5 ans sans lumière pour le tuer. Il ressort par les trous de plantation. Comptez sur l'arrachage régulier des repousses en plus.",
+      "sources": [
+        [
+          "GECO, occultation en légumes",
+          "https://geco.ecophytopic.fr/concept/-/concept/voir/http%253a%252f%252fwww%252egeco%252eecophytopic%252efr%252fgeco%252fConcept%252fLutte_Par_Occultation_Contre_Les_Adventices_En_Productions_Legumieres"
+        ],
+        [
+          "Expertise des producteurs, Québec",
+          "https://www.agrireseau.net/documents/Document_95355.pdf"
+        ],
+        [
+          "Garden Organic, liseron des champs",
+          "https://garden-organic.files.svdcdn.com/production/documents/convolvulus-arvensis.pdf?dm=1726651586"
+        ],
+        [
+          "Ask Extension",
+          "https://ask.extension.org/kb/faq.php?id=886932"
+        ]
+      ]
+    }
+  }
+}

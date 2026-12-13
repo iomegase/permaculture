@@ -1,0 +1,47 @@
+{
+  "nom": "Épimède à feuilles sagittées",
+  "accroche": "Vivace à rhizome des sous-bois frais de Chine, environ 50 cm de haut. Feuillage persistant et coriace, petites fleurs blanc et jaune : un couvre-sol pour l'ombre légère.",
+  "aussi": "Aussi appelée herbe à bouc, nom partagé par plusieurs épimèdes (horny goat weed en anglais, yin yang huo en chinois).",
+  "prudence": "Plante médicinale active, réputée aphrodisiaque sans preuve suffisante chez l'homme. Lisez les précautions avant d'en consommer.",
+  "dangers": [
+    ["Excès", "En trop grande quantité, elle peut provoquer vomissements, vertiges, soif et saignements de nez."],
+    ["Foie", "De rares atteintes du foie ont été rapportées avec des produits contenant de l'épimède, souvent mélangé à d'autres plantes : la cause reste donc incertaine. Chez la souris, un extrait aqueux d'*Epimedium sagittatum* donné pendant trois mois a fait monter les enzymes du foie. À éviter en cas de maladie du foie. Arrêtez et consultez si la peau jaunit ou si les urines foncent."],
+    ["Cœur et médicaments", "Par prudence, ne l'associez pas sans avis médical à un dérivé nitré, à un traitement de la tension ou du cœur, à un anticoagulant, ni au sildénafil ou au tadalafil (Cialis). Chez le rat, un extrait de cette plante modifie le passage du sildénafil dans le sang."],
+    ["Grossesse et allaitement", "À éviter par prudence : nous n'avons trouvé aucune donnée de sécurité."],
+    ["Dose impossible à connaître", "Dans 15 populations de cette espèce, l'icariine allait de 1,00 à 46,19 mg/g. Deux tisanes semblables peuvent donc être très différentes."]
+  ],
+  "culture": [
+    ["Où la mettre", "À mi-ombre, sous des arbres au feuillage léger. Elle aime une terre fertile, riche en humus, fraîche mais bien drainée."],
+    ["Arrosage", "Gardez le sol frais. Elle peut aussi réussir à l'ombre sèche, sous les arbres."],
+    ["Froid", "Elle supporte au moins −15 °C en plein repos. Les jeunes pousses de printemps peuvent être tuées par le gel."],
+    ["À surveiller", "Elle se croise facilement avec les autres épimèdes plantés à côté : ses graines ne donnent alors plus l'espèce pure."],
+    ["Chevreuils et lapins", "Ils y touchent rarement."],
+    ["Récolte", "Pendant la période de végétation, pour l'usage médicinal traditionnel ; la plante est ensuite séchée."]
+  ],
+  "multiplication": [
+    ["Semis", "Sous châssis froid, dès que les graines sont mûres, à la fin de l'été. Semez les graines conservées le plus tôt possible dans l'année. Gardez les plants en pot, à l'ombre légère, au moins le premier hiver, puis plantez du milieu à la fin de l'été. Elle n'est pas autofertile : prévoyez des plants d'origines différentes pour avoir des graines."],
+    ["Division", "À la fin de l'été ou à la fin du printemps : les sources ne sont pas d'accord. Les grosses touffes se replantent en place. Les petits éclats s'enracinent d'abord en pot, sous châssis, avant la plantation au printemps."],
+    ["Boutures", "À la fin de l'été."]
+  ],
+  "manger": "Les jeunes plantes et les jeunes feuilles sont données comme comestibles cuites, après trempage puis cuisson à l'eau. En Chine, les feuilles s'ajoutent aussi à des soupes. C'est une plante médicinale active : nous conseillons de ne pas en faire un légume courant.",
+  "usages": [
+    ["Au jardin", "Bon couvre-sol pour l'ombre légère."],
+    ["Réputation aphrodisiaque", "L'icariine, une de ses molécules, freine la PDE5, l'enzyme que visent le sildénafil et le tadalafil. En éprouvette, elle est bien plus faible : dans une étude de 2003, il en fallait environ 100 fois plus que de sildénafil (CI50 de 0,432 contre 0,004 µM). Nous n'avons pas trouvé d'essai clinique montrant une efficacité sur l'érection. Elle ne remplace pas un traitement."],
+    ["Médecine traditionnelle", "En Chine, la plante est réputée antirhumatismale, aphrodisiaque, carminative, expectorante, vasodilatatrice et tonique des reins. Citée pour l'impuissance, la stérilité, les rhumatismes, le lumbago, les engourdissements, l'asthme, la bronchite, l'hypertension et la fatigue nerveuse. Ces usages rapportés ne prouvent ni l'efficacité ni l'absence de danger."]
+  ],
+  "habitat": "En Chine : forêts, bambouseraies fraîches et ombragées, pentes, fentes de rochers et bords de ruisseaux, entre 200 et 1 800 m. Introduite au Japon et au Vietnam. Non signalée à l'état sauvage en France.",
+  "ravageurs": "Un seul organisme est noté sur elle : la rouille *Aecidium epimedii*. Cela reflète surtout le peu d'études : ce n'est pas la preuve qu'elle n'a pas d'autres ennemis.",
+  "photos": [
+    ["images/epimedium-sagittatum.jpg", "Inflorescence : sépales internes blancs, pétales jaunes"],
+    ["images/epimedium-sagittatum.jpeg", "Fleurs et folioles bordées de petites dents épineuses"]
+  ],
+  "description": "Herbacée vivace à rhizome, à feuillage persistant. Feuilles coriaces à 3 folioles, ovales à lancéolées, au bord garni de dents épineuses. Inflorescence de 20 à 60 petites fleurs, à sépales internes blancs et pétales jaunes, en mai et juin.",
+  "references": [
+    ["Useful Temperate Plants, Epimedium sagittatum", "https://temperate.theferns.info/plant/Epimedium+sagittatum"],
+    ["Floraison et dimensions, Plant Astro", "https://plant-astro.pages.dev/berberidaceae/epimedium/epimedium-sagittatum"],
+    ["Teneurs de 15 populations d'E. sagittatum (résumé)", "https://scholars.uky.edu/en/publications/chemotypic-and-genetic-diversity-in-epimedium-sagittatum-from-dif/"],
+    ["Icariine et PDE5, 2003 (extrait de recherche)", "https://pubmed.ncbi.nlm.nih.gov/12646997/"],
+    ["LiverTox, Horny Goat Weed (extrait de recherche)", "https://www.ncbi.nlm.nih.gov/books/NBK583203/"],
+    ["Toxicité pour le foie chez la souris, 2024 (extrait de recherche)", "https://pesquisa.bvsalud.org/bvsvs/resource/es/mdl-38593963"]
+  ]
+}

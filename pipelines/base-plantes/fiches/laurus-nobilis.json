@@ -1,0 +1,53 @@
+{
+  "nom": "Laurier noble",
+  "accroche": "Phanérophyte sempervirent et dioïque, environ 10 m de haut, indigène en France. Ses feuilles aromatiques servent en cuisine. Il pousse lentement et supporte très bien la taille.",
+  "aussi": "Aussi appelé laurier-sauce.",
+  "prudence": "Ne le confondez pas avec le laurier-rose, très toxique, ni avec le laurier-cerise. Il peut aussi provoquer des allergies.",
+  "dangers": [
+    ["Ne pas confondre avec les autres lauriers", "Le laurier-rose (*Nerium oleander*, Apocynaceae) est très toxique : vomissements, diarrhée, confusion, troubles du rythme cardiaque. Les feuilles et les noyaux du laurier-cerise (*Prunus laurocerasus*, Rosaceae) sont toxiques aussi, à un moindre degré. L'Anses signale des confusions toute l'année, en cuisine ou en tisane. N'utilisez pas une feuille dont vous n'êtes pas sûr. En cas de symptômes après un repas ou une tisane, appelez un centre antipoison, ou le 15 en cas d'urgence vitale."],
+    ["Peau et allergies", "Dermatite allergique de contact possible, due à des lactones sesquiterpéniques, surtout le costunolide. Une réaction est aussi possible en mangeant la feuille chez une personne déjà sensibilisée. L'huile tirée des graines est interdite dans les cosmétiques en Union européenne (annexe II)."],
+    ["Feuille entière", "Elle reste coriace après la cuisson et ne se digère pas. Des cas de blocage dans l'œsophage et une perforation de l'intestin ont été publiés. Retirez les feuilles avant de servir."],
+    ["Méthyleugénol", "Présent dans la feuille, jusqu'à 2,61 g par kg d'après la base. Le Centre international de recherche sur le cancer le classe « probablement cancérogène pour l'homme » (groupe 2A, 2023). Ce classement porte sur la molécule, pas sur la feuille utilisée en cuisine. L'huile essentielle est bien plus concentrée que la feuille."],
+    ["Grossesse", "Plante réputée emménagogue ; le fruit a servi autrefois à provoquer l'avortement. Par prudence, évitez l'usage médicinal et l'huile essentielle pendant la grossesse."],
+    ["Forte dose", "Les feuilles sont données comme émétiques à forte dose, et l'huile essentielle comme narcotique."]
+  ],
+  "culture": [
+    ["Où le mettre", "Au soleil ou à mi-ombre légère, dans un sol bien drainé, assez riche et qui reste un peu frais. Il accepte les sols sableux, limoneux ou argileux."],
+    ["Arrosage", "Il réussit aussi en sol sec."],
+    ["Froid", "Fiable jusqu'à environ −5 °C au repos. Il peut survivre à des pointes de −15 °C : il perd alors ses feuilles, puis repart en général de la fin du printemps à l'été. La forme à feuilles étroites (*angustifolia*) est un peu plus rustique."],
+    ["Vent", "Il supporte assez bien le vent, mais pas les vents froids et secs ni les embruns en pleine exposition."],
+    ["Taille", "Il supporte très bien la taille, en haie ou en écran."],
+    ["Récolte", "Les feuilles se cueillent toute l'année, surtout en été pour les faire sécher."]
+  ],
+  "multiplication": [
+    ["Semis", "Dès que la graine est mûre, au début de l'automne, sous serre. Gardez les plants en pot sous abri au moins un an, plantez au début de l'été et protégez-les le premier hiver. Il faut un pied mâle et un pied femelle pour obtenir des graines."],
+    ["Boutures semi-aoûtées", "En juillet-août, sous châssis. L'enracinement peut prendre 6 mois."],
+    ["Boutures à talon", "En novembre-décembre, avec des pousses latérales mûres de 10 à 12 cm, sous châssis froid. Laissez-les 18 mois. Le taux de réussite est élevé."],
+    ["Marcottage", "Possible aussi."]
+  ],
+  "manger": "Les feuilles, fraîches ou sèches, parfument soupes et plats mijotés et entrent dans le bouquet garni. Retirez-les avant de servir. Leur goût est plus fort juste après séchage ; elles le perdent au bout d'un an environ. On en fait aussi une tisane. Le fruit séché sert d'aromate.",
+  "usages": [
+    ["Au jardin", "Haie, écran et ombrage en agroforesterie."],
+    ["Conservation des récoltes", "Les feuilles sèches sont réputées protéger les grains et les haricots des charançons, et éloigner les insectes. Nos sources le rapportent sans donner d'essai."],
+    ["Maison et artisanat", "Feuilles répandues au sol pour leur odeur. Bois parfumé qui s'use peu : marqueterie, cannes, bâtons à feu. Huile du fruit en savonnerie."],
+    ["Médecine traditionnelle", "Feuilles réputées antiseptiques, astringentes, carminatives, diaphorétiques, digestives, diurétiques, emménagogues, narcotiques, parasiticides, stimulantes et stomachiques. Fruit réputé antiseptique, digestif, narcotique et stimulant. Citées pour la digestion, la bronchite, la grippe, les douleurs articulaires, l'hystérie (terme ancien), l'absence de règles, les coliques et divers cancers. L'huile du fruit a servi sur les entorses et les contusions, et en gouttes pour les oreilles. Ces usages rapportés ne prouvent ni l'efficacité ni l'absence de danger."],
+    ["Symbole", "Consacré à Apollon dans l'Antiquité, il couronnait empereurs, généraux et poètes."]
+  ],
+  "reputation": "On dit qu'il protège ses voisines des insectes et des maladies. Nos sources l'affirment sans donner d'essai.",
+  "habitat": "Originaire du bassin méditerranéen. En Europe, la base le rattache surtout aux forêts laurifoliées (habitat T22, 62 % des relevés), un milieu qui ne résume pas tous les endroits où il pousse en France.",
+  "ravageurs": "Parmi les insectes phytophages signalés : le psylle du laurier, *Lauritrioza alacris* (Triozidae), la cochenille *Aonidia lauri* (Diaspididae) et la cicadelle *Synophropsis lauri* (Cicadellidae). Il est aussi hôte de la bactérie *Xylella fastidiosa* et de l'oomycète *Phytophthora ramorum*, surveillés par l'EPPO. Nos sources se contredisent : l'une le dit très résistant aux ravageurs, aux maladies et à l'armillaire, alors que la base signale *Armillaria mellea* sur lui. Les oiseaux et mammifères de la liste n'en sont pas forcément des ravageurs : certains mangent les fruits et dispersent les graines (endozoochorie). Les listes mondiales ne disent pas ce qui est présent chez vous.",
+  "photos": [
+    ["images/plants/laurus-nobilis.jpg", "Rameau en fleur, pied mâle : étamines jaunes"],
+    ["images/plants/laurus-nobilis-2.jpg", "Fleurs femelles : ovaire vert et stigmate blanc"],
+    ["images/plants/laurus-nobilis-3.jpg", "Boutons globuleux à l'aisselle des feuilles"]
+  ],
+  "description": "Arbre ou grand arbuste à feuillage persistant, jusqu'à 12 m de haut et 10 m de large. Feuilles alternes, coriaces, lancéolées à elliptiques, à bord souvent ondulé, très odorantes quand on les froisse. Espèce dioïque : petites fleurs jaunâtres, mâles et femelles sur des pieds séparés, en bouquets à l'aisselle des feuilles. Floraison au printemps. Le fruit est une baie à une graine, noire à maturité.",
+  "references": [
+    ["Anses, confusion entre plantes toxiques et comestibles (extraits)", "https://www.anses.fr/fr/content/confusion-entre-plantes-toxiques-et-plantes-comestibles"],
+    ["Dermatite allergique et lactones sesquiterpéniques, PubMed (résumé)", "https://pubmed.ncbi.nlm.nih.gov/27568784/"],
+    ["ECHA, huile des graines de Laurus nobilis, annexe II", "https://echa.europa.eu/hu/cosmetics-prohibited-substances/-/legislationlist/details/EU-COSM_PROD-ANX_II_PROHIB-100.075.677-VSK-001D08"],
+    ["Perforation intestinale, Canadian Journal of Surgery (extrait)", "https://www.canjsurg.ca/content/40/2/146"],
+    ["Feuilles bloquées dans l'œsophage, Journal of Laryngology and Otology (résumé)", "https://www.cambridge.org/core/journals/journal-of-laryngology-and-otology/article/bayleaf-an-unusual-oesophageal-foreign-body/B839435E83645C6C7A03D1D475F6504A"],
+    ["CIRC (IARC), méthyleugénol, groupe 2A, 2023", "https://www.iarc.who.int/wp-content/uploads/2023/07/QA-for-Methyleugenol-and-Isoeugenol.pdf"]
+  ]
+}

@@ -13,3 +13,8 @@ node_modules/
 
 # Sorties de pipelines/collecte-photos
 resultats-photos/
+
+# Base des plantes : fichier volumineux, reconstruit par pipelines/base-plantes/plantes.py
+database/plantes.*
+database/sauvegarde-*/
+database/apercu/
