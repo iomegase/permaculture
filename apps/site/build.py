@@ -7,6 +7,7 @@ import html
 import json
 import re
 import shutil
+import unicodedata
 from pathlib import Path
 
 SITE = Path(__file__).resolve().parent
@@ -32,6 +33,11 @@ TITRES = {
 }
 QUALITE = [("scientific-audit", "Audit scientifique"), ("limitations", "Limites"),
            ("missing-data", "Données manquantes")]
+# Figures des PDF que les manuscrits n'appellent pas : page et titre ou paragraphe devant
+# lequel les insérer (« avant » nul : en fin de page). Emplacements relevés dans les PDF.
+FIGURES = json.loads((SITE / "figures.json").read_text(encoding="utf-8"))
+# Dessins des tomes 11 et 13 présents seulement dans les PDF, extraits en SVG.
+FIGURES_PDF = SITE / "assets/figures-pdf"
 LISTE = re.compile(r"\s*([-*+]|\d+\.)\s")
 
 
@@ -93,10 +99,37 @@ def titre_de(texte, defaut):
     return m[1].strip() if m else defaut
 
 
+def nom_web(nom):
+    """Nom de fichier sans accent, sûr dans une adresse."""
+    return unicodedata.normalize("NFKD", nom).encode("ascii", "ignore").decode()
+
+
+def inserer_figures(dossier, nom, texte):
+    """Place dans la page les figures absentes du manuscrit, comme dans le PDF."""
+    for f in FIGURES:
+        if (f"tome-{f['tome']:02}", f["page"]) != (dossier, nom):
+            continue
+        bloc = f"![{f['legende']}](../05-illustrations/svg/{f['svg']})\n\n"
+        if f["avant"] is None:
+            texte = texte.rstrip() + "\n\n" + bloc
+            continue
+        reperes = list(re.finditer("^" + re.escape(f["avant"]), texte, re.M))
+        if len(reperes) != 1:
+            raise SystemExit(f"{dossier}/{nom} : repère introuvable ou ambigu pour {f['svg']}")
+        i = reperes[0].start()
+        texte = texte[:i].rstrip() + "\n\n" + bloc + texte[i:]
+    return texte
+
+
+def legender(m):
+    """Affiche sous l'image sa légende, que Markdown garde sinon invisible."""
+    return f"![{m[1]}](figures/{nom_web(m[2])})\n\n*{m[1]}*\n"
+
+
 def ecrire(dossier, nom, texte, defaut=""):
     """Écrit une page et renvoie son entrée de menu."""
-    texte = remonter_titres(normaliser(texte))
-    texte = re.sub(r"\]\((?:\.\./)+05-illustrations/svg/", "](figures/", texte)
+    texte = remonter_titres(normaliser(inserer_figures(dossier, nom, texte)))
+    texte = re.sub(r"^!\[(.*)\]\((?:\.\./)+05-illustrations/svg/([^)]+)\)$", legender, texte, flags=re.M)
     titre = titre_de(texte, defaut).replace(" | ", " — ")
     texte = re.sub(r"^# .+$", lambda _: "# " + titre, texte, count=1, flags=re.M)
     if not re.search(r"^# ", texte, re.M):
@@ -119,16 +152,17 @@ def references(fichier):
 
 def figures(svgs, dossier, textes):
     """Page de toutes les figures, avec les légendes connues dans les chapitres."""
-    legendes = {}
+    legendes = {f["svg"]: f["legende"] for f in FIGURES if f"tome-{f['tome']:02}" == dossier}
     for t in textes:
         for alt, nom in re.findall(r"!\[([^\]]*)\]\([^)]*/([^/)]+\.svg)\)", t):
             legendes[nom] = alt
     (DOCS / dossier / "figures").mkdir()
     lignes = ["# Figures", ""]
     for i, svg in enumerate(svgs, 1):
-        shutil.copy(svg, DOCS / dossier / "figures" / svg.name)
-        legende = legendes.get(svg.name, f"Figure {i}")
-        lignes += [f"![{legende}](figures/{svg.name})", "", f"*{legende}*", ""]
+        nom = nom_web(svg.name)
+        shutil.copy(svg, DOCS / dossier / "figures" / nom)
+        legende = legendes.get(unicodedata.normalize("NFC", svg.name), f"Figure {i}")
+        lignes += [f"![{legende}](figures/{nom})", "", f"*{legende}*", ""]
     return "\n".join(lignes)
 
 
@@ -177,9 +211,9 @@ def tome_d_un_bloc(n, src, dossier):
     if (src / "annexes-detaillees.md").exists():
         annexes.append(ecrire(dossier, "annexes-detaillees",
                               (src / "annexes-detaillees.md").read_text(encoding="utf-8-sig"), "Annexes détaillées"))
-    if (src / "figures").exists():
-        annexes.append(ecrire(dossier, "figures", figures(
-            sorted((src / "figures").glob("*.svg")), dossier, [])))
+    svgs = sorted((src / "figures").glob("*.svg")) + sorted(FIGURES_PDF.glob(f"figure-{n}-*.svg"))
+    if svgs:
+        annexes.append(ecrire(dossier, "figures", figures(svgs, dossier, [])))
     if n == 13:
         annexes.append(ecrire(dossier, "references", references(textes / "sources.json")))
     page = ecrire(dossier, "scientific-audit",
@@ -196,6 +230,15 @@ def liens(entrees, prefixe=""):
                 yield from liens(cible, prefixe + "    ")
             else:
                 yield f"{prefixe}- [{titre}]({cible.split('/')[-1]})"
+
+
+def verifier_figures():
+    """Arrête la construction si une figure n'apparaît dans aucun chapitre."""
+    for dossier in sorted(DOCS.glob("tome-*")):
+        pages = "".join(p.read_text(encoding="utf-8") for p in dossier.glob("*.md") if p.stem != "figures")
+        oubliees = [f.name for f in sorted(dossier.glob("figures/*.svg")) if f"(figures/{f.name})" not in pages]
+        if oubliees:
+            raise SystemExit(f"{dossier.name} : figures absentes des chapitres : {', '.join(oubliees)}")
 
 
 def main():
@@ -223,6 +266,7 @@ def main():
         cartes.append(f'<li><span class="num">{n}</span><span><a class="titre" href="{dossier}/">'
                       f'{html.escape(titre)}</a><span class="infos">{nb} chapitres · '
                       f'<a href="{dossier}/{pdf.name}">PDF, {mo} Mo</a></span></span></li>')
+    verifier_figures()
     (DOCS / "index.md").write_text(
         "---\nhide: [toc]\n---\n# Permaculture\n\nUne encyclopédie scientifique, agronomique et technique. "
         "Choisissez un tome, ou cherchez un mot dans l’ensemble du texte avec la barre de recherche.\n\n"
