@@ -5,7 +5,7 @@
 
 Table observation_locale : une ligne par observation, plantes, animaux, champignons. « taxon_id » n'est rempli que pour une plante reconnue.
   precision « commune » : point posé au centre d'une commune ou d'un secteur (incertitude d'un kilomètre ou plus) ; « inconnue » : incertitude non donnée.
-Extrait partiel : une espèce absente de la table n'est pas absente de la commune, et le nombre d'observations ne mesure pas l'abondance.
+Collecte complète des observations GBIF avec coordonnées, à la date de la source : une espèce absente de la table n'est pas absente de la commune, et le nombre d'observations ne mesure pas l'abondance.
 PatriNat.csv est un sous-ensemble de GBIF.csv : il n'est pas ajouté une seconde fois, seulement signalé par la colonne « patrinat ».
 """
 import csv
@@ -18,7 +18,7 @@ import ecarts
 import essai_pladias as e
 import plantes as p
 
-ARCHIVES = {"Champs-sur-Tarentaine-Marchal (15038)": p.RACINE / "data/raw/gbif/GBIF-PatriNat-15038.zip"}
+ARCHIVES = {"Champs-sur-Tarentaine-Marchal (15038)": p.RACINE / "data/raw/gbif/GBIF-complet-15038.zip"}
 TABLE = """CREATE TABLE observation_locale(id TEXT PRIMARY KEY, lieu TEXT NOT NULL, regne TEXT NOT NULL, classe TEXT, ordre TEXT, famille TEXT, espece TEXT, nom_source TEXT NOT NULL, rang TEXT NOT NULL,
     taxon_id TEXT REFERENCES taxon(id), date TEXT, latitude REAL NOT NULL, longitude REAL NOT NULL, incertitude_m REAL, precision TEXT NOT NULL CHECK(precision IN ('point','commune','inconnue')),
     patrinat INTEGER NOT NULL CHECK(patrinat IN (0,1)), licence TEXT NOT NULL, jeu TEXT NOT NULL, fiche TEXT NOT NULL, source_id TEXT NOT NULL REFERENCES source(id));
@@ -46,7 +46,7 @@ def ajouter():
     db.execute("DELETE FROM source WHERE id='GBIF'")
     db.executescript(TABLE)
     db.execute("PRAGMA foreign_keys=ON")
-    db.execute("INSERT INTO source VALUES('GBIF','GBIF, observations par commune, dont PatriNat (OFB-MNHN-CNRS-IRD)','https://www.gbif.org','Par ligne : CC BY 4.0 ou CC BY-NC 4.0 ; citer chaque jeu de données','extrait partiel du 2026-12-13','2026-12-13')")
+    db.execute("INSERT INTO source VALUES('GBIF','GBIF, observations par commune, dont PatriNat (OFB-MNHN-CNRS-IRD)','https://www.gbif.org','Par ligne : CC BY 4.0 ou CC BY-NC 4.0 ; citer chaque jeu de données','collecte complète du 2026-12-14, observations avec coordonnées','2026-12-14')")
     for lieu, archive in ARCHIVES.items():
         for l, patrinat in lire(archive):
             taxon = None
@@ -70,7 +70,7 @@ def afficher(db, taxon):
     for l in lignes:
         print(f"  {l['lieu']} : {l['n']} observation{'s' if l['n'] > 1 else ''}, {l['a'] if l['a'] == l['b'] else l['a'] + ' à ' + l['b']}")
     if not lignes:
-        print("  Aucune observation dans l'extrait. Cela ne prouve pas son absence.")
+        print("  Aucune observation dans GBIF. Cela ne prouve pas son absence.")
 
 
 if __name__ == "__main__":

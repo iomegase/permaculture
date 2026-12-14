@@ -109,7 +109,7 @@ python3 essai_sources.py fiche "trèfle blanc"
 - FPI : y figurer ne veut pas dire comestible. La liste contient des plantes mortelles.
 - `database/plantes.homonymes-a-relire.csv` : noms portés par plusieurs plantes, où le choix de la base est douteux. « Prunus dulcis » (amandier) est corrigé dans le code. La base principale, construite avant, mélange encore amandier et merisier.
 - EPPO et TAXREF v18 : `python3 essai_protection.py ajouter`. Tables `hote_eppo`, `vecteur_eppo`, `lutte_eppo`, `reglement_eppo`, `nom_eppo`, `statut_france`. Dans `hote_eppo`, seul le niveau « espèce » porte sur la plante elle-même. Filtrer aussi `statut` : « non-hôte » y figure.
-- Observations d'une commune : `python3 essai_local.py ajouter`. Table `observation_locale`, extrait partiel de GBIF : ni liste complète, ni mesure d'abondance.
+- Observations d'une commune : `python3 essai_local.py ajouter`. Table `observation_locale`, toutes les observations GBIF avec coordonnées au 2026-12-14 (18 122 dans la commune) : ni inventaire complet, ni mesure d'abondance.
 - Sol et climat d'un lieu : `python3 essai_milieu.py ajouter`, puis `lieu` ou `croiser`. Sol : estimation de modèle à 250 m. Climat : normales 1991-2020 calculées sur les relevés Météo-France (table `climat_station`), pluie à la station de la commune, températures à Saignes. WorldClim reste dans `climat_maille`, mais ne doit pas décrire la commune : 792 mm de pluie contre 1 147 mesurés.
 
 ## Format des fiches (référence, validé le 13 décembre 2026)

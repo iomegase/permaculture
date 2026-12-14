@@ -578,7 +578,7 @@ def commune(pl):
     db = pl.db
     ls = db.execute("SELECT count(*), min(substr(date,1,4)), max(substr(date,1,4)) FROM observation_locale WHERE taxon_id=?", (pl.t,)).fetchone()
     lieu = re.sub(r" [(][0-9]+[)]$", "", essai_milieu.LIEU[0])
-    l = [(f"Vue à {lieu}", f"{ls[0]} observation{'s' if ls[0] > 1 else ''}" + (f", {'en ' + ls[1] if ls[1] == ls[2] else 'entre ' + ls[1] + ' et ' + ls[2]}" if ls[1] else "") if ls[0] else "Aucune observation dans notre extrait. Cela ne prouve pas son absence")]
+    l = [(f"Vue à {lieu}", f"{ls[0]} observation{'s' if ls[0] > 1 else ''}" + (f", {'en ' + ls[1] if ls[1] == ls[2] else 'entre ' + ls[1] + ' et ' + ls[2]}" if ls[1] else "") if ls[0] else "Aucune observation dans GBIF. Cela ne prouve pas son absence")]
     ph, c = essai_milieu.sol(db, "phh2o"), essai_milieu.stations(db)
     for titre, trait, v, dit in (("Acidité du sol", "PH_CULTURE", ph[1], f"pH d'environ {nombre(ph[1])}"), ("Chaleur en été", "TEMPERATURE_CULTURE", c["ETE"]["valeur"], f"{nombre(c['ETE']['valeur'])} °C en moyenne sur les trois mois les plus chauds")):
         m = next((m for m in pl.mesures[trait] if m["source_id"] == "ECOCROP" and " à " in m["raw_value"]), None)
